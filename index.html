@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chá Revelação Interativo 🧸</title>
+<meta name="description" content="Uma surpresa especial espera por você. Abra o envelope, raspe os círculos e descubra quem está chegando!">
+<meta property="og:title" content="Chá Revelação Interativo 🧸">
+<meta property="og:description" content="Uma surpresa especial espera por você. Abra o envelope, raspe os círculos e descubra quem está chegando!">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7ead9">
+<style>
+  :root{
+    --creme:#fbf3e6; --creme2:#f7ead9; --papel:#fffaf1;
+    --marrom:#7a5a3e; --marrom-esc:#5d422c; --texto:#4a3826;
+    --rosa:#f28bb4; --rosa-forte:#e35d92; --rosa-claro:#fde3ee;
+    --azul:#7db8e8; --azul-forte:#4a90d9; --azul-claro:#e0eefb;
+    --dourado:#d9a441; --dourado-claro:#f3cd7e;
+    --sombra:0 18px 45px rgba(122,90,62,.22);
+    --raio:26px;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:Georgia,'Times New Roman',serif; color:var(--texto);
+    background:
+      radial-gradient(600px 400px at 15% 0%, #fde3ee 0%, transparent 60%),
+      radial-gradient(600px 400px at 85% 0%, #e0eefb 0%, transparent 60%),
+      linear-gradient(180deg,#fdf6ea,#f7ead9);
+    min-height:100dvh; display:flex; align-items:flex-start; justify-content:center;
+    padding:14px 12px 28px;
+  }
+  .cartao{
+    position:relative; width:100%; max-width:430px; background:var(--papel);
+    border:1px solid #eeddc3; border-radius:var(--raio); box-shadow:var(--sombra);
+    padding:26px 22px 30px; overflow:hidden;
+  }
+  .cartao::before{
+    content:""; position:absolute; inset:8px; border:1.5px dashed #e8d3ae;
+    border-radius:20px; pointer-events:none;
+  }
+  .tela{display:none; position:relative; animation:entrar .55s ease both}
+  .tela.ativa{display:block}
+  @keyframes entrar{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
+  h1,h2{font-weight:normal; text-align:center; margin:0}
+  .script{font-family:'Segoe Script','Brush Script MT',cursive; color:var(--marrom)}
+  .centro{text-align:center}
+  .ursinho{display:block; margin:0 auto}
+  .flores{display:flex; justify-content:space-between; padding:0 2px; margin-bottom:2px}
+  .flores svg{width:54px; height:30px; opacity:.9}
+  .flores .dir{transform:scaleX(-1)}
+
+  /* ---------- botões ---------- */
+  .btn{
+    display:flex; align-items:center; justify-content:center; gap:9px;
+    width:100%; min-height:56px; padding:14px 18px; border:none; cursor:pointer;
+    border-radius:999px; font-family:inherit; font-size:1.06rem; letter-spacing:.02em;
+    text-decoration:none; text-align:center; transition:transform .15s ease, box-shadow .15s ease, filter .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn:focus-visible{outline:3px solid var(--dourado); outline-offset:2px}
+  .btn-principal{background:linear-gradient(135deg,#c98d54,#a96f38); color:#fff; box-shadow:0 10px 22px rgba(169,111,56,.35)}
+  .btn-whats{background:linear-gradient(135deg,#2fce6b,#1da851); color:#fff; box-shadow:0 10px 22px rgba(29,168,81,.35); font-size:1.12rem}
+  .btn-compartilhar{background:linear-gradient(135deg,var(--rosa-forte),#b678e0 55%,var(--azul-forte)); color:#fff; box-shadow:0 10px 22px rgba(150,100,190,.35)}
+  .btn-copiar{background:#fff; color:var(--marrom-esc); border:2px solid #e3cda6}
+  .btn + .btn{margin-top:12px}
+  .link-discreto{
+    display:block; margin:16px auto 0; background:none; border:none; cursor:pointer;
+    font-family:inherit; font-size:.95rem; color:var(--marrom); text-decoration:underline;
+    text-underline-offset:3px; padding:8px;
+  }
+  .secundarios{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:8px}
+  .secundarios .link-discreto{margin:6px 0 0}
+
+  /* ---------- guardião ---------- */
+  .titulo-guardiao{font-size:1.9rem; color:var(--marrom-esc); margin-top:2px}
+  .sub-guardiao{text-align:center; font-size:1rem; line-height:1.45; margin:8px 4px 0}
+  .passos{
+    display:flex; gap:8px; margin:18px 0 6px; padding:0; list-style:none;
+  }
+  .passos li{
+    flex:1; background:var(--creme); border:1px solid #eeddc3; border-radius:16px;
+    padding:10px 8px; text-align:center; font-size:.82rem; line-height:1.35;
+  }
+  .passos .num{
+    display:flex; align-items:center; justify-content:center; width:26px; height:26px;
+    margin:0 auto 6px; border-radius:50%; background:var(--dourado); color:#fff;
+    font-weight:bold; font-size:.95rem;
+  }
+  form{margin-top:14px}
+  label.campo{display:block; margin-top:14px; font-size:.98rem; color:var(--marrom-esc)}
+  label.campo input{
+    display:block; width:100%; margin-top:6px; padding:14px 16px; font-size:1.05rem;
+    font-family:inherit; color:var(--texto); background:#fff;
+    border:2px solid #e8d3ae; border-radius:16px; outline:none;
+  }
+  label.campo input:focus{border-color:var(--dourado)}
+  label.campo input::placeholder{color:#bfa27c}
+  .rotulo-sexo{margin-top:20px; font-size:.98rem; color:var(--marrom-esc); text-align:center}
+  .escolha-sexo{display:flex; gap:12px; margin-top:10px}
+  .btn-sexo{
+    flex:1; min-height:64px; border-radius:20px; cursor:pointer; font-family:inherit;
+    font-size:1.15rem; border:3px solid transparent; transition:transform .15s ease, box-shadow .15s ease;
+    display:flex; align-items:center; justify-content:center; gap:8px;
+  }
+  .btn-sexo:active{transform:scale(.97)}
+  .btn-sexo:focus-visible{outline:3px solid var(--dourado); outline-offset:2px}
+  .btn-sexo.menina{background:var(--rosa-claro); color:#b03060}
+  .btn-sexo.menino{background:var(--azul-claro); color:#2563a8}
+  .btn-sexo.selecionado.menina{border-color:var(--rosa-forte); box-shadow:0 8px 20px rgba(227,93,146,.35); background:#ffd3e4}
+  .btn-sexo.selecionado.menino{border-color:var(--azul-forte); box-shadow:0 8px 20px rgba(74,144,217,.35); background:#c9e2f8}
+  .erro{
+    display:none; margin-top:16px; padding:12px 14px; border-radius:14px;
+    background:#fdecec; border:1px solid #f3b8b8; color:#8c2f2f;
+    font-size:.95rem; line-height:1.4; text-align:center;
+  }
+  .erro.visivel{display:block}
+  #btn-gerar{margin-top:22px; font-size:1.15rem}
+
+  /* ---------- link pronto ---------- */
+  .titulo-pronto{font-size:2rem; color:var(--marrom-esc)}
+  .texto-pronto{text-align:center; line-height:1.5; margin:10px 2px 18px; font-size:1.02rem}
+  .caixa-link{
+    width:100%; padding:13px 14px; font-size:.86rem; font-family:ui-monospace,Menlo,Consolas,monospace;
+    color:var(--marrom-esc); background:var(--creme); border:2px dashed #e3cda6;
+    border-radius:16px; word-break:break-all; resize:none; margin-bottom:16px;
+  }
+  .aviso-copiado{
+    display:none; margin-top:14px; text-align:center; font-size:.98rem; color:#1da851;
+  }
+  .aviso-copiado.visivel{display:block}
+
+  /* ---------- envelope ---------- */
+  .envelope-area{padding-top:8px}
+  .envelope-btn{
+    display:block; width:100%; background:none; border:none; cursor:pointer; padding:0;
+    font-family:inherit; position:relative;
+  }
+  .envelope-btn:focus-visible{outline:3px solid var(--dourado); outline-offset:4px; border-radius:20px}
+  .envelope-svg{width:100%; max-width:340px; display:block; margin:0 auto; filter:drop-shadow(0 14px 22px rgba(122,90,62,.25))}
+  .aba{transform-origin:170px 118px; transition:transform .7s ease}
+  .envelope-btn.abrindo .aba{transform:rotateX(72deg)}
+  .ursinho-envelope{transition:transform .7s ease}
+  .envelope-btn.abrindo .ursinho-envelope{transform:translateY(-26px)}
+  .texto-envelope{
+    text-align:center; font-size:1.28rem; letter-spacing:.06em; line-height:1.5;
+    color:var(--marrom-esc); margin-top:20px; text-transform:uppercase;
+  }
+  .texto-envelope .script{display:block; text-transform:none; letter-spacing:0; font-size:1.5rem; margin-top:4px}
+  .pulso{animation:pulso 1.8s ease-in-out infinite}
+  @keyframes pulso{0%,100%{transform:scale(1)} 50%{transform:scale(1.035)}}
+
+  /* ---------- convite ---------- */
+  .convite-texto{text-align:center; line-height:1.65; font-size:1.04rem; margin:14px 2px 0}
+  .convite-texto .destaque{
+    display:block; font-size:1.5rem; letter-spacing:.05em; color:var(--marrom-esc);
+    margin:14px 0 4px; text-transform:uppercase;
+  }
+  .convite-texto .rosa{color:var(--rosa-forte)} .convite-texto .azul{color:var(--azul-forte)}
+  .assinatura{text-align:center; margin-top:16px; font-size:1.05rem; line-height:1.5}
+  .assinatura .script{font-size:1.45rem}
+  .cena-baloes{display:flex; align-items:flex-end; justify-content:center; gap:2px; margin-top:6px}
+  .cena-baloes .balao{width:74px; animation:flutuar 3.4s ease-in-out infinite}
+  .cena-baloes .balao.azul-balao{animation-delay:1.2s}
+  @keyframes flutuar{0%,100%{transform:translateY(0) rotate(-2deg)} 50%{transform:translateY(-10px) rotate(2deg)}}
+  #btn-continuar{margin-top:22px}
+
+  /* ---------- raspadinha ---------- */
+  .raspa-titulo{text-align:center; line-height:1.55; font-size:1.02rem; text-transform:uppercase; letter-spacing:.03em; color:var(--marrom-esc)}
+  .raspa-nomes{
+    text-align:center; font-size:1.65rem; margin:12px 0 2px; letter-spacing:.04em; text-transform:uppercase;
+  }
+  .raspa-nomes .rosa{color:var(--rosa-forte)} .raspa-nomes .azul{color:var(--azul-forte)}
+  .raspa-instrucao{text-align:center; font-size:.98rem; margin:8px 0 0; line-height:1.45}
+  .placar{
+    display:flex; justify-content:center; align-items:center; gap:14px; margin:16px 0 4px;
+    font-size:1.12rem;
+  }
+  .placar .lado{display:flex; align-items:center; gap:7px; padding:7px 16px; border-radius:999px; font-weight:bold}
+  .placar .lado-rosa{background:var(--rosa-claro); color:#b03060}
+  .placar .lado-azul{background:var(--azul-claro); color:#2563a8}
+  .grade{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:14px;
+    max-width:330px; margin:16px auto 4px;
+  }
+  .circulo{
+    position:relative; aspect-ratio:1; border-radius:50%; overflow:hidden;
+    background:#fff; border:2px solid #eeddc3; box-shadow:inset 0 0 0 4px #fdf6ea, 0 6px 14px rgba(122,90,62,.15);
+    touch-action:none; user-select:none; -webkit-user-select:none;
+  }
+  .circulo .premio{
+    position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+  }
+  .circulo .premio svg{width:72%; height:72%}
+  .circulo canvas{position:absolute; inset:0; width:100%; height:100%; transition:opacity .45s ease}
+  .circulo.revelado canvas{opacity:0; pointer-events:none}
+  .circulo.travado{opacity:.45; filter:grayscale(.4)}
+  .circulo.venceu{border-color:var(--dourado); box-shadow:0 0 0 4px var(--dourado-claro), 0 8px 18px rgba(217,164,65,.45)}
+
+  /* ---------- revelação ---------- */
+  .revelacao-fundo{border-radius:20px; padding:22px 12px 8px; margin-top:2px; transition:background .6s ease}
+  .revelacao-fundo.menina{background:linear-gradient(180deg,#fde3ee,#fff5f9)}
+  .revelacao-fundo.menino{background:linear-gradient(180deg,#e0eefb,#f4f9ff)}
+  .vem-ai{text-align:center; font-size:1.1rem; letter-spacing:.14em; text-transform:uppercase; color:var(--marrom)}
+  .e-sexo{text-align:center; font-size:2.1rem; margin-top:6px; color:var(--marrom-esc)}
+  .nome-bebe{
+    text-align:center; font-size:3rem; line-height:1.1; margin-top:4px;
+    text-transform:uppercase; letter-spacing:.03em; word-break:break-word;
+  }
+  .nome-bebe.menina{color:var(--rosa-forte)} .nome-bebe.menino{color:var(--azul-forte)}
+  .acoes-final{margin-top:20px}
+
+  .barra-teste{
+    display:none; margin-bottom:14px; padding:10px 12px; border-radius:14px;
+    background:#fff4d6; border:1px solid #ecd28a; text-align:center; font-size:.92rem;
+  }
+  .barra-teste.visivel{display:block}
+  .barra-teste button{
+    margin-left:8px; font-family:inherit; font-size:.92rem; cursor:pointer;
+    background:#fff; border:1.5px solid var(--dourado); color:var(--marrom-esc);
+    border-radius:999px; padding:6px 14px;
+  }
+  #confetes{position:fixed; inset:0; pointer-events:none; z-index:50}
+  .rodape{text-align:center; margin-top:22px; font-size:.85rem; color:#bfa27c}
+
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.001s !important; animation-iteration-count:1 !important; transition-duration:.001s !important}
+  }
+</style>
+</head>
+<body>
+
+<!-- Ilustrações próprias em SVG -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="ursinho">
+      <circle cx="52" cy="38" r="20" fill="#b98a5e"/><circle cx="52" cy="38" r="10" fill="#e8c39a"/>
+      <circle cx="128" cy="38" r="20" fill="#b98a5e"/><circle cx="128" cy="38" r="10" fill="#e8c39a"/>
+      <ellipse cx="38" cy="128" rx="17" ry="26" fill="#a97c50" transform="rotate(24 38 128)"/>
+      <ellipse cx="142" cy="128" rx="17" ry="26" fill="#a97c50" transform="rotate(-24 142 128)"/>
+      <ellipse cx="58" cy="182" rx="22" ry="15" fill="#a97c50"/>
+      <ellipse cx="122" cy="182" rx="22" ry="15" fill="#a97c50"/>
+      <ellipse cx="58" cy="184" rx="11" ry="7" fill="#e8c39a"/>
+      <ellipse cx="122" cy="184" rx="11" ry="7" fill="#e8c39a"/>
+      <ellipse cx="90" cy="140" rx="46" ry="50" fill="#b98a5e"/>
+      <ellipse cx="90" cy="150" rx="28" ry="34" fill="#f0d7b4"/>
+      <circle cx="90" cy="72" r="46" fill="#c19368"/>
+      <ellipse cx="90" cy="90" rx="21" ry="16" fill="#f0d7b4"/>
+      <ellipse cx="90" cy="83" rx="7" ry="5" fill="#5d422c"/>
+      <path d="M90 88 q0 7 -8 8 M90 88 q0 7 8 8" stroke="#5d422c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <circle cx="72" cy="66" r="5" fill="#3d2a1a"/><circle cx="108" cy="66" r="5" fill="#3d2a1a"/>
+      <circle cx="73.6" cy="64.4" r="1.7" fill="#fff"/><circle cx="109.6" cy="64.4" r="1.7" fill="#fff"/>
+      <circle cx="58" cy="82" r="7" fill="#f2a9c4" opacity=".65"/>
+      <circle cx="122" cy="82" r="7" fill="#f2a9c4" opacity=".65"/>
+      <path d="M90 118 l-16 -10 q-4 12 4 18 l12 -4 l12 4 q8 -6 4 -18 z" fill="#e35d92"/>
+      <circle cx="90" cy="120" r="5" fill="#c94a7d"/>
+    </g>
+    <g id="balao">
+      <path d="M50 8 C76 8 92 28 92 52 C92 80 68 98 50 112 C32 98 8 80 8 52 C8 28 24 8 50 8 Z" fill="currentColor"/>
+      <ellipse cx="34" cy="38" rx="10" ry="16" fill="#fff" opacity=".35" transform="rotate(-18 34 38)"/>
+      <path d="M44 112 h12 l-6 10 z" fill="currentColor"/>
+      <path d="M50 122 q-8 14 0 26 q8 12 0 24" stroke="#bfa27c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="florzinha">
+      <path d="M4 26 Q26 8 52 24" stroke="#9dbb8a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <g><circle cx="14" cy="16" r="6" fill="#f6b8d0"/><circle cx="14" cy="16" r="2.6" fill="#f3cd7e"/></g>
+      <g><circle cx="30" cy="10" r="7" fill="#f28bb4"/><circle cx="30" cy="10" r="3" fill="#fff3c9"/></g>
+      <g><circle cx="45" cy="17" r="6" fill="#a9cdec"/><circle cx="45" cy="17" r="2.6" fill="#f3cd7e"/></g>
+      <ellipse cx="22" cy="22" rx="6" ry="3.4" fill="#b7d3a4" transform="rotate(-24 22 22)"/>
+      <ellipse cx="38" cy="23" rx="6" ry="3.4" fill="#b7d3a4" transform="rotate(20 38 23)"/>
+    </g>
+    <g id="carrinho">
+      <path d="M18 30 a30 30 0 0 1 46 -22 l-6 26 z" fill="currentColor" opacity=".55"/>
+      <path d="M14 36 h58 l-8 26 a8 8 0 0 1 -8 6 H30 a8 8 0 0 1 -8 -6 z" fill="currentColor"/>
+      <path d="M14 36 h58" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+      <path d="M30 68 l-8 14 M58 68 l8 14" stroke="#8a6a4a" stroke-width="4.4" stroke-linecap="round"/>
+      <circle cx="20" cy="88" r="8" fill="#8a6a4a"/><circle cx="20" cy="88" r="3.4" fill="#e8c39a"/>
+      <circle cx="68" cy="88" r="8" fill="#8a6a4a"/><circle cx="68" cy="88" r="3.4" fill="#e8c39a"/>
+      <path d="M72 36 q16 -4 18 -18" stroke="#8a6a4a" stroke-width="4.4" fill="none" stroke-linecap="round"/>
+      <path d="M44 22 c-3 -6 -14 -5 -14 2 c0 6 8 9 14 14 c6 -5 14 -8 14 -14 c0 -7 -11 -8 -14 -2z" fill="#fff" opacity=".9"/>
+    </g>
+    <path id="coracao" d="M50 88 C20 62 8 44 8 28 C8 13 19 4 32 4 C42 4 48 10 50 16 C52 10 58 4 68 4 C81 4 92 13 92 28 C92 44 80 62 50 88 Z"/>
+  </defs>
+</svg>
+
+<main class="cartao">
+  <div class="flores" aria-hidden="true">
+    <svg viewBox="0 0 56 30"><use href="#florzinha"/></svg>
+    <svg class="dir" viewBox="0 0 56 30"><use href="#florzinha"/></svg>
+  </div>
+
+  <div class="barra-teste" id="barra-teste">
+    Você está testando como convidado.
+    <button type="button" id="btn-voltar-pronto">Voltar ao link pronto</button>
+  </div>
+
+  <!-- ============ GUARDIÃO ============ -->
+  <section class="tela" id="tela-guardiao" aria-labelledby="titulo-guardiao">
+    <svg class="ursinho" width="118" height="132" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
+    <h1 class="titulo-guardiao" id="titulo-guardiao">Você guarda o segredo?</h1>
+    <p class="sub-guardiao">Os pais só descobrem ao abrir o link que você enviar. 💌</p>
+    <ol class="passos">
+      <li><span class="num">1</span>Preencha os nomes e marque menina ou menino</li>
+      <li><span class="num">2</span>Toque em “Gerar link”</li>
+      <li><span class="num">3</span>Envie o link pronto para os pais</li>
+    </ol>
+    <form id="form-guardiao" novalidate>
+      <label class="campo">Nome da mamãe
+        <input type="text" id="campo-mae" placeholder="Nome da mamãe" autocomplete="off" maxlength="40">
+      </label>
+      <label class="campo">Nome do papai
+        <input type="text" id="campo-pai" placeholder="Nome do papai" autocomplete="off" maxlength="40">
+      </label>
+      <label class="campo">Nome se for menina
+        <input type="text" id="campo-menina" placeholder="Nome se for menina" autocomplete="off" maxlength="40">
+      </label>
+      <label class="campo">Nome se for menino
+        <input type="text" id="campo-menino" placeholder="Nome se for menino" autocomplete="off" maxlength="40">
+      </label>
+      <p class="rotulo-sexo" id="rotulo-sexo">E o segredo é…</p>
+      <div class="escolha-sexo" role="group" aria-labelledby="rotulo-sexo">
+        <button type="button" class="btn-sexo menina" id="btn-menina" aria-pressed="false">🎀 Menina</button>
+        <button type="button" class="btn-sexo menino" id="btn-menino" aria-pressed="false">🧢 Menino</button>
+      </div>
+      <p class="erro" id="erro-form" role="alert"></p>
+      <button type="submit" class="btn btn-principal" id="btn-gerar">Gerar link ✨</button>
+    </form>
+  </section>
+
+  <!-- ============ LINK PRONTO ============ -->
+  <section class="tela" id="tela-pronto" aria-labelledby="titulo-pronto">
+    <svg class="ursinho" width="104" height="116" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
+    <h2 class="titulo-pronto" id="titulo-pronto">Link pronto! 🎉</h2>
+    <p class="texto-pronto">Agora é só enviar para os pais. Eles vão abrir o envelope, raspar os círculos e descobrir a surpresa. 🧸</p>
+    <textarea class="caixa-link" id="caixa-link" readonly rows="3" aria-label="Link gerado, pronto para enviar"></textarea>
+    <a class="btn btn-whats" id="btn-whats" href="#" target="_blank" rel="noopener">💬 Enviar no WhatsApp</a>
+    <button type="button" class="btn btn-compartilhar" id="btn-compartilhar">📲 Compartilhar link</button>
+    <button type="button" class="btn btn-copiar" id="btn-copiar">🔗 Copiar link</button>
+    <p class="aviso-copiado" id="aviso-copiado" role="status"></p>
+    <div class="secundarios">
+      <button type="button" class="link-discreto" id="btn-testar">Testar como convidado</button>
+      <button type="button" class="link-discreto" id="btn-corrigir">Corrigir informações</button>
+    </div>
+  </section>
+
+  <!-- ============ ERRO ============ -->
+  <section class="tela" id="tela-erro" aria-labelledby="titulo-erro">
+    <svg class="ursinho" width="104" height="116" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
+    <h2 class="titulo-pronto" id="titulo-erro">Ops! Esse link não abriu 😢</h2>
+    <p class="texto-pronto">Parece que o link veio incompleto ou foi cortado no caminho. Peça para quem enviou mandar o link de novo, inteirinho.</p>
+    <button type="button" class="btn btn-principal" id="btn-criar-novo">Criar um chá revelação</button>
+  </section>
+
+  <!-- ============ ENVELOPE ============ -->
+  <section class="tela envelope-area" id="tela-envelope" aria-labelledby="texto-envelope">
+    <button type="button" class="envelope-btn pulso" id="btn-envelope" aria-label="Abrir o envelope e descobrir o segredo">
+      <svg class="envelope-svg" viewBox="0 0 340 300" role="img" aria-label="Envelope com um ursinho e um coração">
+        <g class="ursinho-envelope">
+          <svg x="95" y="6" width="150" height="167" viewBox="0 0 180 200"><use href="#ursinho"/></svg>
+        </g>
+        <rect x="30" y="118" width="280" height="160" rx="16" fill="#f3e2c7" stroke="#ddc096" stroke-width="2"/>
+        <path d="M30 134 L170 224 L310 134 L310 262 a16 16 0 0 1 -16 16 H46 a16 16 0 0 1 -16 -16 Z" fill="#eed9b8"/>
+        <path d="M30 278 L140 196 M310 278 L200 196" stroke="#ddc096" stroke-width="2" fill="none"/>
+        <g class="aba">
+          <path d="M30 118 h280 L170 214 Z" fill="#e7cf9f" stroke="#ddc096" stroke-width="2"/>
+        </g>
+        <g transform="translate(145,178) scale(.5)">
+          <use href="#coracao" fill="#e35d92"/>
+        </g>
+        <g transform="translate(52,132) scale(.32)"><use href="#coracao" fill="#f28bb4" opacity=".8"/></g>
+        <g transform="translate(258,132) scale(.32)"><use href="#coracao" fill="#7db8e8" opacity=".8"/></g>
+      </svg>
+    </button>
+    <p class="texto-envelope" id="texto-envelope">
+      Clique no envelope<br>e descubra um segredo
+      <span class="script">tem uma surpresa pra você…</span>
+    </p>
+  </section>
+
+  <!-- ============ CONVITE ============ -->
+  <section class="tela" id="tela-convite" aria-label="Convite do chá revelação">
+    <div class="cena-baloes" aria-hidden="true">
+      <svg class="balao" viewBox="0 0 100 176" style="color:#f28bb4"><use href="#balao"/></svg>
+      <svg class="ursinho" width="132" height="147" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
+      <svg class="balao azul-balao" viewBox="0 0 100 176" style="color:#7db8e8"><use href="#balao"/></svg>
+    </div>
+    <p class="convite-texto">
+      UMA PEQUENA VIDA ESTÁ CRESCENDO<br>
+      E UM GRANDE AMOR <span class="script" style="font-size:1.25rem">já transformou nossos corações.</span><br>
+      AGORA CHEGOU A HORA DE DESCOBRIR QUEM ESTÁ TORNANDO NOSSOS DIAS AINDA MAIS ESPECIAIS.
+      <span class="destaque"><span class="rosa">Menina</span> ou <span class="azul">Menino</span>?</span>
+      CONTINUE E DESCUBRA QUEM ESTÁ CHEGANDO<br>
+      <span class="script" style="font-size:1.25rem">para completar nossa família.</span>
+    </p>
+    <p class="assinatura">Com carinho,<br><span class="script" id="assinatura-convite"></span></p>
+    <button type="button" class="btn btn-principal" id="btn-continuar">Clique para continuar 💌</button>
+  </section>
+
+  <!-- ============ RASPADINHA ============ -->
+  <section class="tela" id="tela-raspa" aria-label="Raspadinha da revelação">
+    <p class="raspa-titulo" id="raspa-titulo"></p>
+    <p class="raspa-nomes" id="raspa-nomes"></p>
+    <p class="raspa-instrucao">Raspe os círculos dourados com o dedo, encontre a sequência e descubra! ✨</p>
+    <div class="placar" aria-live="polite">
+      <span class="lado lado-rosa">💗 Rosa <span id="placar-rosa">0</span></span>
+      <span aria-hidden="true">×</span>
+      <span class="lado lado-azul"><span id="placar-azul">0</span> Azul 💙</span>
+    </div>
+    <div class="grade" id="grade" role="group" aria-label="Nove círculos dourados para raspar"></div>
+  </section>
+
+  <!-- ============ REVELAÇÃO ============ -->
+  <section class="tela" id="tela-revelacao" aria-label="Revelação">
+    <div class="revelacao-fundo" id="revelacao-fundo">
+      <div class="cena-baloes" aria-hidden="true">
+        <svg class="balao" id="balao-final-1" viewBox="0 0 100 176"><use href="#balao"/></svg>
+        <svg class="ursinho" width="126" height="140" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
+        <svg class="balao azul-balao" id="balao-final-2" viewBox="0 0 100 176"><use href="#balao"/></svg>
+      </div>
+      <p class="vem-ai">Vem aí</p>
+      <h2 class="e-sexo" id="e-sexo"></h2>
+      <p class="nome-bebe" id="nome-bebe"></p>
+      <p class="assinatura">Com carinho,<br><span class="script" id="assinatura-final"></span></p>
+    </div>
+    <div class="acoes-final">
+      <button type="button" class="btn btn-compartilhar" id="btn-compartilhar-familia">📲 Compartilhar com a família</button>
+      <p class="aviso-copiado" id="aviso-copiado-final" role="status"></p>
+      <button type="button" class="btn btn-copiar" id="btn-rever">↺ Rever a revelação</button>
+      <button type="button" class="link-discreto" id="btn-criar-meu">Criar o meu chá revelação</button>
+    </div>
+  </section>
+
+  <p class="rodape">Feito com carinho 🧸</p>
+</main>
+
+<canvas id="confetes" aria-hidden="true"></canvas>
+
+<script>
+'use strict';
+var CANONICAL = 'https://dayviceo.github.io/cha-revelacao/';
+
+// __PURE_START__
+// Codificação ofuscada: JSON -> XOR -> base64url (sem +, / ou =).
+var CHAVE = 'cha-revelacao-segredo';
+function codificar(dados){
+  var texto = JSON.stringify(dados);
+  var bytes = new TextEncoder().encode(texto);
+  var chave = new TextEncoder().encode(CHAVE);
+  var saida = new Uint8Array(bytes.length);
+  for (var i = 0; i < bytes.length; i++) saida[i] = bytes[i] ^ chave[i % chave.length];
+  var bin = '';
+  for (var j = 0; j < saida.length; j++) bin += String.fromCharCode(saida[j]);
+  return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+function decodificar(codigo){
+  try{
+    var b64 = String(codigo).replace(/-/g, '+').replace(/_/g, '/');
+    while (b64.length % 4) b64 += '=';
+    var bin = atob(b64);
+    var chave = new TextEncoder().encode(CHAVE);
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i) ^ chave[i % chave.length];
+    var dados = JSON.parse(new TextDecoder().decode(bytes));
+    if (!dados || !dados.m || !dados.p || !dados.g || !dados.b) return null;
+    if (dados.s !== 'f' && dados.s !== 'm') return null;
+    return dados;
+  }catch(e){ return null; }
+}
+// Sequência da raspadinha: 4 primeiras = 2 rosa + 2 azul embaralhadas; 5ª = cor vencedora.
+function montarSequencia(corVencedora, aleatorio){
+  var outra = corVencedora === 'rosa' ? 'azul' : 'rosa';
+  var primeiras = [corVencedora, corVencedora, outra, outra];
+  var rnd = aleatorio || Math.random;
+  for (var i = primeiras.length - 1; i > 0; i--){
+    var j = Math.floor(rnd() * (i + 1));
+    var tmp = primeiras[i]; primeiras[i] = primeiras[j]; primeiras[j] = tmp;
+  }
+  primeiras.push(corVencedora);
+  return primeiras;
+}
+// __PURE_END__
+
+function $(id){ return document.getElementById(id); }
+function mostrarTela(id){
+  var telas = document.querySelectorAll('.tela');
+  for (var i = 0; i < telas.length; i++) telas[i].classList.remove('ativa');
+  $(id).classList.add('ativa');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function escaparHtml(s){
+  return String(s).replace(/[&<>"']/g, function(c){
+    return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c];
+  });
+}
+
+var sexoEscolhido = null;      // 'f' | 'm' no formulário do guardião
+var dadosAtuais = null;        // dados do convidado em exibição
+var linkFinal = '';            // link gerado pelo guardião
+var modoTeste = false;         // guardião testando como convidado
+
+/* ================= GUARDIÃO ================= */
+function selecionarSexo(sexo){
+  sexoEscolhido = sexo;
+  $('btn-menina').classList.toggle('selecionado', sexo === 'f');
+  $('btn-menino').classList.toggle('selecionado', sexo === 'm');
+  $('btn-menina').setAttribute('aria-pressed', sexo === 'f' ? 'true' : 'false');
+  $('btn-menino').setAttribute('aria-pressed', sexo === 'm' ? 'true' : 'false');
+}
+$('btn-menina').addEventListener('click', function(){ selecionarSexo('f'); });
+$('btn-menino').addEventListener('click', function(){ selecionarSexo('m'); });
+
+$('form-guardiao').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var mae = $('campo-mae').value.trim();
+  var pai = $('campo-pai').value.trim();
+  var menina = $('campo-menina').value.trim();
+  var menino = $('campo-menino').value.trim();
+  var erro = $('erro-form');
+  var faltando = [];
+  if (!mae) faltando.push('o nome da mamãe');
+  if (!pai) faltando.push('o nome do papai');
+  if (!menina) faltando.push('o nome se for menina');
+  if (!menino) faltando.push('o nome se for menino');
+  if (!sexoEscolhido) faltando.push('marcar se é menina ou menino');
+  if (faltando.length){
+    erro.textContent = 'Falta só ' + faltando.join(', ').replace(/, ([^,]*)$/, ' e $1') + '. 💌';
+    erro.classList.add('visivel');
+    return;
+  }
+  erro.classList.remove('visivel');
+  var dados = { m: mae, p: pai, g: menina, b: menino, s: sexoEscolhido };
+  linkFinal = CANONICAL + '?r=' + codificar(dados);
+  dadosAtuais = dados;
+  $('caixa-link').value = linkFinal;
+  var mensagem = 'Preparei uma surpresa pra vocês 🧸 Abram o link e descubram: ' + linkFinal;
+  $('btn-whats').href = 'https://wa.me/?text=' + encodeURIComponent(mensagem);
+  esconderAvisos();
+  mostrarTela('tela-pronto');
+});
+
+function esconderAvisos(){
+  $('aviso-copiado').classList.remove('visivel');
+  $('aviso-copiado-final').classList.remove('visivel');
+}
+function mostrarAviso(id, texto){
+  var el = $(id);
+  el.textContent = texto;
+  el.classList.add('visivel');
+}
+
+function copiarTexto(texto){
+  function fallback(){
+    var ta = document.createElement('textarea');
+    ta.value = texto;
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus(); ta.select();
+    var ok = false;
+    try{ ok = document.execCommand('copy'); }catch(e){ ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(texto).then(function(){ return true; }, function(){ return fallback(); });
+  }
+  return Promise.resolve(fallback());
+}
+
+// Compartilha pela folha nativa do aparelho; se não der, copia e avisa.
+function compartilhar(url, avisoId){
+  var dadosShare = {
+    title: 'Chá Revelação Interativo 🧸',
+    text: 'Preparei uma surpresa pra vocês 🧸 Abram o link e descubram:',
+    url: url
+  };
+  function copiarEAvisar(){
+    copiarTexto(dadosShare.text + ' ' + url).then(function(){
+      mostrarAviso(avisoId, 'Link copiado! É só colar onde quiser enviar. 💌');
+    });
+  }
+  if (navigator.share){
+    navigator.share(dadosShare).catch(function(e){
+      if (e && e.name === 'AbortError') return; // pessoa fechou a folha, tudo bem
+      copiarEAvisar();
+    });
+  } else {
+    copiarEAvisar();
+  }
+}
+
+$('btn-compartilhar').addEventListener('click', function(){ compartilhar(linkFinal, 'aviso-copiado'); });
+$('btn-copiar').addEventListener('click', function(){
+  copiarTexto(linkFinal).then(function(){ mostrarAviso('aviso-copiado', 'Link copiado! 💌'); });
+});
+$('btn-corrigir').addEventListener('click', function(){ mostrarTela('tela-guardiao'); });
+$('btn-testar').addEventListener('click', function(){
+  modoTeste = true;
+  $('barra-teste').classList.add('visivel');
+  iniciarConvidado(dadosAtuais);
+});
+$('btn-voltar-pronto').addEventListener('click', function(){
+  modoTeste = false;
+  $('barra-teste').classList.remove('visivel');
+  mostrarTela('tela-pronto');
+});
+$('btn-criar-novo').addEventListener('click', function(){ location.href = CANONICAL; });
+$('btn-criar-meu').addEventListener('click', function(){ location.href = CANONICAL; });
+
+/* ================= CONVIDADO ================= */
+function iniciarConvidado(dados){
+  dadosAtuais = dados;
+  $('assinatura-convite').textContent = 'Mamãe ' + dados.m + ' e Papai ' + dados.p;
+  $('assinatura-final').textContent = 'Mamãe ' + dados.m + ' e Papai ' + dados.p;
+  $('raspa-titulo').innerHTML =
+    'Mamãe ' + escaparHtml(dados.m) + ' e Papai ' + escaparHtml(dados.p) +
+    ' estão ansiosos para descobrir junto com você…';
+  $('raspa-nomes').innerHTML =
+    '<span class="rosa">' + escaparHtml(dados.g) + '</span> ou <span class="azul">' + escaparHtml(dados.b) + '</span>?';
+  var btn = $('btn-envelope');
+  btn.classList.remove('abrindo');
+  btn.classList.add('pulso');
+  mostrarTela('tela-envelope');
+}
+
+$('btn-envelope').addEventListener('click', function(){
+  var btn = $('btn-envelope');
+  if (btn.classList.contains('abrindo')) return;
+  btn.classList.remove('pulso');
+  btn.classList.add('abrindo');
+  setTimeout(function(){ mostrarTela('tela-convite'); }, 750);
+});
+$('btn-continuar').addEventListener('click', function(){
+  montarRaspadinha();
+  mostrarTela('tela-raspa');
+});
+
+/* ---------- raspadinha ---------- */
+var sequencia = [];
+var proximaCor = 0;
+var placar = { rosa: 0, azul: 0 };
+var decidido = false;
+
+function montarRaspadinha(){
+  var corVencedora = dadosAtuais.s === 'f' ? 'rosa' : 'azul';
+  sequencia = montarSequencia(corVencedora);
+  proximaCor = 0;
+  placar = { rosa: 0, azul: 0 };
+  decidido = false;
+  atualizarPlacar();
+  var grade = $('grade');
+  grade.innerHTML = '';
+  for (var i = 0; i < 9; i++) grade.appendChild(criarCirculo(i));
+}
+
+function atualizarPlacar(){
+  $('placar-rosa').textContent = placar.rosa;
+  $('placar-azul').textContent = placar.azul;
+}
+
+function criarCirculo(indice){
+  var celula = document.createElement('div');
+  celula.className = 'circulo';
+  celula.setAttribute('role', 'button');
+  celula.setAttribute('tabindex', '0');
+  celula.setAttribute('aria-label', 'Círculo dourado ' + (indice + 1) + ' para raspar');
+
+  var premio = document.createElement('div');
+  premio.className = 'premio';
+  premio.innerHTML = '<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#carrinho"/></svg>';
+  celula.appendChild(premio);
+
+  var canvas = document.createElement('canvas');
+  canvas.width = 220; canvas.height = 220;
+  celula.appendChild(canvas);
+  pintarDourado(canvas);
+
+  var cor = null;          // atribuída no primeiro toque, pela ordem de raspar
+  var revelado = false;
+  var raspando = false;
+  var ultimo = null;
+
+  function atribuirCor(){
+    if (cor || decidido) return;
+    cor = sequencia[proximaCor++];
+    premio.style.color = cor === 'rosa' ? '#e35d92' : '#4a90d9';
+    premio.style.background = cor === 'rosa' ? '#fde3ee' : '#e0eefb';
+  }
+  function revelar(){
+    if (revelado || !cor) return;
+    revelado = true;
+    celula.classList.add('revelado');
+    placar[cor]++;
+    atualizarPlacar();
+    if (placar[cor] >= 3 && !decidido){
+      decidido = true;
+      celula.classList.add('venceu');
+      travarRestantes();
+      celebrar(cor);
+      if (navigator.vibrate) navigator.vibrate([80, 60, 160]);
+      setTimeout(mostrarRevelacao, 1250);
+    }
+  }
+  function posicao(ev){
+    var r = canvas.getBoundingClientRect();
+    return {
+      x: (ev.clientX - r.left) * (canvas.width / r.width),
+      y: (ev.clientY - r.top) * (canvas.height / r.height)
+    };
+  }
+  function apagar(p){
+    var ctx = canvas.getContext('2d');
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.lineWidth = 64;
+    ctx.beginPath();
+    if (ultimo) ctx.moveTo(ultimo.x, ultimo.y); else ctx.moveTo(p.x, p.y);
+    ctx.lineTo(p.x, p.y);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, 32, 0, Math.PI * 2);
+    ctx.fill();
+    ultimo = p;
+  }
+  function fracaoApagada(){
+    var ctx = canvas.getContext('2d');
+    var img = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+    var total = 0, apagados = 0;
+    for (var i = 3; i < img.length; i += 16){ total++; if (img[i] === 0) apagados++; }
+    return total ? apagados / total : 0;
+  }
+  function checar(){
+    if (!revelado && cor && fracaoApagada() >= 0.18) revelar();
+  }
+
+  celula.addEventListener('pointerdown', function(ev){
+    if (decidido || revelado) return;
+    ev.preventDefault();
+    atribuirCor();
+    raspando = true;
+    ultimo = null;
+    try{ celula.setPointerCapture(ev.pointerId); }catch(e){}
+    apagar(posicao(ev));
+    checar();
+  });
+  celula.addEventListener('pointermove', function(ev){
+    if (!raspando || revelado) return;
+    ev.preventDefault();
+    apagar(posicao(ev));
+    checar();
+  });
+  function parar(){ raspando = false; ultimo = null; checar(); }
+  celula.addEventListener('pointerup', parar);
+  celula.addEventListener('pointercancel', parar);
+  celula.addEventListener('keydown', function(ev){
+    if ((ev.key === 'Enter' || ev.key === ' ') && !decidido && !revelado){
+      ev.preventDefault();
+      atribuirCor();
+      revelar();
+    }
+  });
+  return celula;
+}
+
+function pintarDourado(canvas){
+  var ctx = canvas.getContext('2d');
+  var g = ctx.createRadialGradient(80, 70, 20, 110, 110, 150);
+  g.addColorStop(0, '#f7dc9a');
+  g.addColorStop(.55, '#e9bc5c');
+  g.addColorStop(1, '#c9922e');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = 'rgba(255,255,255,.75)';
+  var pontos = [[45,50],[90,35],[150,55],[185,95],[60,120],[120,105],[170,160],[85,175],[140,190],[40,180]];
+  for (var i = 0; i < pontos.length; i++){
+    var x = pontos[i][0], y = pontos[i][1];
+    ctx.beginPath();
+    ctx.moveTo(x, y - 9); ctx.lineTo(x + 3, y - 3); ctx.lineTo(x + 9, y);
+    ctx.lineTo(x + 3, y + 3); ctx.lineTo(x, y + 9); ctx.lineTo(x - 3, y + 3);
+    ctx.lineTo(x - 9, y); ctx.lineTo(x - 3, y - 3);
+    ctx.closePath(); ctx.fill();
+  }
+  ctx.fillStyle = 'rgba(122,82,20,.85)';
+  ctx.font = 'bold 44px Georgia, serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText('?', 110, 114);
+}
+
+function travarRestantes(){
+  var circulos = document.querySelectorAll('.circulo');
+  for (var i = 0; i < circulos.length; i++){
+    if (!circulos[i].classList.contains('revelado')) circulos[i].classList.add('travado');
+  }
+}
+
+/* ---------- confetes ---------- */
+function celebrar(cor){
+  var canvas = $('confetes');
+  var ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  var cores = cor === 'rosa'
+    ? ['#e35d92', '#f28bb4', '#f6b8d0', '#f3cd7e', '#ffffff']
+    : ['#4a90d9', '#7db8e8', '#a9cdec', '#f3cd7e', '#ffffff'];
+  var pecas = [];
+  var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var quantidade = reduzido ? 40 : 150;
+  for (var i = 0; i < quantidade; i++){
+    pecas.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * canvas.height * .5,
+      w: 6 + Math.random() * 7,
+      h: 9 + Math.random() * 9,
+      vy: 2.2 + Math.random() * 3.2,
+      vx: -1.4 + Math.random() * 2.8,
+      giro: Math.random() * Math.PI,
+      vgiro: -.12 + Math.random() * .24,
+      cor: cores[i % cores.length]
+    });
+  }
+  var inicio = null;
+  function quadro(ts){
+    if (!inicio) inicio = ts;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    var vivos = false;
+    for (var j = 0; j < pecas.length; j++){
+      var p = pecas[j];
+      p.y += p.vy; p.x += p.vx; p.giro += p.vgiro;
+      if (p.y < canvas.height + 30) vivos = true;
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.giro);
+      ctx.fillStyle = p.cor;
+      ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      ctx.restore();
+    }
+    if (vivos && ts - inicio < 6000) requestAnimationFrame(quadro);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  requestAnimationFrame(quadro);
+}
+
+/* ---------- revelação ---------- */
+function mostrarRevelacao(){
+  var menina = dadosAtuais.s === 'f';
+  $('revelacao-fundo').className = 'revelacao-fundo ' + (menina ? 'menina' : 'menino');
+  $('e-sexo').textContent = menina ? 'É menina! 🎀' : 'É menino! 🧢';
+  var nome = $('nome-bebe');
+  nome.textContent = menina ? dadosAtuais.g : dadosAtuais.b;
+  nome.className = 'nome-bebe ' + (menina ? 'menina' : 'menino');
+  var corBalao = menina ? '#f28bb4' : '#7db8e8';
+  var corBalao2 = menina ? '#e35d92' : '#4a90d9';
+  $('balao-final-1').style.color = corBalao;
+  $('balao-final-2').style.color = corBalao2;
+  esconderAvisos();
+  mostrarTela('tela-revelacao');
+  celebrar(menina ? 'rosa' : 'azul');
+}
+
+function linkParaCompartilhar(){
+  if (modoTeste && linkFinal) return linkFinal;
+  if (/[?&]r=/.test(location.search)) return location.href;
+  if (dadosAtuais) return CANONICAL + '?r=' + codificar(dadosAtuais);
+  return CANONICAL;
+}
+$('btn-compartilhar-familia').addEventListener('click', function(){
+  compartilhar(linkParaCompartilhar(), 'aviso-copiado-final');
+});
+$('btn-rever').addEventListener('click', function(){ iniciarConvidado(dadosAtuais); });
+
+/* ================= ROTEAMENTO ================= */
+function codigoDaUrl(){
+  var params = new URLSearchParams(location.search);
+  if (params.get('r')) return params.get('r');
+  var m = location.hash.match(/[#&]r=([^&]+)/);
+  if (m) return decodeURIComponent(m[1]);
+  return null;
+}
+(function iniciar(){
+  var codigo = codigoDaUrl();
+  if (!codigo){ mostrarTela('tela-guardiao'); return; }
+  var dados = decodificar(codigo);
+  if (!dados){ mostrarTela('tela-erro'); return; }
+  iniciarConvidado(dados);
+})();
+</script>
+</body>
+</html>
