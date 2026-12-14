@@ -1049,6 +1049,7 @@ function finalizarVelha(linha, cor){
   $('linha-velha-frente').setAttribute('stroke', cor === 'rosa' ? '#b3125f' : '#075ead');
   $('linha-velha').classList.add('visivel');
   var msg = $('mensagem-velha');
+  $('status-velha').textContent = '';
   msg.textContent = cor === 'rosa' ? 'Rosa fez a velha! 💗' : 'Azul fez a velha! 💙';
   msg.className = 'mensagem-velha visivel ' + cor;
   celebrar(cor);
