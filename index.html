@@ -3,52 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Chá Revelação Interativo 🧸</title>
-<meta name="description" content="Uma surpresa especial espera por você. Abra o envelope, raspe os círculos e descubra quem está chegando!">
-<meta property="og:title" content="Chá Revelação Interativo 🧸">
-<meta property="og:description" content="Uma surpresa especial espera por você. Abra o envelope, raspe os círculos e descubra quem está chegando!">
+<title>Chá Revelação Interativo 🐝</title>
+<meta name="description" content="Uma surpresa especial espera por você. Abra o envelope, raspe as células de favo e descubra quem está chegando!">
+<meta property="og:title" content="Chá Revelação Interativo 🐝">
+<meta property="og:description" content="Uma surpresa especial espera por você. Abra o envelope, raspe as células de favo e descubra quem está chegando!">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#f7ead9">
+<meta name="theme-color" content="#f7dfae">
 <style>
   :root{
-    --creme:#fbf3e6; --creme2:#f7ead9; --papel:#fffaf1;
-    --marrom:#7a5a3e; --marrom-esc:#5d422c; --texto:#4a3826;
+    --creme:#fdf3dc; --creme2:#f9e7c3; --papel:rgba(255,250,238,.96);
+    --mel:#f5a623; --mel-claro:#ffcf3f; --ambar:#e8890c; --laranja:#f07f13;
+    --marrom:#7a4d16; --marrom-esc:#5a380e; --texto:#4a2f10;
     --rosa:#f28bb4; --rosa-forte:#e35d92; --rosa-claro:#fde3ee;
     --azul:#7db8e8; --azul-forte:#4a90d9; --azul-claro:#e0eefb;
-    --dourado:#d9a441; --dourado-claro:#f3cd7e;
-    --sombra:0 18px 45px rgba(122,90,62,.22);
-    --raio:26px;
+    --dourado:#d99413; --dourado-claro:#f6cf7d;
+    --sombra:0 22px 55px rgba(122,77,22,.28);
+    --raio:28px;
+    --favos:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280' viewBox='0 0 280 280'%3E%3Cg stroke='%23dd8a1d' stroke-width='2'%3E%3Cpolygon points='58,18 92,38 92,78 58,98 24,78 24,38' fill='%23f6a83c' fill-opacity='.55'/%3E%3Cpolygon points='128,52 158,70 158,104 128,122 98,104 98,70' fill='%23fbc02d' fill-opacity='.5'/%3E%3Cpolygon points='62,112 92,130 92,164 62,182 32,164 32,130' fill='%23f28c13' fill-opacity='.42'/%3E%3Cpolygon points='212,22 244,41 244,79 212,98 180,79 180,41' fill='%23f9b233' fill-opacity='.5'/%3E%3Cpolygon points='226,128 258,147 258,185 226,204 194,185 194,147' fill='%23f6a83c' fill-opacity='.45'/%3E%3Cpolygon points='140,196 172,215 172,253 140,272 108,253 108,215' fill='%23fbc02d' fill-opacity='.48'/%3E%3Cpolygon points='36,216 62,231 62,261 36,276 10,261 10,231' fill='%23f28c13' fill-opacity='.38'/%3E%3C/g%3E%3Cg fill='%23e09a2b' fill-opacity='.55'%3E%3Ccircle cx='170' cy='34' r='4'/%3E%3Ccircle cx='186' cy='118' r='3.4'/%3E%3Ccircle cx='104' cy='150' r='3'/%3E%3Ccircle cx='24' cy='196' r='3.6'/%3E%3Ccircle cx='262' cy='232' r='4'/%3E%3Ccircle cx='206' cy='262' r='3'/%3E%3Ccircle cx='96' cy='252' r='3.4'/%3E%3Ccircle cx='252' cy='104' r='3'/%3E%3C/g%3E%3C/svg%3E");
   }
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
   body{
     font-family:Georgia,'Times New Roman',serif; color:var(--texto);
     background:
-      radial-gradient(600px 400px at 15% 0%, #fde3ee 0%, transparent 60%),
-      radial-gradient(600px 400px at 85% 0%, #e0eefb 0%, transparent 60%),
-      linear-gradient(180deg,#fdf6ea,#f7ead9);
+      radial-gradient(700px 460px at 12% -4%, rgba(255,207,63,.5) 0%, transparent 62%),
+      radial-gradient(700px 460px at 88% -4%, rgba(240,127,19,.32) 0%, transparent 62%),
+      var(--favos),
+      linear-gradient(180deg,#fdf0d2,#f7dfae);
+    background-size:auto,auto,280px 280px,auto;
     min-height:100dvh; display:flex; align-items:flex-start; justify-content:center;
     padding:14px 12px 28px;
   }
   .cartao{
-    position:relative; width:100%; max-width:430px; background:var(--papel);
-    border:1px solid #eeddc3; border-radius:var(--raio); box-shadow:var(--sombra);
-    padding:26px 22px 30px; overflow:hidden;
+    position:relative; width:100%; max-width:460px; background:var(--papel);
+    border:1px solid #eccd8f; border-radius:var(--raio); box-shadow:var(--sombra);
+    padding:24px 22px 28px; overflow:hidden;
+    display:flex; flex-direction:column;
   }
   .cartao::before{
-    content:""; position:absolute; inset:8px; border:1.5px dashed #e8d3ae;
-    border-radius:20px; pointer-events:none;
+    content:""; position:absolute; inset:8px; border:1.5px dashed #e3b45e;
+    border-radius:22px; pointer-events:none; z-index:1;
   }
-  .tela{display:none; position:relative; animation:entrar .55s ease both}
+  .tela{display:none; position:relative; z-index:2; animation:entrar .55s ease both}
   .tela.ativa{display:block}
   @keyframes entrar{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
   h1,h2{font-weight:normal; text-align:center; margin:0}
   .script{font-family:'Segoe Script','Brush Script MT',cursive; color:var(--marrom)}
   .centro{text-align:center}
-  .ursinho{display:block; margin:0 auto}
-  .flores{display:flex; justify-content:space-between; padding:0 2px; margin-bottom:2px}
-  .flores svg{width:54px; height:30px; opacity:.9}
-  .flores .dir{transform:scaleX(-1)}
+  .layout{display:block}
+  .cena{display:flex; align-items:center; justify-content:center}
+  .cena svg{max-width:100%; height:auto}
+  .cena-principal{width:min(248px,72vw)}
+  #tela-raspa .cena svg{width:138px}
+  .topo-decor{display:flex; justify-content:space-between; align-items:flex-start; padding:0 2px; position:relative; z-index:2}
+  .topo-decor svg{width:64px; height:44px; opacity:.95}
+  .topo-decor .dir{transform:scaleX(-1)}
+  .flutua{animation:flutuar 3.6s ease-in-out infinite}
+  .flutua-lento{animation:flutuar 4.6s ease-in-out infinite; animation-delay:1.1s}
+  @keyframes flutuar{0%,100%{transform:translateY(0) rotate(-1.5deg)} 50%{transform:translateY(-9px) rotate(1.5deg)}}
 
   /* ---------- botões ---------- */
   .btn{
@@ -58,12 +70,18 @@
     text-decoration:none; text-align:center; transition:transform .15s ease, box-shadow .15s ease, filter .15s ease;
   }
   .btn:active{transform:scale(.98)}
-  .btn:focus-visible{outline:3px solid var(--dourado); outline-offset:2px}
-  .btn-principal{background:linear-gradient(135deg,#c98d54,#a96f38); color:#fff; box-shadow:0 10px 22px rgba(169,111,56,.35)}
+  .btn:focus-visible{outline:3px solid var(--ambar); outline-offset:2px}
+  .btn-principal{background:linear-gradient(135deg,#f9b233,#e8890c 60%,#d97406); color:#fff; box-shadow:0 10px 24px rgba(232,137,12,.42); text-shadow:0 1px 2px rgba(90,56,14,.35)}
   .btn-whats{background:linear-gradient(135deg,#2fce6b,#1da851); color:#fff; box-shadow:0 10px 22px rgba(29,168,81,.35); font-size:1.12rem}
-  .btn-compartilhar{background:linear-gradient(135deg,var(--rosa-forte),#b678e0 55%,var(--azul-forte)); color:#fff; box-shadow:0 10px 22px rgba(150,100,190,.35)}
-  .btn-copiar{background:#fff; color:var(--marrom-esc); border:2px solid #e3cda6}
+  .btn-compartilhar{background:linear-gradient(135deg,var(--rosa-forte),#f5a623 55%,var(--azul-forte)); color:#fff; box-shadow:0 10px 22px rgba(217,148,19,.38)}
+  .btn-copiar{background:#fffdf4; color:var(--marrom-esc); border:2px solid #e8bd6d}
   .btn + .btn{margin-top:12px}
+  @media (hover:hover){
+    .btn:hover{transform:translateY(-2px); filter:brightness(1.05)}
+    .btn-sexo:hover{transform:translateY(-2px)}
+    .circulo:not(.revelado):not(.travado):hover{filter:brightness(1.07)}
+    .link-discreto:hover{color:var(--ambar)}
+  }
   .link-discreto{
     display:block; margin:16px auto 0; background:none; border:none; cursor:pointer;
     font-family:inherit; font-size:.95rem; color:var(--marrom); text-decoration:underline;
@@ -73,29 +91,28 @@
   .secundarios .link-discreto{margin:6px 0 0}
 
   /* ---------- guardião ---------- */
-  .titulo-guardiao{font-size:1.9rem; color:var(--marrom-esc); margin-top:2px}
+  .titulo-guardiao{font-size:clamp(1.8rem,6vw,2.5rem); color:var(--marrom-esc); margin-top:2px}
   .sub-guardiao{text-align:center; font-size:1rem; line-height:1.45; margin:8px 4px 0}
-  .passos{
-    display:flex; gap:8px; margin:18px 0 6px; padding:0; list-style:none;
-  }
+  .passos{display:flex; gap:8px; margin:18px 0 6px; padding:0; list-style:none}
   .passos li{
-    flex:1; background:var(--creme); border:1px solid #eeddc3; border-radius:16px;
+    flex:1; background:linear-gradient(180deg,#fff6df,#fdeec9); border:1px solid #eccd8f; border-radius:16px;
     padding:10px 8px; text-align:center; font-size:.82rem; line-height:1.35;
   }
   .passos .num{
-    display:flex; align-items:center; justify-content:center; width:26px; height:26px;
-    margin:0 auto 6px; border-radius:50%; background:var(--dourado); color:#fff;
-    font-weight:bold; font-size:.95rem;
+    display:flex; align-items:center; justify-content:center; width:28px; height:30px;
+    margin:0 auto 6px; color:#fff; font-weight:bold; font-size:.95rem;
+    background:linear-gradient(160deg,#f9b233,#e8890c);
+    clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
   }
-  form{margin-top:14px}
+  form{margin-top:12px}
   label.campo{display:block; margin-top:14px; font-size:.98rem; color:var(--marrom-esc)}
   label.campo input{
     display:block; width:100%; margin-top:6px; padding:14px 16px; font-size:1.05rem;
-    font-family:inherit; color:var(--texto); background:#fff;
-    border:2px solid #e8d3ae; border-radius:16px; outline:none;
+    font-family:inherit; color:var(--texto); background:#fffdf7;
+    border:2px solid #e8c987; border-radius:16px; outline:none; transition:border-color .15s ease, box-shadow .15s ease;
   }
-  label.campo input:focus{border-color:var(--dourado)}
-  label.campo input::placeholder{color:#bfa27c}
+  label.campo input:focus{border-color:var(--ambar); box-shadow:0 0 0 4px rgba(245,166,35,.22)}
+  label.campo input::placeholder{color:#c49a52}
   .rotulo-sexo{margin-top:20px; font-size:.98rem; color:var(--marrom-esc); text-align:center}
   .escolha-sexo{display:flex; gap:12px; margin-top:10px}
   .btn-sexo{
@@ -104,7 +121,7 @@
     display:flex; align-items:center; justify-content:center; gap:8px;
   }
   .btn-sexo:active{transform:scale(.97)}
-  .btn-sexo:focus-visible{outline:3px solid var(--dourado); outline-offset:2px}
+  .btn-sexo:focus-visible{outline:3px solid var(--ambar); outline-offset:2px}
   .btn-sexo.menina{background:var(--rosa-claro); color:#b03060}
   .btn-sexo.menino{background:var(--azul-claro); color:#2563a8}
   .btn-sexo.selecionado.menina{border-color:var(--rosa-forte); box-shadow:0 8px 20px rgba(227,93,146,.35); background:#ffd3e4}
@@ -118,93 +135,92 @@
   #btn-gerar{margin-top:22px; font-size:1.15rem}
 
   /* ---------- link pronto ---------- */
-  .titulo-pronto{font-size:2rem; color:var(--marrom-esc)}
+  .titulo-pronto{font-size:clamp(1.9rem,6vw,2.6rem); color:var(--marrom-esc)}
   .texto-pronto{text-align:center; line-height:1.5; margin:10px 2px 18px; font-size:1.02rem}
   .caixa-link{
     width:100%; padding:13px 14px; font-size:.86rem; font-family:ui-monospace,Menlo,Consolas,monospace;
-    color:var(--marrom-esc); background:var(--creme); border:2px dashed #e3cda6;
+    color:var(--marrom-esc); background:#fff6df; border:2px dashed #e3b45e;
     border-radius:16px; word-break:break-all; resize:none; margin-bottom:16px;
   }
-  .aviso-copiado{
-    display:none; margin-top:14px; text-align:center; font-size:.98rem; color:#1da851;
-  }
+  .aviso-copiado{display:none; margin-top:14px; text-align:center; font-size:.98rem; color:#1da851}
   .aviso-copiado.visivel{display:block}
 
   /* ---------- envelope ---------- */
-  .envelope-area{padding-top:8px}
+  .envelope-area{padding-top:4px}
   .envelope-btn{
     display:block; width:100%; background:none; border:none; cursor:pointer; padding:0;
     font-family:inherit; position:relative;
   }
-  .envelope-btn:focus-visible{outline:3px solid var(--dourado); outline-offset:4px; border-radius:20px}
-  .envelope-svg{width:100%; max-width:340px; display:block; margin:0 auto; filter:drop-shadow(0 14px 22px rgba(122,90,62,.25))}
-  .aba{transform-origin:170px 118px; transition:transform .7s ease}
+  .envelope-btn:focus-visible{outline:3px solid var(--ambar); outline-offset:4px; border-radius:20px}
+  .envelope-svg{width:100%; max-width:400px; display:block; margin:0 auto; filter:drop-shadow(0 16px 24px rgba(122,77,22,.3))}
+  .aba{transform-origin:260px 176px; transition:transform .7s ease}
   .envelope-btn.abrindo .aba{transform:rotateX(72deg)}
-  .ursinho-envelope{transition:transform .7s ease}
-  .envelope-btn.abrindo .ursinho-envelope{transform:translateY(-26px)}
+  .abelha-envelope{transition:transform .7s ease}
+  .envelope-btn.abrindo .abelha-envelope{transform:translateY(-30px)}
   .texto-envelope{
-    text-align:center; font-size:1.28rem; letter-spacing:.06em; line-height:1.5;
-    color:var(--marrom-esc); margin-top:20px; text-transform:uppercase;
+    text-align:center; font-size:clamp(1.25rem,5vw,1.9rem); letter-spacing:.06em; line-height:1.5;
+    color:var(--marrom-esc); margin-top:18px; text-transform:uppercase;
   }
-  .texto-envelope .script{display:block; text-transform:none; letter-spacing:0; font-size:1.5rem; margin-top:4px}
+  .texto-envelope .script{display:block; text-transform:none; letter-spacing:0; font-size:1.25em; margin-top:4px}
   .pulso{animation:pulso 1.8s ease-in-out infinite}
-  @keyframes pulso{0%,100%{transform:scale(1)} 50%{transform:scale(1.035)}}
+  @keyframes pulso{0%,100%{transform:scale(1)} 50%{transform:scale(1.03)}}
 
   /* ---------- convite ---------- */
   .convite-texto{text-align:center; line-height:1.65; font-size:1.04rem; margin:14px 2px 0}
   .convite-texto .destaque{
-    display:block; font-size:1.5rem; letter-spacing:.05em; color:var(--marrom-esc);
+    display:block; font-size:clamp(1.5rem,6vw,2.2rem); letter-spacing:.05em; color:var(--marrom-esc);
     margin:14px 0 4px; text-transform:uppercase;
   }
   .convite-texto .rosa{color:var(--rosa-forte)} .convite-texto .azul{color:var(--azul-forte)}
   .assinatura{text-align:center; margin-top:16px; font-size:1.05rem; line-height:1.5}
   .assinatura .script{font-size:1.45rem}
-  .cena-baloes{display:flex; align-items:flex-end; justify-content:center; gap:2px; margin-top:6px}
-  .cena-baloes .balao{width:74px; animation:flutuar 3.4s ease-in-out infinite}
-  .cena-baloes .balao.azul-balao{animation-delay:1.2s}
-  @keyframes flutuar{0%,100%{transform:translateY(0) rotate(-2deg)} 50%{transform:translateY(-10px) rotate(2deg)}}
   #btn-continuar{margin-top:22px}
 
-  /* ---------- raspadinha ---------- */
+  /* ---------- raspadinha (células de favo) ---------- */
   .raspa-titulo{text-align:center; line-height:1.55; font-size:1.02rem; text-transform:uppercase; letter-spacing:.03em; color:var(--marrom-esc)}
   .raspa-nomes{
-    text-align:center; font-size:1.65rem; margin:12px 0 2px; letter-spacing:.04em; text-transform:uppercase;
+    text-align:center; font-size:clamp(1.6rem,7vw,2.4rem); margin:12px 0 2px; letter-spacing:.04em; text-transform:uppercase;
   }
   .raspa-nomes .rosa{color:var(--rosa-forte)} .raspa-nomes .azul{color:var(--azul-forte)}
   .raspa-instrucao{text-align:center; font-size:.98rem; margin:8px 0 0; line-height:1.45}
-  .placar{
-    display:flex; justify-content:center; align-items:center; gap:14px; margin:16px 0 4px;
-    font-size:1.12rem;
-  }
+  .placar{display:flex; justify-content:center; align-items:center; gap:14px; margin:16px 0 4px; font-size:1.12rem}
   .placar .lado{display:flex; align-items:center; gap:7px; padding:7px 16px; border-radius:999px; font-weight:bold}
   .placar .lado-rosa{background:var(--rosa-claro); color:#b03060}
   .placar .lado-azul{background:var(--azul-claro); color:#2563a8}
   .grade{
-    display:grid; grid-template-columns:repeat(3,1fr); gap:14px;
-    max-width:330px; margin:16px auto 4px;
+    display:grid; grid-template-columns:repeat(3,1fr); gap:12px;
+    width:min(340px,100%); margin:16px auto 4px;
   }
   .circulo{
-    position:relative; aspect-ratio:1; border-radius:50%; overflow:hidden;
-    background:#fff; border:2px solid #eeddc3; box-shadow:inset 0 0 0 4px #fdf6ea, 0 6px 14px rgba(122,90,62,.15);
+    position:relative; aspect-ratio:1; overflow:hidden;
+    background:#fff8e8;
+    clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
     touch-action:none; user-select:none; -webkit-user-select:none;
+    transition:filter .2s ease, opacity .3s ease;
   }
-  .circulo .premio{
-    position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
-  }
-  .circulo .premio svg{width:72%; height:72%}
+  .circulo .premio{position:absolute; inset:0; display:flex; align-items:center; justify-content:center}
+  .circulo .premio svg{width:76%; height:76%}
   .circulo canvas{position:absolute; inset:0; width:100%; height:100%; transition:opacity .45s ease}
   .circulo.revelado canvas{opacity:0; pointer-events:none}
-  .circulo.travado{opacity:.45; filter:grayscale(.4)}
-  .circulo.venceu{border-color:var(--dourado); box-shadow:0 0 0 4px var(--dourado-claro), 0 8px 18px rgba(217,164,65,.45)}
+  .circulo.travado{opacity:.42; filter:grayscale(.45)}
+  .circulo.venceu{filter:drop-shadow(0 0 10px rgba(245,166,35,.95)) saturate(1.25)}
+  .circulo:focus-visible{outline:3px solid var(--ambar); outline-offset:2px}
 
   /* ---------- revelação ---------- */
-  .revelacao-fundo{border-radius:20px; padding:22px 12px 8px; margin-top:2px; transition:background .6s ease}
-  .revelacao-fundo.menina{background:linear-gradient(180deg,#fde3ee,#fff5f9)}
-  .revelacao-fundo.menino{background:linear-gradient(180deg,#e0eefb,#f4f9ff)}
+  .revelacao-fundo{
+    border-radius:22px; padding:20px 14px 10px; margin-top:2px; transition:background .6s ease;
+    background-image:var(--favos); background-size:200px 200px;
+  }
+  .revelacao-fundo.menina{background-color:#fde9f2; box-shadow:inset 0 0 0 2px #f6c3da}
+  .revelacao-fundo.menino{background-color:#e4f0fc; box-shadow:inset 0 0 0 2px #bcd8f4}
+  .cena-final{display:flex; align-items:flex-end; justify-content:center; gap:2px}
+  .cena-final .balao{width:64px; animation:flutuar 3.4s ease-in-out infinite}
+  .cena-final .balao.azul-balao{animation-delay:1.2s}
+  .cena-final .abelha-final{width:min(190px,52vw)}
   .vem-ai{text-align:center; font-size:1.1rem; letter-spacing:.14em; text-transform:uppercase; color:var(--marrom)}
-  .e-sexo{text-align:center; font-size:2.1rem; margin-top:6px; color:var(--marrom-esc)}
+  .e-sexo{text-align:center; font-size:clamp(2rem,8vw,3rem); margin-top:6px; color:var(--marrom-esc)}
   .nome-bebe{
-    text-align:center; font-size:3rem; line-height:1.1; margin-top:4px;
+    text-align:center; font-size:clamp(2.6rem,11vw,4.4rem); line-height:1.1; margin-top:4px;
     text-transform:uppercase; letter-spacing:.03em; word-break:break-word;
   }
   .nome-bebe.menina{color:var(--rosa-forte)} .nome-bebe.menino{color:var(--azul-forte)}
@@ -212,16 +228,88 @@
 
   .barra-teste{
     display:none; margin-bottom:14px; padding:10px 12px; border-radius:14px;
-    background:#fff4d6; border:1px solid #ecd28a; text-align:center; font-size:.92rem;
+    background:#fff0c2; border:1px solid #e8bd6d; text-align:center; font-size:.92rem; position:relative; z-index:2;
   }
   .barra-teste.visivel{display:block}
   .barra-teste button{
     margin-left:8px; font-family:inherit; font-size:.92rem; cursor:pointer;
-    background:#fff; border:1.5px solid var(--dourado); color:var(--marrom-esc);
+    background:#fff; border:1.5px solid var(--ambar); color:var(--marrom-esc);
     border-radius:999px; padding:6px 14px;
   }
   #confetes{position:fixed; inset:0; pointer-events:none; z-index:50}
-  .rodape{text-align:center; margin-top:22px; font-size:.85rem; color:#bfa27c}
+  .rodape{text-align:center; margin-top:22px; font-size:.85rem; color:#c49a52; position:relative; z-index:2}
+
+  /* ---------- tablet ---------- */
+  @media (min-width:641px) and (max-width:899px){
+    body{padding:22px 18px 34px}
+    .cartao{max-width:640px; padding:32px 36px 36px}
+    .cena-principal{width:min(360px,70vw)}
+    .grade{width:min(430px,100%); gap:16px}
+    .envelope-svg{max-width:480px}
+    .convite-texto{font-size:1.12rem}
+  }
+
+  /* ---------- desktop / notebook horizontal ---------- */
+  @media (min-width:900px){
+    body{align-items:center; padding:28px 32px}
+    .cartao{
+      max-width:1180px; width:100%; padding:38px 52px 34px;
+      min-height:min(860px, calc(100dvh - 56px));
+    }
+    .tela.ativa{flex:1; display:flex; flex-direction:column; justify-content:center}
+    .layout{
+      display:grid; grid-template-columns:minmax(340px,5fr) 6fr;
+      gap:52px; align-items:center; width:100%;
+    }
+    .layout.invertida{grid-template-columns:6fr minmax(340px,5fr)}
+    .cena-principal{width:min(470px,100%)}
+    .conteudo{min-width:0}
+    .titulo-guardiao,.titulo-pronto{text-align:left}
+    .sub-guardiao,.texto-pronto{text-align:left; margin-left:0; margin-right:0}
+    .passos{margin-top:20px}
+    .passos li{font-size:.9rem; padding:12px 10px}
+    .campos{display:grid; grid-template-columns:1fr 1fr; gap:0 18px}
+    label.campo{margin-top:16px}
+    label.campo input{padding:13px 16px}
+    .rotulo-sexo{text-align:left}
+    .btn-sexo{min-height:60px}
+    #btn-gerar{margin-top:24px}
+    .caixa-link{font-size:.92rem}
+    .envelope-svg{max-width:580px}
+    .texto-envelope{text-align:left; margin-top:0}
+    .convite-texto{text-align:left; font-size:1.14rem; margin-top:0}
+    .convite-texto .destaque{margin:18px 0 6px}
+    .assinatura{text-align:left}
+    .revelacao-fundo .assinatura{text-align:center}
+    .raspa-titulo,.raspa-nomes,.raspa-instrucao{text-align:left}
+    .placar{justify-content:flex-start; margin-top:20px}
+    .grade{width:min(540px,100%); gap:18px; margin:0 auto}
+    #tela-raspa .cena{justify-content:flex-start; margin-top:18px}
+    #tela-raspa .cena svg{width:210px}
+    .revelacao-fundo{padding:30px 30px 18px}
+    .revelacao-fundo .layout{grid-template-columns:minmax(300px,5fr) 6fr; gap:40px}
+    .cena-final .abelha-final{width:min(250px,100%)}
+    .cena-final .balao{width:78px}
+    .acoes-final{display:grid; grid-template-columns:1fr 1fr; gap:0 16px; align-items:start}
+    .acoes-final .btn + .btn{margin-top:0}
+    .acoes-final .aviso-copiado{grid-column:1 / -1}
+    .acoes-final .link-discreto{grid-column:1 / -1}
+    .rodape{margin-top:18px}
+  }
+  @media (min-width:1500px){
+    .cartao{max-width:1240px}
+    .cena-principal{width:min(520px,100%)}
+  }
+  /* telas baixas em paisagem: compacta para caber sem rolar */
+  @media (min-width:900px) and (max-height:820px){
+    body{padding:18px 28px}
+    .cartao{padding:28px 46px 24px; min-height:calc(100dvh - 36px)}
+    .cena-principal{width:min(400px,100%)}
+    .passos{margin-top:14px}
+    label.campo{margin-top:12px}
+    .grade{width:min(460px,100%)}
+    .envelope-svg{max-width:500px}
+  }
 
   @media (prefers-reduced-motion: reduce){
     *,*::before,*::after{animation-duration:.001s !important; animation-iteration-count:1 !important; transition-duration:.001s !important}
@@ -230,63 +318,135 @@
 </head>
 <body>
 
-<!-- Ilustrações próprias em SVG -->
+<!-- Ilustrações originais em SVG, criadas para esta página -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <g id="ursinho">
-      <circle cx="52" cy="38" r="20" fill="#b98a5e"/><circle cx="52" cy="38" r="10" fill="#e8c39a"/>
-      <circle cx="128" cy="38" r="20" fill="#b98a5e"/><circle cx="128" cy="38" r="10" fill="#e8c39a"/>
-      <ellipse cx="38" cy="128" rx="17" ry="26" fill="#a97c50" transform="rotate(24 38 128)"/>
-      <ellipse cx="142" cy="128" rx="17" ry="26" fill="#a97c50" transform="rotate(-24 142 128)"/>
-      <ellipse cx="58" cy="182" rx="22" ry="15" fill="#a97c50"/>
-      <ellipse cx="122" cy="182" rx="22" ry="15" fill="#a97c50"/>
-      <ellipse cx="58" cy="184" rx="11" ry="7" fill="#e8c39a"/>
-      <ellipse cx="122" cy="184" rx="11" ry="7" fill="#e8c39a"/>
-      <ellipse cx="90" cy="140" rx="46" ry="50" fill="#b98a5e"/>
-      <ellipse cx="90" cy="150" rx="28" ry="34" fill="#f0d7b4"/>
-      <circle cx="90" cy="72" r="46" fill="#c19368"/>
-      <ellipse cx="90" cy="90" rx="21" ry="16" fill="#f0d7b4"/>
-      <ellipse cx="90" cy="83" rx="7" ry="5" fill="#5d422c"/>
-      <path d="M90 88 q0 7 -8 8 M90 88 q0 7 8 8" stroke="#5d422c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-      <circle cx="72" cy="66" r="5" fill="#3d2a1a"/><circle cx="108" cy="66" r="5" fill="#3d2a1a"/>
-      <circle cx="73.6" cy="64.4" r="1.7" fill="#fff"/><circle cx="109.6" cy="64.4" r="1.7" fill="#fff"/>
-      <circle cx="58" cy="82" r="7" fill="#f2a9c4" opacity=".65"/>
-      <circle cx="122" cy="82" r="7" fill="#f2a9c4" opacity=".65"/>
-      <path d="M90 118 l-16 -10 q-4 12 4 18 l12 -4 l12 4 q8 -6 4 -18 z" fill="#e35d92"/>
-      <circle cx="90" cy="120" r="5" fill="#c94a7d"/>
+    <clipPath id="clip-corpo"><ellipse cx="100" cy="134" rx="47" ry="50"/></clipPath>
+    <clipPath id="clip-voando"><ellipse cx="102" cy="106" rx="60" ry="43"/></clipPath>
+
+    <!-- abelhinha de frente -->
+    <g id="abelha">
+      <ellipse cx="46" cy="84" rx="36" ry="18" fill="#dff3ff" opacity=".9" stroke="#a9cfe4" stroke-width="2.5" transform="rotate(-30 46 84)"/>
+      <ellipse cx="154" cy="84" rx="36" ry="18" fill="#dff3ff" opacity=".9" stroke="#a9cfe4" stroke-width="2.5" transform="rotate(30 154 84)"/>
+      <path d="M30 76 Q46 84 62 92 M170 76 Q154 84 138 92" stroke="#a9cfe4" stroke-width="2" fill="none"/>
+      <ellipse cx="70" cy="188" rx="17" ry="9" fill="#3d2c17"/>
+      <ellipse cx="130" cy="188" rx="17" ry="9" fill="#3d2c17"/>
+      <ellipse cx="50" cy="142" rx="12" ry="24" fill="#57401f" transform="rotate(28 50 142)"/>
+      <ellipse cx="150" cy="142" rx="12" ry="24" fill="#57401f" transform="rotate(-28 150 142)"/>
+      <ellipse cx="100" cy="134" rx="47" ry="50" fill="#ffc93c"/>
+      <g clip-path="url(#clip-corpo)">
+        <path d="M48 116 Q100 130 152 116 L152 136 Q100 150 48 136 Z" fill="#3d2c17"/>
+        <path d="M48 148 Q100 162 152 148 L152 168 Q100 182 48 168 Z" fill="#3d2c17"/>
+        <ellipse cx="80" cy="104" rx="20" ry="12" fill="#fff" opacity=".35" transform="rotate(-18 80 104)"/>
+      </g>
+      <ellipse cx="100" cy="134" rx="47" ry="50" fill="none" stroke="#8a5a13" stroke-width="3"/>
+      <path d="M84 34 Q76 14 60 10 M116 34 Q124 14 140 10" stroke="#4a2f16" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <circle cx="58" cy="10" r="8" fill="#3d2c17"/><circle cx="142" cy="10" r="8" fill="#3d2c17"/>
+      <circle cx="100" cy="72" r="44" fill="#ffd94d" stroke="#8a5a13" stroke-width="3"/>
+      <path d="M88 32 Q96 20 104 30 Q110 20 116 32" stroke="#e8890c" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <ellipse cx="82" cy="70" rx="6.5" ry="9" fill="#33220f"/>
+      <ellipse cx="118" cy="70" rx="6.5" ry="9" fill="#33220f"/>
+      <circle cx="84.4" cy="66.4" r="2.4" fill="#fff"/><circle cx="120.4" cy="66.4" r="2.4" fill="#fff"/>
+      <path d="M72 58 l-6 -4 M128 58 l6 -4" stroke="#33220f" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="66" cy="88" r="8" fill="#f6a5b8" opacity=".8"/>
+      <circle cx="134" cy="88" r="8" fill="#f6a5b8" opacity=".8"/>
+      <path d="M90 88 Q100 97 110 88" stroke="#7a4d16" stroke-width="3.4" fill="none" stroke-linecap="round"/>
     </g>
+
+    <!-- abelhinha voando de perfil, com trilha tracejada -->
+    <g id="abelha-voando">
+      <path d="M6 150 Q40 118 30 92 Q22 70 44 66 Q62 63 60 80 Q58 94 44 92" stroke="#c98a2d" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-dasharray="1 9"/>
+      <polygon points="38,106 58,94 58,118" fill="#3d2c17"/>
+      <ellipse cx="104" cy="52" rx="34" ry="17" fill="#dff3ff" opacity=".92" stroke="#a9cfe4" stroke-width="2.5" transform="rotate(-24 104 52)"/>
+      <ellipse cx="102" cy="106" rx="60" ry="43" fill="#ffc93c"/>
+      <g clip-path="url(#clip-voando)">
+        <path d="M78 60 Q90 106 78 152 L102 152 Q114 106 102 60 Z" fill="#3d2c17"/>
+        <path d="M116 60 Q128 106 116 152 L136 152 Q148 106 136 60 Z" fill="#3d2c17"/>
+        <ellipse cx="82" cy="82" rx="22" ry="11" fill="#fff" opacity=".35" transform="rotate(-16 82 82)"/>
+      </g>
+      <ellipse cx="102" cy="106" rx="60" ry="43" fill="none" stroke="#8a5a13" stroke-width="3"/>
+      <ellipse cx="92" cy="152" rx="13" ry="7" fill="#3d2c17"/>
+      <ellipse cx="128" cy="152" rx="13" ry="7" fill="#3d2c17"/>
+      <path d="M168 62 Q176 44 192 42" stroke="#4a2f16" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <circle cx="194" cy="42" r="7.5" fill="#3d2c17"/>
+      <circle cx="162" cy="96" r="36" fill="#ffd94d" stroke="#8a5a13" stroke-width="3"/>
+      <ellipse cx="174" cy="92" rx="5.6" ry="8" fill="#33220f"/>
+      <circle cx="176.2" cy="88.6" r="2.1" fill="#fff"/>
+      <circle cx="186" cy="108" r="7" fill="#f6a5b8" opacity=".8"/>
+      <path d="M172 108 Q180 115 188 108" stroke="#7a4d16" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- colmeia -->
+    <g id="colmeia">
+      <path d="M100 14 Q158 14 168 66 L32 66 Q42 14 100 14 Z" fill="#f9b233" stroke="#b96f0a" stroke-width="3"/>
+      <path d="M30 66 h140 q10 0 10 12 q0 12 -12 12 H32 q-12 0 -12 -12 q0 -12 10 -12 Z" fill="#f5a623" stroke="#b96f0a" stroke-width="3"/>
+      <path d="M26 90 h148 q12 0 12 14 q0 14 -14 14 H28 q-14 0 -14 -14 q0 -14 12 -14 Z" fill="#f28c13" stroke="#b96f0a" stroke-width="3"/>
+      <path d="M24 118 h152 q14 0 14 16 q0 16 -16 16 H26 q-16 0 -16 -16 q0 -16 14 -16 Z" fill="#e8890c" stroke="#a86208" stroke-width="3"/>
+      <path d="M100 150 v-26 a17 17 0 0 1 34 0 v26 Z" fill="#5a380e" transform="translate(-17,0)"/>
+      <path d="M100 52 c-2.4 -5 -11 -4 -11 1.6 c0 4.8 6.4 7.2 11 11.4 c4.6 -4.2 11 -6.6 11 -11.4 c0 -5.6 -8.6 -6.6 -11 -1.6z" fill="#fff3d6"/>
+      <rect x="8" y="150" width="184" height="13" rx="6.5" fill="#a9743a" stroke="#7a4d16" stroke-width="2.5"/>
+      <ellipse cx="52" cy="40" rx="20" ry="9" fill="#fff" opacity=".3" transform="rotate(-16 52 40)"/>
+    </g>
+
+    <!-- pote de mel -->
+    <g id="pote-mel">
+      <path d="M42 52 Q36 128 62 152 Q100 172 138 152 Q164 128 158 52 Z" fill="#b06a32" stroke="#7a4d16" stroke-width="3"/>
+      <ellipse cx="100" cy="52" rx="58" ry="15" fill="#8a5527"/>
+      <path d="M42 52 Q52 30 78 34 Q88 52 100 40 Q112 56 124 38 Q146 30 158 52 Q146 66 132 56 Q126 84 112 84 Q100 84 100 62 Q86 76 74 60 Q56 70 42 52 Z" fill="#ffcf3f" stroke="#e8890c" stroke-width="2.5"/>
+      <rect x="62" y="96" width="76" height="42" rx="12" fill="#fff3d6" stroke="#d99413" stroke-width="2.5"/>
+      <path d="M100 108 c-2.8 -6 -13 -4.8 -13 1.8 c0 5.6 7.4 8.4 13 13.4 c5.6 -5 13 -7.8 13 -13.4 c0 -6.6 -10.2 -7.8 -13 -1.8z" fill="#f5a623"/>
+      <ellipse cx="64" cy="104" rx="9" ry="26" fill="#fff" opacity=".28" transform="rotate(8 64 104)"/>
+      <circle cx="84" cy="90" r="3.4" fill="#3d2c17"/><circle cx="116" cy="90" r="3.4" fill="#3d2c17"/>
+      <path d="M93 92 Q100 98 107 92" stroke="#3d2c17" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- margarida -->
+    <g id="margarida">
+      <path d="M50 58 Q46 84 50 112" stroke="#7ba05b" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="34" cy="92" rx="15" ry="7" fill="#9dbb8a" transform="rotate(-28 34 92)"/>
+      <g fill="#ffffff" stroke="#e8d9b8" stroke-width="2">
+        <ellipse cx="50" cy="16" rx="10" ry="17"/>
+        <ellipse cx="50" cy="16" rx="10" ry="17" transform="rotate(45 50 40)"/>
+        <ellipse cx="50" cy="16" rx="10" ry="17" transform="rotate(90 50 40)"/>
+        <ellipse cx="50" cy="16" rx="10" ry="17" transform="rotate(135 50 40)"/>
+        <ellipse cx="50" cy="16" rx="10" ry="17" transform="rotate(180 50 40)"/>
+        <ellipse cx="50" cy="16" rx="10" ry="17" transform="rotate(225 50 40)"/>
+        <ellipse cx="50" cy="16" rx="10" ry="17" transform="rotate(270 50 40)"/>
+        <ellipse cx="50" cy="16" rx="10" ry="17" transform="rotate(315 50 40)"/>
+      </g>
+      <circle cx="50" cy="40" r="14" fill="#f5a623" stroke="#d99413" stroke-width="2.5"/>
+      <circle cx="45" cy="36" r="2.2" fill="#b96f0a"/><circle cx="55" cy="38" r="2.2" fill="#b96f0a"/>
+      <circle cx="50" cy="45" r="2.2" fill="#b96f0a"/>
+    </g>
+
+    <!-- favo decorativo -->
+    <g id="favo">
+      <g stroke="#c97a0d" stroke-width="2.5">
+        <polygon points="40,6 68,22 68,54 40,70 12,54 12,22" fill="#f9b233"/>
+        <polygon points="96,6 124,22 124,54 96,70 68,54 68,22" fill="#ffcf3f"/>
+        <polygon points="68,54 96,70 96,102 68,118 40,102 40,70" fill="#f28c13"/>
+        <polygon points="124,54 152,70 152,102 124,118 96,102 96,70" fill="#f6a83c"/>
+      </g>
+      <circle cx="40" cy="38" r="4" fill="#b96f0a" opacity=".55"/>
+      <circle cx="96" cy="38" r="4" fill="#b96f0a" opacity=".45"/>
+      <circle cx="68" cy="86" r="4" fill="#8a5527" opacity=".5"/>
+    </g>
+
     <g id="balao">
       <path d="M50 8 C76 8 92 28 92 52 C92 80 68 98 50 112 C32 98 8 80 8 52 C8 28 24 8 50 8 Z" fill="currentColor"/>
       <ellipse cx="34" cy="38" rx="10" ry="16" fill="#fff" opacity=".35" transform="rotate(-18 34 38)"/>
       <path d="M44 112 h12 l-6 10 z" fill="currentColor"/>
-      <path d="M50 122 q-8 14 0 26 q8 12 0 24" stroke="#bfa27c" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-    </g>
-    <g id="florzinha">
-      <path d="M4 26 Q26 8 52 24" stroke="#9dbb8a" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <g><circle cx="14" cy="16" r="6" fill="#f6b8d0"/><circle cx="14" cy="16" r="2.6" fill="#f3cd7e"/></g>
-      <g><circle cx="30" cy="10" r="7" fill="#f28bb4"/><circle cx="30" cy="10" r="3" fill="#fff3c9"/></g>
-      <g><circle cx="45" cy="17" r="6" fill="#a9cdec"/><circle cx="45" cy="17" r="2.6" fill="#f3cd7e"/></g>
-      <ellipse cx="22" cy="22" rx="6" ry="3.4" fill="#b7d3a4" transform="rotate(-24 22 22)"/>
-      <ellipse cx="38" cy="23" rx="6" ry="3.4" fill="#b7d3a4" transform="rotate(20 38 23)"/>
-    </g>
-    <g id="carrinho">
-      <path d="M18 30 a30 30 0 0 1 46 -22 l-6 26 z" fill="currentColor" opacity=".55"/>
-      <path d="M14 36 h58 l-8 26 a8 8 0 0 1 -8 6 H30 a8 8 0 0 1 -8 -6 z" fill="currentColor"/>
-      <path d="M14 36 h58" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-      <path d="M30 68 l-8 14 M58 68 l8 14" stroke="#8a6a4a" stroke-width="4.4" stroke-linecap="round"/>
-      <circle cx="20" cy="88" r="8" fill="#8a6a4a"/><circle cx="20" cy="88" r="3.4" fill="#e8c39a"/>
-      <circle cx="68" cy="88" r="8" fill="#8a6a4a"/><circle cx="68" cy="88" r="3.4" fill="#e8c39a"/>
-      <path d="M72 36 q16 -4 18 -18" stroke="#8a6a4a" stroke-width="4.4" fill="none" stroke-linecap="round"/>
-      <path d="M44 22 c-3 -6 -14 -5 -14 2 c0 6 8 9 14 14 c6 -5 14 -8 14 -14 c0 -7 -11 -8 -14 -2z" fill="#fff" opacity=".9"/>
+      <path d="M50 122 q-8 14 0 26 q8 12 0 24" stroke="#c98a2d" stroke-width="2.4" fill="none" stroke-linecap="round"/>
     </g>
     <path id="coracao" d="M50 88 C20 62 8 44 8 28 C8 13 19 4 32 4 C42 4 48 10 50 16 C52 10 58 4 68 4 C81 4 92 13 92 28 C92 44 80 62 50 88 Z"/>
+    <path id="laco" d="M0 0 L-24 -13 Q-30 0 -24 13 Z M0 0 L24 -13 Q30 0 24 13 Z"/>
   </defs>
 </svg>
 
 <main class="cartao">
-  <div class="flores" aria-hidden="true">
-    <svg viewBox="0 0 56 30"><use href="#florzinha"/></svg>
-    <svg class="dir" viewBox="0 0 56 30"><use href="#florzinha"/></svg>
+  <div class="topo-decor" aria-hidden="true">
+    <svg viewBox="0 0 164 124"><use href="#favo"/></svg>
+    <svg class="dir" viewBox="0 0 164 124"><use href="#favo"/></svg>
   </div>
 
   <div class="barra-teste" id="barra-teste">
@@ -296,131 +456,207 @@
 
   <!-- ============ GUARDIÃO ============ -->
   <section class="tela" id="tela-guardiao" aria-labelledby="titulo-guardiao">
-    <svg class="ursinho" width="118" height="132" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
-    <h1 class="titulo-guardiao" id="titulo-guardiao">Você guarda o segredo?</h1>
-    <p class="sub-guardiao">Os pais só descobrem ao abrir o link que você enviar. 💌</p>
-    <ol class="passos">
-      <li><span class="num">1</span>Preencha os nomes e marque menina ou menino</li>
-      <li><span class="num">2</span>Toque em “Gerar link”</li>
-      <li><span class="num">3</span>Envie o link pronto para os pais</li>
-    </ol>
-    <form id="form-guardiao" novalidate>
-      <label class="campo">Nome da mamãe
-        <input type="text" id="campo-mae" placeholder="Nome da mamãe" autocomplete="off" maxlength="40">
-      </label>
-      <label class="campo">Nome do papai
-        <input type="text" id="campo-pai" placeholder="Nome do papai" autocomplete="off" maxlength="40">
-      </label>
-      <label class="campo">Nome se for menina
-        <input type="text" id="campo-menina" placeholder="Nome se for menina" autocomplete="off" maxlength="40">
-      </label>
-      <label class="campo">Nome se for menino
-        <input type="text" id="campo-menino" placeholder="Nome se for menino" autocomplete="off" maxlength="40">
-      </label>
-      <p class="rotulo-sexo" id="rotulo-sexo">E o segredo é…</p>
-      <div class="escolha-sexo" role="group" aria-labelledby="rotulo-sexo">
-        <button type="button" class="btn-sexo menina" id="btn-menina" aria-pressed="false">🎀 Menina</button>
-        <button type="button" class="btn-sexo menino" id="btn-menino" aria-pressed="false">🧢 Menino</button>
+    <div class="layout">
+      <div class="cena" aria-hidden="true">
+        <svg class="cena-principal" viewBox="0 0 480 420" role="img" aria-label="Abelhinhas e colmeia">
+          <g class="flutua-lento"><svg x="268" y="6" width="204" height="168" viewBox="0 0 220 180"><use href="#abelha-voando"/></svg></g>
+          <svg x="118" y="196" width="244" height="208" viewBox="0 0 200 170"><use href="#colmeia"/></svg>
+          <g class="flutua"><svg x="18" y="52" width="190" height="190" viewBox="0 0 200 200"><use href="#abelha"/></svg></g>
+          <svg x="330" y="262" width="86" height="104" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+          <svg x="52" y="292" width="72" height="88" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+          <path d="M196 120 Q250 84 300 108" stroke="#c98a2d" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-dasharray="1 10"/>
+        </svg>
       </div>
-      <p class="erro" id="erro-form" role="alert"></p>
-      <button type="submit" class="btn btn-principal" id="btn-gerar">Gerar link ✨</button>
-    </form>
+      <div class="conteudo">
+        <h1 class="titulo-guardiao" id="titulo-guardiao">Você guarda o segredo?</h1>
+        <p class="sub-guardiao">Os pais só descobrem ao abrir o link que você enviar. 🐝💌</p>
+        <ol class="passos">
+          <li><span class="num">1</span>Preencha os nomes e marque menina ou menino</li>
+          <li><span class="num">2</span>Toque em “Gerar link”</li>
+          <li><span class="num">3</span>Envie o link pronto para os pais</li>
+        </ol>
+        <form id="form-guardiao" novalidate>
+          <div class="campos">
+            <label class="campo">Nome da mamãe
+              <input type="text" id="campo-mae" placeholder="Nome da mamãe" autocomplete="off" maxlength="40">
+            </label>
+            <label class="campo">Nome do papai
+              <input type="text" id="campo-pai" placeholder="Nome do papai" autocomplete="off" maxlength="40">
+            </label>
+            <label class="campo">Nome se for menina
+              <input type="text" id="campo-menina" placeholder="Nome se for menina" autocomplete="off" maxlength="40">
+            </label>
+            <label class="campo">Nome se for menino
+              <input type="text" id="campo-menino" placeholder="Nome se for menino" autocomplete="off" maxlength="40">
+            </label>
+          </div>
+          <p class="rotulo-sexo" id="rotulo-sexo">E o segredo é…</p>
+          <div class="escolha-sexo" role="group" aria-labelledby="rotulo-sexo">
+            <button type="button" class="btn-sexo menina" id="btn-menina" aria-pressed="false">🎀 Menina</button>
+            <button type="button" class="btn-sexo menino" id="btn-menino" aria-pressed="false">🧢 Menino</button>
+          </div>
+          <p class="erro" id="erro-form" role="alert"></p>
+          <button type="submit" class="btn btn-principal" id="btn-gerar">Gerar link 🍯✨</button>
+        </form>
+      </div>
+    </div>
   </section>
 
   <!-- ============ LINK PRONTO ============ -->
   <section class="tela" id="tela-pronto" aria-labelledby="titulo-pronto">
-    <svg class="ursinho" width="104" height="116" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
-    <h2 class="titulo-pronto" id="titulo-pronto">Link pronto! 🎉</h2>
-    <p class="texto-pronto">Agora é só enviar para os pais. Eles vão abrir o envelope, raspar os círculos e descobrir a surpresa. 🧸</p>
-    <textarea class="caixa-link" id="caixa-link" readonly rows="3" aria-label="Link gerado, pronto para enviar"></textarea>
-    <a class="btn btn-whats" id="btn-whats" href="#" target="_blank" rel="noopener">💬 Enviar no WhatsApp</a>
-    <button type="button" class="btn btn-compartilhar" id="btn-compartilhar">📲 Compartilhar link</button>
-    <button type="button" class="btn btn-copiar" id="btn-copiar">🔗 Copiar link</button>
-    <p class="aviso-copiado" id="aviso-copiado" role="status"></p>
-    <div class="secundarios">
-      <button type="button" class="link-discreto" id="btn-testar">Testar como convidado</button>
-      <button type="button" class="link-discreto" id="btn-corrigir">Corrigir informações</button>
+    <div class="layout">
+      <div class="cena" aria-hidden="true">
+        <svg class="cena-principal" viewBox="0 0 480 420" role="img" aria-label="Abelhinha comemorando com um pote de mel">
+          <g fill="#f5a623">
+            <path d="M70 60 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4 Z"/>
+            <path d="M404 44 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4 Z"/>
+            <path d="M428 168 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 Z"/>
+          </g>
+          <svg x="128" y="168" width="224" height="196" viewBox="0 0 200 175"><use href="#pote-mel"/></svg>
+          <g class="flutua"><svg x="150" y="6" width="180" height="180" viewBox="0 0 200 200"><use href="#abelha"/></svg></g>
+          <svg x="36" y="252" width="80" height="98" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+          <svg x="368" y="252" width="80" height="98" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+          <svg x="18" y="96" width="110" height="84" viewBox="0 0 164 124"><use href="#favo"/></svg>
+        </svg>
+      </div>
+      <div class="conteudo">
+        <h2 class="titulo-pronto" id="titulo-pronto">Link pronto! 🎉</h2>
+        <p class="texto-pronto">Agora é só enviar para os pais. Eles vão abrir o envelope, raspar as células de favo e descobrir a surpresa. 🐝</p>
+        <textarea class="caixa-link" id="caixa-link" readonly rows="3" aria-label="Link gerado, pronto para enviar"></textarea>
+        <a class="btn btn-whats" id="btn-whats" href="#" target="_blank" rel="noopener">💬 Enviar no WhatsApp</a>
+        <button type="button" class="btn btn-compartilhar" id="btn-compartilhar">📲 Compartilhar link</button>
+        <button type="button" class="btn btn-copiar" id="btn-copiar">🔗 Copiar link</button>
+        <p class="aviso-copiado" id="aviso-copiado" role="status"></p>
+        <div class="secundarios">
+          <button type="button" class="link-discreto" id="btn-testar">Testar como convidado</button>
+          <button type="button" class="link-discreto" id="btn-corrigir">Corrigir informações</button>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- ============ ERRO ============ -->
   <section class="tela" id="tela-erro" aria-labelledby="titulo-erro">
-    <svg class="ursinho" width="104" height="116" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
-    <h2 class="titulo-pronto" id="titulo-erro">Ops! Esse link não abriu 😢</h2>
-    <p class="texto-pronto">Parece que o link veio incompleto ou foi cortado no caminho. Peça para quem enviou mandar o link de novo, inteirinho.</p>
-    <button type="button" class="btn btn-principal" id="btn-criar-novo">Criar um chá revelação</button>
+    <div class="layout">
+      <div class="cena" aria-hidden="true">
+        <svg class="cena-principal" viewBox="0 0 480 420" role="img" aria-label="Abelhinha e colmeia">
+          <svg x="130" y="196" width="220" height="188" viewBox="0 0 200 170"><use href="#colmeia"/></svg>
+          <g class="flutua"><svg x="150" y="16" width="180" height="180" viewBox="0 0 200 200"><use href="#abelha"/></svg></g>
+          <svg x="52" y="272" width="76" height="92" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+          <svg x="356" y="272" width="76" height="92" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+        </svg>
+      </div>
+      <div class="conteudo">
+        <h2 class="titulo-pronto" id="titulo-erro">Ops! Esse link não abriu 😢</h2>
+        <p class="texto-pronto">Parece que o link veio incompleto ou foi cortado no caminho. Peça para quem enviou mandar o link de novo, inteirinho.</p>
+        <button type="button" class="btn btn-principal" id="btn-criar-novo">Criar um chá revelação</button>
+      </div>
+    </div>
   </section>
 
   <!-- ============ ENVELOPE ============ -->
   <section class="tela envelope-area" id="tela-envelope" aria-labelledby="texto-envelope">
-    <button type="button" class="envelope-btn pulso" id="btn-envelope" aria-label="Abrir o envelope e descobrir o segredo">
-      <svg class="envelope-svg" viewBox="0 0 340 300" role="img" aria-label="Envelope com um ursinho e um coração">
-        <g class="ursinho-envelope">
-          <svg x="95" y="6" width="150" height="167" viewBox="0 0 180 200"><use href="#ursinho"/></svg>
-        </g>
-        <rect x="30" y="118" width="280" height="160" rx="16" fill="#f3e2c7" stroke="#ddc096" stroke-width="2"/>
-        <path d="M30 134 L170 224 L310 134 L310 262 a16 16 0 0 1 -16 16 H46 a16 16 0 0 1 -16 -16 Z" fill="#eed9b8"/>
-        <path d="M30 278 L140 196 M310 278 L200 196" stroke="#ddc096" stroke-width="2" fill="none"/>
-        <g class="aba">
-          <path d="M30 118 h280 L170 214 Z" fill="#e7cf9f" stroke="#ddc096" stroke-width="2"/>
-        </g>
-        <g transform="translate(145,178) scale(.5)">
-          <use href="#coracao" fill="#e35d92"/>
-        </g>
-        <g transform="translate(52,132) scale(.32)"><use href="#coracao" fill="#f28bb4" opacity=".8"/></g>
-        <g transform="translate(258,132) scale(.32)"><use href="#coracao" fill="#7db8e8" opacity=".8"/></g>
-      </svg>
-    </button>
-    <p class="texto-envelope" id="texto-envelope">
-      Clique no envelope<br>e descubra um segredo
-      <span class="script">tem uma surpresa pra você…</span>
-    </p>
+    <div class="layout">
+      <button type="button" class="envelope-btn pulso" id="btn-envelope" aria-label="Abrir o envelope e descobrir o segredo">
+        <svg class="envelope-svg" viewBox="0 0 520 400" role="img" aria-label="Envelope entregue por uma abelhinha, com um coração">
+          <path d="M40 120 Q110 60 190 92 M480 108 Q420 52 348 84" stroke="#c98a2d" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-dasharray="1 11"/>
+          <g class="abelha-envelope">
+            <svg x="168" y="2" width="184" height="184" viewBox="0 0 200 200"><use href="#abelha"/></svg>
+          </g>
+          <rect x="52" y="176" width="416" height="196" rx="20" fill="#f9dfae" stroke="#dd9a35" stroke-width="2.5"/>
+          <path d="M52 196 L260 306 L468 196 L468 352 a20 20 0 0 1 -20 20 H72 a20 20 0 0 1 -20 -20 Z" fill="#f3cf8d"/>
+          <path d="M52 372 L216 272 M468 372 L304 272" stroke="#dd9a35" stroke-width="2.5" fill="none"/>
+          <g class="aba">
+            <path d="M52 176 h416 L260 296 Z" fill="#f6c96b" stroke="#dd9a35" stroke-width="2.5"/>
+          </g>
+          <g transform="translate(232,258) scale(.56)"><use href="#coracao" fill="#e8890c"/></g>
+          <g transform="translate(84,204) scale(.36)"><use href="#coracao" fill="#f28bb4" opacity=".85"/></g>
+          <g transform="translate(404,204) scale(.36)"><use href="#coracao" fill="#7db8e8" opacity=".85"/></g>
+          <svg x="18" y="286" width="66" height="80" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+          <svg x="438" y="286" width="66" height="80" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+        </svg>
+      </button>
+      <p class="texto-envelope" id="texto-envelope">
+        Clique no envelope<br>e descubra um segredo
+        <span class="script">a abelhinha trouxe uma surpresa pra você…</span>
+      </p>
+    </div>
   </section>
 
   <!-- ============ CONVITE ============ -->
   <section class="tela" id="tela-convite" aria-label="Convite do chá revelação">
-    <div class="cena-baloes" aria-hidden="true">
-      <svg class="balao" viewBox="0 0 100 176" style="color:#f28bb4"><use href="#balao"/></svg>
-      <svg class="ursinho" width="132" height="147" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
-      <svg class="balao azul-balao" viewBox="0 0 100 176" style="color:#7db8e8"><use href="#balao"/></svg>
+    <div class="layout">
+      <div class="cena" aria-hidden="true">
+        <svg class="cena-principal" viewBox="0 0 480 420" role="img" aria-label="Duas abelhinhas, uma de laço rosa e outra de laço azul, junto à colmeia">
+          <svg x="8" y="36" width="86" height="152" viewBox="0 0 100 176" style="color:#f28bb4"><use href="#balao"/></svg>
+          <svg x="388" y="36" width="86" height="152" viewBox="0 0 100 176" style="color:#7db8e8"><use href="#balao"/></svg>
+          <svg x="138" y="222" width="204" height="174" viewBox="0 0 200 170"><use href="#colmeia"/></svg>
+          <g class="flutua">
+            <svg x="52" y="66" width="178" height="178" viewBox="0 0 200 200"><use href="#abelha"/></svg>
+            <g transform="translate(196,86)" fill="#e35d92"><use href="#laco"/><circle r="8" fill="#c94a7d"/></g>
+          </g>
+          <g class="flutua-lento">
+            <svg x="252" y="66" width="178" height="178" viewBox="0 0 200 200"><use href="#abelha"/></svg>
+            <g transform="translate(396,86)" fill="#4a90d9"><use href="#laco"/><circle r="8" fill="#3570b3"/></g>
+          </g>
+          <svg x="40" y="292" width="74" height="90" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+          <svg x="368" y="292" width="74" height="90" viewBox="0 0 100 120"><use href="#margarida"/></svg>
+        </svg>
+      </div>
+      <div class="conteudo">
+        <p class="convite-texto">
+          UMA PEQUENA VIDA ESTÁ CRESCENDO<br>
+          E UM GRANDE AMOR <span class="script" style="font-size:1.25rem">já transformou nossos corações.</span><br>
+          AGORA CHEGOU A HORA DE DESCOBRIR QUEM ESTÁ TORNANDO NOSSOS DIAS AINDA MAIS ESPECIAIS.
+          <span class="destaque"><span class="rosa">Menina</span> ou <span class="azul">Menino</span>?</span>
+          CONTINUE E DESCUBRA QUEM ESTÁ CHEGANDO<br>
+          <span class="script" style="font-size:1.25rem">para completar nossa família.</span>
+        </p>
+        <p class="assinatura">Com carinho,<br><span class="script" id="assinatura-convite"></span></p>
+        <button type="button" class="btn btn-principal" id="btn-continuar">Clique para continuar 💌</button>
+      </div>
     </div>
-    <p class="convite-texto">
-      UMA PEQUENA VIDA ESTÁ CRESCENDO<br>
-      E UM GRANDE AMOR <span class="script" style="font-size:1.25rem">já transformou nossos corações.</span><br>
-      AGORA CHEGOU A HORA DE DESCOBRIR QUEM ESTÁ TORNANDO NOSSOS DIAS AINDA MAIS ESPECIAIS.
-      <span class="destaque"><span class="rosa">Menina</span> ou <span class="azul">Menino</span>?</span>
-      CONTINUE E DESCUBRA QUEM ESTÁ CHEGANDO<br>
-      <span class="script" style="font-size:1.25rem">para completar nossa família.</span>
-    </p>
-    <p class="assinatura">Com carinho,<br><span class="script" id="assinatura-convite"></span></p>
-    <button type="button" class="btn btn-principal" id="btn-continuar">Clique para continuar 💌</button>
   </section>
 
   <!-- ============ RASPADINHA ============ -->
   <section class="tela" id="tela-raspa" aria-label="Raspadinha da revelação">
-    <p class="raspa-titulo" id="raspa-titulo"></p>
-    <p class="raspa-nomes" id="raspa-nomes"></p>
-    <p class="raspa-instrucao">Raspe os círculos dourados com o dedo, encontre a sequência e descubra! ✨</p>
-    <div class="placar" aria-live="polite">
-      <span class="lado lado-rosa">💗 Rosa <span id="placar-rosa">0</span></span>
-      <span aria-hidden="true">×</span>
-      <span class="lado lado-azul"><span id="placar-azul">0</span> Azul 💙</span>
+    <div class="layout">
+      <div class="conteudo">
+        <p class="raspa-titulo" id="raspa-titulo"></p>
+        <p class="raspa-nomes" id="raspa-nomes"></p>
+        <p class="raspa-instrucao">Raspe as células de favo douradas com o dedo, encontre a sequência e descubra! 🍯✨</p>
+        <div class="placar" aria-live="polite">
+          <span class="lado lado-rosa">💗 Rosa <span id="placar-rosa">0</span></span>
+          <span aria-hidden="true">×</span>
+          <span class="lado lado-azul"><span id="placar-azul">0</span> Azul 💙</span>
+        </div>
+        <div class="cena" aria-hidden="true">
+          <svg width="190" height="132" viewBox="0 0 300 210" style="max-width:60vw">
+            <g class="flutua-lento"><svg x="6" y="18" width="196" height="160" viewBox="0 0 220 180"><use href="#abelha-voando"/></svg></g>
+            <svg x="196" y="96" width="92" height="80" viewBox="0 0 200 175"><use href="#pote-mel"/></svg>
+          </svg>
+        </div>
+      </div>
+      <div class="grade" id="grade" role="group" aria-label="Nove células de favo douradas para raspar"></div>
     </div>
-    <div class="grade" id="grade" role="group" aria-label="Nove círculos dourados para raspar"></div>
   </section>
 
   <!-- ============ REVELAÇÃO ============ -->
   <section class="tela" id="tela-revelacao" aria-label="Revelação">
     <div class="revelacao-fundo" id="revelacao-fundo">
-      <div class="cena-baloes" aria-hidden="true">
-        <svg class="balao" id="balao-final-1" viewBox="0 0 100 176"><use href="#balao"/></svg>
-        <svg class="ursinho" width="126" height="140" viewBox="0 0 180 200" role="img" aria-label="Ursinho fofo"><use href="#ursinho"/></svg>
-        <svg class="balao azul-balao" id="balao-final-2" viewBox="0 0 100 176"><use href="#balao"/></svg>
+      <div class="layout">
+        <div class="cena-final" aria-hidden="true">
+          <svg class="balao" id="balao-final-1" viewBox="0 0 100 176"><use href="#balao"/></svg>
+          <svg class="abelha-final flutua" viewBox="0 0 200 200" role="img" aria-label="Abelhinha comemorando"><use href="#abelha"/></svg>
+          <svg class="balao azul-balao" id="balao-final-2" viewBox="0 0 100 176"><use href="#balao"/></svg>
+        </div>
+        <div class="conteudo">
+          <p class="vem-ai">Vem aí</p>
+          <h2 class="e-sexo" id="e-sexo"></h2>
+          <p class="nome-bebe" id="nome-bebe"></p>
+          <p class="assinatura">Com carinho,<br><span class="script" id="assinatura-final"></span></p>
+        </div>
       </div>
-      <p class="vem-ai">Vem aí</p>
-      <h2 class="e-sexo" id="e-sexo"></h2>
-      <p class="nome-bebe" id="nome-bebe"></p>
-      <p class="assinatura">Com carinho,<br><span class="script" id="assinatura-final"></span></p>
     </div>
     <div class="acoes-final">
       <button type="button" class="btn btn-compartilhar" id="btn-compartilhar-familia">📲 Compartilhar com a família</button>
@@ -430,7 +666,7 @@
     </div>
   </section>
 
-  <p class="rodape">Feito com carinho 🧸</p>
+  <p class="rodape">Feito com carinho 🐝🍯</p>
 </main>
 
 <canvas id="confetes" aria-hidden="true"></canvas>
@@ -532,7 +768,7 @@ $('form-guardiao').addEventListener('submit', function(ev){
   linkFinal = CANONICAL + '?r=' + codificar(dados);
   dadosAtuais = dados;
   $('caixa-link').value = linkFinal;
-  var mensagem = 'Preparei uma surpresa pra vocês 🧸 Abram o link e descubram: ' + linkFinal;
+  var mensagem = 'Preparei uma surpresa pra vocês 🐝 Abram o link e descubram: ' + linkFinal;
   $('btn-whats').href = 'https://wa.me/?text=' + encodeURIComponent(mensagem);
   esconderAvisos();
   mostrarTela('tela-pronto');
@@ -569,8 +805,8 @@ function copiarTexto(texto){
 // Compartilha pela folha nativa do aparelho; se não der, copia e avisa.
 function compartilhar(url, avisoId){
   var dadosShare = {
-    title: 'Chá Revelação Interativo 🧸',
-    text: 'Preparei uma surpresa pra vocês 🧸 Abram o link e descubram:',
+    title: 'Chá Revelação Interativo 🐝',
+    text: 'Preparei uma surpresa pra vocês 🐝 Abram o link e descubram:',
     url: url
   };
   function copiarEAvisar(){
@@ -634,7 +870,7 @@ $('btn-continuar').addEventListener('click', function(){
   mostrarTela('tela-raspa');
 });
 
-/* ---------- raspadinha ---------- */
+/* ---------- raspadinha: células de favo ---------- */
 var sequencia = [];
 var proximaCor = 0;
 var placar = { rosa: 0, azul: 0 };
@@ -662,11 +898,13 @@ function criarCirculo(indice){
   celula.className = 'circulo';
   celula.setAttribute('role', 'button');
   celula.setAttribute('tabindex', '0');
-  celula.setAttribute('aria-label', 'Círculo dourado ' + (indice + 1) + ' para raspar');
+  celula.setAttribute('aria-label', 'Célula de favo dourada ' + (indice + 1) + ' para raspar');
 
   var premio = document.createElement('div');
   premio.className = 'premio';
-  premio.innerHTML = '<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#carrinho"/></svg>';
+  premio.innerHTML =
+    '<svg viewBox="0 0 200 200" aria-hidden="true"><use href="#abelha"/>' +
+    '<g transform="translate(146,34)" fill="currentColor"><use href="#laco"/></g></svg>';
   celula.appendChild(premio);
 
   var canvas = document.createElement('canvas');
@@ -763,24 +1001,41 @@ function criarCirculo(indice){
 
 function pintarDourado(canvas){
   var ctx = canvas.getContext('2d');
-  var g = ctx.createRadialGradient(80, 70, 20, 110, 110, 150);
-  g.addColorStop(0, '#f7dc9a');
-  g.addColorStop(.55, '#e9bc5c');
-  g.addColorStop(1, '#c9922e');
+  var g = ctx.createRadialGradient(80, 70, 20, 110, 110, 160);
+  g.addColorStop(0, '#ffe08a');
+  g.addColorStop(.55, '#f5b93e');
+  g.addColorStop(1, '#dd8a0d');
   ctx.fillStyle = g;
   ctx.fillRect(0, 0, canvas.width, canvas.height);
-  ctx.fillStyle = 'rgba(255,255,255,.75)';
+  // textura de favos
+  ctx.strokeStyle = 'rgba(146,86,8,.5)';
+  ctx.lineWidth = 3;
+  var r = 30;
+  for (var linha = -1; linha < 5; linha++){
+    for (var coluna = -1; coluna < 5; coluna++){
+      var cx = coluna * r * 1.74 + (linha % 2 ? r * .87 : 0);
+      var cy = linha * r * 1.5;
+      ctx.beginPath();
+      for (var k = 0; k < 6; k++){
+        var ang = Math.PI / 3 * k - Math.PI / 2;
+        var x = cx + r * Math.cos(ang), y = cy + r * Math.sin(ang);
+        if (k === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.closePath(); ctx.stroke();
+    }
+  }
+  ctx.fillStyle = 'rgba(255,255,255,.8)';
   var pontos = [[45,50],[90,35],[150,55],[185,95],[60,120],[120,105],[170,160],[85,175],[140,190],[40,180]];
   for (var i = 0; i < pontos.length; i++){
-    var x = pontos[i][0], y = pontos[i][1];
+    var px = pontos[i][0], py = pontos[i][1];
     ctx.beginPath();
-    ctx.moveTo(x, y - 9); ctx.lineTo(x + 3, y - 3); ctx.lineTo(x + 9, y);
-    ctx.lineTo(x + 3, y + 3); ctx.lineTo(x, y + 9); ctx.lineTo(x - 3, y + 3);
-    ctx.lineTo(x - 9, y); ctx.lineTo(x - 3, y - 3);
+    ctx.moveTo(px, py - 9); ctx.lineTo(px + 3, py - 3); ctx.lineTo(px + 9, py);
+    ctx.lineTo(px + 3, py + 3); ctx.lineTo(px, py + 9); ctx.lineTo(px - 3, py + 3);
+    ctx.lineTo(px - 9, py); ctx.lineTo(px - 3, py - 3);
     ctx.closePath(); ctx.fill();
   }
-  ctx.fillStyle = 'rgba(122,82,20,.85)';
-  ctx.font = 'bold 44px Georgia, serif';
+  ctx.fillStyle = 'rgba(122,70,5,.9)';
+  ctx.font = 'bold 46px Georgia, serif';
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.fillText('?', 110, 114);
 }
@@ -799,8 +1054,8 @@ function celebrar(cor){
   canvas.width = window.innerWidth;
   canvas.height = window.innerHeight;
   var cores = cor === 'rosa'
-    ? ['#e35d92', '#f28bb4', '#f6b8d0', '#f3cd7e', '#ffffff']
-    : ['#4a90d9', '#7db8e8', '#a9cdec', '#f3cd7e', '#ffffff'];
+    ? ['#e35d92', '#f28bb4', '#f6b8d0', '#f5a623', '#ffcf3f', '#ffffff']
+    : ['#4a90d9', '#7db8e8', '#a9cdec', '#f5a623', '#ffcf3f', '#ffffff'];
   var pecas = [];
   var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var quantidade = reduzido ? 40 : 150;
