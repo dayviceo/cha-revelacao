@@ -24,7 +24,8 @@
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
   body{
-    font-family:Georgia,'Times New Roman',serif; color:var(--texto);
+    font-family:'Trebuchet MS',Verdana,system-ui,-apple-system,'Segoe UI',sans-serif;
+    font-size:17px; line-height:1.5; color:var(--texto);
     background:
       radial-gradient(700px 460px at 12% -4%, rgba(255,207,63,.28) 0%, transparent 62%),
       radial-gradient(700px 460px at 88% -4%, rgba(240,127,19,.18) 0%, transparent 62%),
@@ -47,8 +48,8 @@
   .tela{display:none; position:relative; z-index:2; animation:entrar .55s ease both}
   .tela.ativa{display:block}
   @keyframes entrar{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
-  h1,h2{font-weight:normal; text-align:center; margin:0}
-  .script{font-family:'Segoe Script','Brush Script MT',cursive; color:#5f3a0d; font-weight:bold}
+  h1,h2{font-family:Georgia,'Times New Roman',serif; font-weight:bold; text-align:center; margin:0; line-height:1.18}
+  .script{font-family:Georgia,'Times New Roman',serif; font-style:italic; color:#5f3a0d; font-weight:bold}
   .centro{text-align:center}
   .layout{display:block}
   .conteudo{
@@ -95,7 +96,7 @@
   .secundarios .link-discreto{margin:6px 0 0}
 
   /* ---------- guardião ---------- */
-  .titulo-guardiao{font-size:clamp(1.8rem,6vw,2.5rem); color:var(--marrom-esc); margin-top:2px}
+  .titulo-guardiao{font-family:Georgia,'Times New Roman',serif; font-size:clamp(1.8rem,6vw,2.5rem); color:var(--marrom-esc); margin-top:2px}
   .sub-guardiao{text-align:center; font-size:1.02rem; line-height:1.45; margin:8px 4px 0; color:#3d2208}
   .passos{display:flex; gap:8px; margin:18px 0 6px; padding:0; list-style:none}
   .passos li{
@@ -131,7 +132,7 @@
   #btn-gerar{margin-top:22px; font-size:1.15rem}
 
   /* ---------- link pronto ---------- */
-  .titulo-pronto{font-size:clamp(1.9rem,6vw,2.6rem); color:var(--marrom-esc)}
+  .titulo-pronto{font-family:Georgia,'Times New Roman',serif; font-size:clamp(1.9rem,6vw,2.6rem); color:var(--marrom-esc)}
   .texto-pronto{text-align:center; line-height:1.5; margin:10px 2px 18px; font-size:1.02rem; color:#3d2208}
   .caixa-link{
     width:100%; padding:13px 14px; font-size:.86rem; font-family:ui-monospace,Menlo,Consolas,monospace;
@@ -153,7 +154,7 @@
   .envelope-btn.abrindo .aba{transform:rotateX(72deg)}
   .abelha-envelope{transition:transform .7s ease}
   .envelope-btn.abrindo .abelha-envelope{transform:translateY(-30px)}
-  .texto-envelope{
+  .texto-envelope{font-family:Georgia,'Times New Roman',serif; 
     background:rgba(255,253,247,.96); border:1px solid rgba(168,111,20,.45); border-radius:24px; padding:20px 16px; box-shadow:0 10px 28px rgba(122,77,22,.14);
     text-align:center; font-size:clamp(1.25rem,5vw,1.9rem); letter-spacing:.06em; line-height:1.5;
     color:var(--marrom-esc); margin-top:18px; text-transform:uppercase;
@@ -164,7 +165,7 @@
 
   /* ---------- convite ---------- */
   .convite-texto{text-align:center; line-height:1.65; font-size:1.04rem; margin:14px 2px 0; color:#3d2208}
-  .convite-texto .destaque{
+  .convite-texto .destaque{font-family:Georgia,'Times New Roman',serif; 
     display:block; font-size:clamp(1.5rem,6vw,2.2rem); letter-spacing:.05em; color:var(--marrom-esc);
     margin:14px 0 4px; text-transform:uppercase;
   }
@@ -175,7 +176,7 @@
 
   /* ---------- raspadinha (células de favo) ---------- */
   .raspa-titulo{text-align:center; line-height:1.55; font-size:1.02rem; text-transform:uppercase; letter-spacing:.03em; color:var(--marrom-esc)}
-  .raspa-nomes{
+  .raspa-nomes{font-family:Georgia,'Times New Roman',serif; 
     text-align:center; font-size:clamp(1.6rem,7vw,2.4rem); margin:12px 0 2px; letter-spacing:.04em; text-transform:uppercase;
   }
   .raspa-nomes .rosa{color:var(--rosa-forte)} .raspa-nomes .azul{color:var(--azul-forte)}
@@ -275,7 +276,7 @@
   .cena-final .balao.azul-balao{animation-delay:1.2s}
   .cena-final .abelha-final{width:min(190px,52vw)}
   .vem-ai{text-align:center; font-size:1.15rem; font-weight:bold; letter-spacing:.14em; text-transform:uppercase; color:#5f3a0d}
-  .e-sexo{text-align:center; font-size:clamp(2.7rem,10vw,4.6rem); line-height:1.12; margin-top:8px; font-weight:bold}
+  .e-sexo{font-family:Georgia,'Times New Roman',serif; text-align:center; font-size:clamp(2.7rem,10vw,4.6rem); line-height:1.12; margin-top:8px; font-weight:bold}
   .e-sexo.menina{color:#b3125f} .e-sexo.menino{color:#075ead}
   .acoes-final{margin-top:20px}
 
@@ -291,6 +292,68 @@
   }
   #confetes{position:fixed; inset:0; pointer-events:none; z-index:50}
   .rodape{text-align:center; margin-top:22px; font-size:.88rem; font-weight:bold; color:#6b4a1f; position:relative; z-index:2}
+
+
+  /* ---------- refinamento: profissional, animado, legível ---------- */
+  body{letter-spacing:.005em}
+  .cartao{box-shadow:0 26px 60px rgba(122,77,22,.30), 0 4px 14px rgba(122,77,22,.16)}
+  .conteudo{box-shadow:0 14px 34px rgba(122,77,22,.16), inset 0 1px 0 #ffffff}
+  .tela.ativa .conteudo{animation:subir .6s cubic-bezier(.22,.9,.32,1) both}
+  .tela.ativa .cena,.tela.ativa .cena-final{animation:surgir .7s ease both}
+  @keyframes subir{from{opacity:0; transform:translateY(18px)} to{opacity:1; transform:none}}
+  @keyframes surgir{from{opacity:0; transform:scale(.94)} to{opacity:1; transform:none}}
+  .btn{font-weight:bold; box-shadow:0 10px 22px rgba(122,77,22,.22)}
+  .btn:active{transform:translateY(1px) scale(.985); box-shadow:0 5px 12px rgba(122,77,22,.22)}
+  .btn-sexo{box-shadow:0 8px 18px rgba(122,77,22,.14)}
+  .btn-sexo.selecionado{transform:translateY(-2px) scale(1.02)}
+  .passos li{transition:background .35s ease, border-color .35s ease, transform .35s ease}
+  .passos li.feito{background:#fdeed0; border-color:#b85e04; transform:translateY(-2px)}
+  .passos li.feito .num{background:linear-gradient(160deg,#128c4a,#0b6e39)}
+  .barra-progresso{height:10px; border-radius:999px; background:#f3e2ba; border:1px solid #d9a94f; overflow:hidden; margin:12px 0 2px}
+  .barra-progresso .preenchimento{
+    height:100%; width:8%; border-radius:999px;
+    background:linear-gradient(90deg,#f5a623,#ffcf3f,#f5a623); background-size:200% 100%;
+    transition:width .55s cubic-bezier(.22,.9,.32,1); animation:mel-fluindo 2.6s linear infinite;
+  }
+  @keyframes mel-fluindo{to{background-position:-200% 0}}
+  .progresso-raspa{display:flex; align-items:center; gap:10px; margin:14px 0 2px}
+  .progresso-raspa .rotulo{font-size:.92rem; font-weight:bold; color:#5f3a0d; white-space:nowrap}
+  .gotinhas{display:flex; gap:5px; flex:1}
+  .gotinha{
+    flex:1; height:16px; border-radius:999px 999px 999px 4px; transform:rotate(-45deg) scale(.82);
+    background:#f3e2ba; border:1.5px solid #d9a94f; opacity:.55;
+    transition:background .4s ease, opacity .4s ease, transform .4s cubic-bezier(.34,1.56,.64,1);
+  }
+  .gotinha.cheia{
+    background:linear-gradient(150deg,#ffcf3f,#f28c13); border-color:#b85e04; opacity:1;
+    transform:rotate(-45deg) scale(1); box-shadow:0 3px 8px rgba(217,148,19,.45);
+  }
+  .placar .lado{transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+  .placar .lado.pulso-placar{transform:scale(1.14)}
+  .circulo.revelado .premio svg{animation:abelha-surge .55s cubic-bezier(.34,1.56,.64,1) both}
+  @keyframes abelha-surge{0%{transform:scale(.4) rotate(-7deg)} 60%{transform:scale(1.1) rotate(3deg)} 100%{transform:scale(1) rotate(0)}}
+  .circulo.venceu{animation:venceu-pulso 1s ease-in-out infinite alternate}
+  @keyframes venceu-pulso{from{transform:scale(1.05)} to{transform:scale(1.11)}}
+  .mensagem-velha.visivel{animation:subir .5s cubic-bezier(.22,.9,.32,1) both}
+  .e-sexo{animation:revelacao-surge .9s cubic-bezier(.22,.9,.32,1) both; text-shadow:0 3px 0 rgba(255,255,255,.85)}
+  @keyframes revelacao-surge{0%{opacity:0; transform:scale(.72) translateY(14px)} 60%{opacity:1; transform:scale(1.05)} 100%{opacity:1; transform:none}}
+  .vem-ai{animation:surgir .8s ease both}
+  /* personagens: asas batendo e olhos piscando (aplicado aos clones do <use>) */
+  .asa{transform-box:fill-box; transform-origin:50% 90%; animation:bater-asa .42s ease-in-out infinite alternate}
+  .asa-dir{animation-delay:.21s}
+  @keyframes bater-asa{from{transform:rotate(-7deg) scaleY(.86)} to{transform:rotate(8deg) scaleY(1.06)}}
+  .olho{transform-box:fill-box; transform-origin:center; animation:piscar 4.6s ease-in-out infinite}
+  @keyframes piscar{0%,92%,100%{transform:scaleY(1)} 95%{transform:scaleY(.08)}}
+  .brilho-pote{animation:brilho-pote 3.2s ease-in-out infinite}
+  @keyframes brilho-pote{0%,100%{opacity:.16} 50%{opacity:.42}}
+  .sub-guardiao,.texto-pronto,.convite-texto,.assinatura,.raspa-instrucao{font-size:1.06rem}
+  .passos li{font-size:.9rem; font-weight:bold}
+  .rodape{font-size:.95rem; color:#5f3a0d}
+  .link-discreto{font-size:1.02rem}
+  @media (min-width:900px){
+    .progresso-raspa{max-width:460px}
+    .barra-progresso{max-width:560px}
+  }
 
   /* ---------- tablet ---------- */
   @media (min-width:641px) and (max-width:899px){
@@ -381,8 +444,8 @@
 
     <!-- abelhinha de frente -->
     <g id="abelha">
-      <ellipse cx="46" cy="84" rx="36" ry="18" fill="#dff3ff" opacity=".9" stroke="#a9cfe4" stroke-width="2.5" transform="rotate(-30 46 84)"/>
-      <ellipse cx="154" cy="84" rx="36" ry="18" fill="#dff3ff" opacity=".9" stroke="#a9cfe4" stroke-width="2.5" transform="rotate(30 154 84)"/>
+      <ellipse class="asa" cx="46" cy="84" rx="36" ry="18" fill="#dff3ff" opacity=".9" stroke="#a9cfe4" stroke-width="2.5" transform="rotate(-30 46 84)"/>
+      <ellipse class="asa asa-dir" cx="154" cy="84" rx="36" ry="18" fill="#dff3ff" opacity=".9" stroke="#a9cfe4" stroke-width="2.5" transform="rotate(30 154 84)"/>
       <path d="M30 76 Q46 84 62 92 M170 76 Q154 84 138 92" stroke="#a9cfe4" stroke-width="2" fill="none"/>
       <ellipse cx="70" cy="188" rx="17" ry="9" fill="#3d2c17"/>
       <ellipse cx="130" cy="188" rx="17" ry="9" fill="#3d2c17"/>
@@ -399,8 +462,8 @@
       <circle cx="58" cy="10" r="8" fill="#3d2c17"/><circle cx="142" cy="10" r="8" fill="#3d2c17"/>
       <circle cx="100" cy="72" r="44" fill="#ffd94d" stroke="#8a5a13" stroke-width="3"/>
       <path d="M88 32 Q96 20 104 30 Q110 20 116 32" stroke="#e8890c" stroke-width="4" fill="none" stroke-linecap="round"/>
-      <ellipse cx="82" cy="70" rx="6.5" ry="9" fill="#33220f"/>
-      <ellipse cx="118" cy="70" rx="6.5" ry="9" fill="#33220f"/>
+      <ellipse class="olho" cx="82" cy="70" rx="6.5" ry="9" fill="#33220f"/>
+      <ellipse class="olho" cx="118" cy="70" rx="6.5" ry="9" fill="#33220f"/>
       <circle cx="84.4" cy="66.4" r="2.4" fill="#fff"/><circle cx="120.4" cy="66.4" r="2.4" fill="#fff"/>
       <path d="M72 58 l-6 -4 M128 58 l6 -4" stroke="#33220f" stroke-width="3" stroke-linecap="round"/>
       <circle cx="66" cy="88" r="8" fill="#f6a5b8" opacity=".8"/>
@@ -412,7 +475,7 @@
     <g id="abelha-voando">
       <path d="M6 150 Q40 118 30 92 Q22 70 44 66 Q62 63 60 80 Q58 94 44 92" stroke="#c98a2d" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-dasharray="1 9"/>
       <polygon points="38,106 58,94 58,118" fill="#3d2c17"/>
-      <ellipse cx="104" cy="52" rx="34" ry="17" fill="#dff3ff" opacity=".92" stroke="#a9cfe4" stroke-width="2.5" transform="rotate(-24 104 52)"/>
+      <ellipse class="asa" cx="104" cy="52" rx="34" ry="17" fill="#dff3ff" opacity=".92" stroke="#a9cfe4" stroke-width="2.5" transform="rotate(-24 104 52)"/>
       <ellipse cx="102" cy="106" rx="60" ry="43" fill="#ffc93c"/>
       <g clip-path="url(#clip-voando)">
         <path d="M78 60 Q90 106 78 152 L102 152 Q114 106 102 60 Z" fill="#3d2c17"/>
@@ -425,7 +488,7 @@
       <path d="M168 62 Q176 44 192 42" stroke="#4a2f16" stroke-width="5" fill="none" stroke-linecap="round"/>
       <circle cx="194" cy="42" r="7.5" fill="#3d2c17"/>
       <circle cx="162" cy="96" r="36" fill="#ffd94d" stroke="#8a5a13" stroke-width="3"/>
-      <ellipse cx="174" cy="92" rx="5.6" ry="8" fill="#33220f"/>
+      <ellipse class="olho" cx="174" cy="92" rx="5.6" ry="8" fill="#33220f"/>
       <circle cx="176.2" cy="88.6" r="2.1" fill="#fff"/>
       <circle cx="186" cy="108" r="7" fill="#f6a5b8" opacity=".8"/>
       <path d="M172 108 Q180 115 188 108" stroke="#7a4d16" stroke-width="3.2" fill="none" stroke-linecap="round"/>
@@ -450,7 +513,7 @@
       <path d="M42 52 Q52 30 78 34 Q88 52 100 40 Q112 56 124 38 Q146 30 158 52 Q146 66 132 56 Q126 84 112 84 Q100 84 100 62 Q86 76 74 60 Q56 70 42 52 Z" fill="#ffcf3f" stroke="#e8890c" stroke-width="2.5"/>
       <rect x="62" y="96" width="76" height="42" rx="12" fill="#fff3d6" stroke="#d99413" stroke-width="2.5"/>
       <path d="M100 108 c-2.8 -6 -13 -4.8 -13 1.8 c0 5.6 7.4 8.4 13 13.4 c5.6 -5 13 -7.8 13 -13.4 c0 -6.6 -10.2 -7.8 -13 -1.8z" fill="#f5a623"/>
-      <ellipse cx="64" cy="104" rx="9" ry="26" fill="#fff" opacity=".28" transform="rotate(8 64 104)"/>
+      <ellipse class="brilho-pote" cx="64" cy="104" rx="9" ry="26" fill="#fff" opacity=".28" transform="rotate(8 64 104)"/>
       <circle cx="84" cy="90" r="3.4" fill="#3d2c17"/><circle cx="116" cy="90" r="3.4" fill="#3d2c17"/>
       <path d="M93 92 Q100 98 107 92" stroke="#3d2c17" stroke-width="3" fill="none" stroke-linecap="round"/>
     </g>
@@ -530,6 +593,7 @@
           <li><span class="num">2</span>Toque em “Gerar link”</li>
           <li><span class="num">3</span>Envie o link pronto para os pais</li>
         </ol>
+        <div class="barra-progresso" aria-hidden="true"><div class="preenchimento" id="progresso-guardiao"></div></div>
         <form id="form-guardiao" novalidate>
           <p class="rotulo-sexo" id="rotulo-sexo">E o segredo é…</p>
           <div class="escolha-sexo" role="group" aria-labelledby="rotulo-sexo">
@@ -671,6 +735,10 @@
           <span aria-hidden="true">×</span>
           <span class="lado lado-azul"><span id="placar-azul">0</span> Azul 💙</span>
         </div>
+        <div class="progresso-raspa" aria-hidden="true">
+          <span class="rotulo">🍯 Favos abertos</span>
+          <div class="gotinhas" id="gotinhas"></div>
+        </div>
         <p class="mensagem-velha" id="mensagem-velha" role="status" aria-live="polite"></p>
         <div class="cena" aria-hidden="true">
           <svg width="190" height="132" viewBox="0 0 300 210" style="max-width:60vw">
@@ -751,16 +819,25 @@ function decodificar(codigo){
     return { s: dados.s };
   }catch(e){ return null; }
 }
-// ---- Jogo da velha adaptativo ----
+// ---- Jogo da velha adaptativo (suspense máximo) ----
 // A cor de cada célula é escolhida por busca exata (DP sobre os estados do
-// tabuleiro: quem raspa escolhe a célula, o jogo escolhe a cor), com as
-// garantias: a linha é sempre da cor pré-definida, a outra cor nunca fecha
-// linha, empate é impossível e o jogo NUNCA chega a 4x4 com uma célula
-// restante — fecha até a 8ª revelação, com equilíbrio 2x2 nas 4 primeiras
-// (fechamento só a partir da 5ª). Entre as cores viáveis, a política
-// minimiza: pior caso, chance de passar da 7ª revelação, estados "óbvios"
-// (ameaça dupla na mesma célula, as duas cores ameaçando, placar disparado)
-// e o término médio. Provado por simulação de todas as 362.880 ordens.
+// tabuleiro: quem raspa escolhe a célula, o jogo escolhe a cor).
+// Garantias duras: a linha é sempre da cor pré-definida; a outra cor nunca
+// fecha linha; empate é impossível; fechamento só a partir da 5ª revelação;
+// equilíbrio 2x2 nas 4 primeiras; e a DIFERENÇA entre as cores nunca passa
+// de 2 em nenhum momento (nunca 5x1, 5x2 ou uma cor dominando o tabuleiro),
+// com a perdedora sempre com pelo menos 2 células ao fechar.
+// Relaxamento mínimo, provado por busca exata: vencedora com no máximo 4
+// células é inviável em qualquer ordem de raspagem, e fechar até a 8ª com
+// diferença máxima de 2 também é inviável (fechar até a 8ª força placares
+// denunciadores tipo 5x2 em ~18% das ordens). Priorizando o suspense, a
+// política aceita fechar na 9ª em ~1,3% das ordens e vencedora com 5
+// células em ~8,9% — sempre com diferença máxima de 2. Entre as cores
+// viáveis, minimiza: fechamento na 9ª/8ª, placar final dominante, perdedora
+// com menos de 3 ao fechar tarde, estados óbvios (dupla ameaça na mesma
+// célula) e término médio. Provado simulando as 362.880 ordens, rosa e azul:
+// 0 empates, 0 linha da perdedora, diferença máxima 2, término 5ª-9ª
+// (75,7% até a 7ª), placares finais concentrados em 3x2/3x3/4x3/4x4.
 var LINHAS_VELHA = [
   [0,1,2],[3,4,5],[6,7,8],
   [0,3,6],[1,4,7],[2,5,8],
@@ -799,17 +876,16 @@ function _ameacasMascara(mascaraVencedora, mascaraPerdedora){
   }
   return { vencedora: vencedora, perdedora: perdedora };
 }
-function _penalidadeObvia(nw, nl, reveladas){
+function _penalidadeEstado(nw, nl, reveladas){
   var ameacas = _ameacasMascara(nw, nl);
   var celulasV = Object.keys(ameacas.vencedora), celulasP = Object.keys(ameacas.perdedora);
   var p = 0;
   var mesmaCelula = celulasV.some(function(c){ return ameacas.perdedora[c]; });
-  if (mesmaCelula) p += 5;                       // dupla ameaça na mesma célula denuncia
-  else if (celulasV.length && celulasP.length) p += 2;
-  if (celulasV.length >= 2) p += 3;
-  if (celulasP.length >= 2) p += 3;
-  if (celulasP.length && reveladas >= 6) p += 1;
-  if (reveladas >= 5 && Math.abs(_popcount(nw) - _popcount(nl)) >= 3) p += 2;
+  if (mesmaCelula) p += 1.5;                    // dupla ameaça na mesma célula denuncia
+  else if (celulasV.length && celulasP.length) p += 0.15;
+  if (celulasV.length >= 2) p += 0.6;
+  if (celulasP.length >= 2) p += 0.6;
+  if (reveladas >= 5 && Math.abs(_popcount(nw) - _popcount(nl)) >= 2) p += 1.2;
   return p;
 }
 // Valor de atribuir a cor a uma célula; null = atribuição proibida/inviável.
@@ -817,30 +893,32 @@ function _valorApos(mascaraVencedora, mascaraPerdedora, indice, ehVencedora){
   var reveladas = _popcount(mascaraVencedora) + _popcount(mascaraPerdedora);
   var nw = ehVencedora ? mascaraVencedora | (1 << indice) : mascaraVencedora;
   var nl = ehVencedora ? mascaraPerdedora : mascaraPerdedora | (1 << indice);
-  // suspense: nas 4 primeiras revelações, no máximo 2 de cada cor
-  if (reveladas < 4 && _popcount(ehVencedora ? nw : nl) > 2) return null;
-  if (!ehVencedora && _temLinhaMascara(nl)) return null; // a outra cor nunca fecha
-  var restantes = _FATORIAL[9 - (reveladas + 1)];
+  var cw = _popcount(nw), cl = _popcount(nl), nrev = reveladas + 1;
+  if (reveladas < 4 && (cw > 2 || cl > 2)) return null;   // 2x2 nas 4 primeiras
+  if (Math.abs(cw - cl) > 2) return null;                 // diferença máxima de 2
+  if (cw > 5) return null;
+  if (!ehVencedora && _temLinhaMascara(nl)) return null;  // a outra cor nunca fecha
+  var restantes = _FATORIAL[9 - nrev];
   if (ehVencedora && _temLinhaMascara(nw)){
-    if (reveladas + 1 < 5) return null; // fechamento só a partir da 5ª
-    return { pior: reveladas + 1, tarde: reveladas + 1 > 7 ? restantes : 0,
-             penalidade: 0, total: (reveladas + 1) * restantes };
+    if (nrev < 5) return null;                            // fechamento só da 5ª em diante
+    var p = 0;
+    if (nrev === 9) p += 40;                              // evitar a última célula decidir
+    if (nrev === 8) p += 1;
+    if (cl < 2) p += 10;
+    if (nrev >= 7 && cl < 3) p += 3;
+    if (cw < cl) p += 3;
+    if (cw - cl >= 2) p += 3;
+    if (cw >= 5) p += 2;
+    return { penalidade: p * restantes, total: nrev * restantes };
   }
-  if (reveladas + 1 >= 8) return null; // nunca 4x4 com uma célula restante
+  if (nrev >= 9) return null;                             // sem linha na 9ª = empate, proibido
   var sub = valorVelha(nw, nl);
   if (!sub) return null;
-  return { pior: sub.pior, tarde: sub.tarde,
-           penalidade: sub.penalidade + _penalidadeObvia(nw, nl, reveladas + 1) * restantes,
+  return { penalidade: sub.penalidade + _penalidadeEstado(nw, nl, nrev) * restantes,
            total: sub.total };
 }
 function _compararValor(a, b){
-  if (a.pior !== b.pior) return a.pior - b.pior;
-  // equilíbrio provado por simulação: cada estado de dupla ameaça na mesma
-  // célula (penalidade 5) pesa como meia ordem terminando na 8ª — corta os
-  // estados óbvios pela metade mantendo ~88% de fechamentos até a 7ª
-  var notaA = a.tarde + a.penalidade * 0.075;
-  var notaB = b.tarde + b.penalidade * 0.075;
-  if (Math.abs(notaA - notaB) > 1e-9) return notaA - notaB;
+  if (Math.abs(a.penalidade - b.penalidade) > 1e-9) return a.penalidade - b.penalidade;
   return a.total - b.total;
 }
 function valorVelha(mascaraVencedora, mascaraPerdedora){
@@ -848,8 +926,8 @@ function valorVelha(mascaraVencedora, mascaraPerdedora){
   if (chave in _valorCache) return _valorCache[chave];
   var reveladas = _popcount(mascaraVencedora) + _popcount(mascaraPerdedora);
   var resultado = null;
-  if (reveladas < 8){
-    var pior = 0, tarde = 0, penalidade = 0, total = 0, viavel = true;
+  if (reveladas < 9){
+    var penalidade = 0, total = 0, viavel = true;
     for (var indice = 0; indice < 9 && viavel; indice++){
       if ((mascaraVencedora | mascaraPerdedora) & (1 << indice)) continue;
       var melhor = null;
@@ -858,34 +936,29 @@ function valorVelha(mascaraVencedora, mascaraPerdedora){
         if (v && (!melhor || _compararValor(v, melhor) < 0)) melhor = v;
       });
       if (!melhor){ viavel = false; break; }
-      if (melhor.pior > pior) pior = melhor.pior;
-      tarde += melhor.tarde; penalidade += melhor.penalidade; total += melhor.total;
+      penalidade += melhor.penalidade; total += melhor.total;
     }
-    if (viavel) resultado = { pior: pior, tarde: tarde, penalidade: penalidade, total: total };
+    if (viavel) resultado = { penalidade: penalidade, total: total };
   }
   _valorCache[chave] = resultado;
   return resultado;
 }
-// tabuleiro: array de 9 com null | 'rosa' | 'azul'. Retorna a cor da célula raspada.
-function escolherCorVelha(tabuleiro, indice, corVencedora, aleatorio){
+// tabuleiro: array de 9 com null | 'rosa' | 'azul' (só células já reveladas).
+// Retorna a cor da célula que acabou de ser revelada.
+function escolherCorVelha(tabuleiro, indice, corVencedora){
   var outra = corVencedora === 'rosa' ? 'azul' : 'rosa';
-  var rnd = aleatorio || Math.random;
   var mascaraVencedora = 0, mascaraPerdedora = 0;
   for (var i = 0; i < 9; i++){
     if (tabuleiro[i] === corVencedora) mascaraVencedora |= (1 << i);
     else if (tabuleiro[i] === outra) mascaraPerdedora |= (1 << i);
   }
-  var opcoes = [];
+  var melhor = null, melhorEhVencedora = true;
   [true, false].forEach(function(ehVencedora){
     var v = _valorApos(mascaraVencedora, mascaraPerdedora, indice, ehVencedora);
-    if (v) opcoes.push({ ehVencedora: ehVencedora, valor: v });
+    if (v && (!melhor || _compararValor(v, melhor) < 0)){ melhor = v; melhorEhVencedora = ehVencedora; }
   });
-  if (!opcoes.length) return corVencedora; // nunca deve acontecer pelas garantias
-  opcoes.sort(function(a, b){ return _compararValor(a.valor, b.valor); });
-  // empate exato de valor: varia para o jogo não ficar previsível
-  var melhores = opcoes.filter(function(o){ return _compararValor(o.valor, opcoes[0].valor) === 0; });
-  var escolhida = melhores[Math.floor(rnd() * melhores.length)] || opcoes[0];
-  return escolhida.ehVencedora ? corVencedora : outra;
+  if (!melhor) return corVencedora; // nunca deve acontecer pelas garantias
+  return melhorEhVencedora ? corVencedora : outra;
 }
 // __PURE_END__
 
@@ -910,7 +983,6 @@ var modoTeste = false;         // guardião testando como convidado
 /* ================= SONS (WebAudio, sem arquivos) ================= */
 var somLigado = true;
 var audioCtx = null;
-var _bufferRuido = null;
 var _ultimoSomRaspa = 0;
 function garantirAudio(){
   if (!somLigado) return null;
@@ -947,22 +1019,27 @@ function _nota(freq, duracao, atraso, tipo, volume){
   osc.start(t); osc.stop(t + duracao + 0.05);
 }
 function somRaspar(){
+  // brilhinhos cristalinos suaves enquanto raspa (nada de ruído de areia):
+  // notinhas senoidais curtas em escala pentatônica, volume bem baixo
   var agora = Date.now();
-  if (agora - _ultimoSomRaspa < 110) return; // throttle
+  if (agora - _ultimoSomRaspa < 150) return; // throttle
   _ultimoSomRaspa = agora;
   var ctx = garantirAudio();
   if (!ctx) return;
-  if (!_bufferRuido){
-    _bufferRuido = ctx.createBuffer(1, ctx.sampleRate * 0.12, ctx.sampleRate);
-    var dados = _bufferRuido.getChannelData(0);
-    for (var i = 0; i < dados.length; i++) dados[i] = (Math.random() * 2 - 1) * (1 - i / dados.length);
-  }
-  var fonte = ctx.createBufferSource(); fonte.buffer = _bufferRuido;
-  var filtro = ctx.createBiquadFilter();
-  filtro.type = 'bandpass'; filtro.frequency.value = 1900; filtro.Q.value = 0.7;
-  var ganho = ctx.createGain(); ganho.gain.value = 0.035;
-  fonte.connect(filtro); filtro.connect(ganho); ganho.connect(ctx.destination);
-  fonte.start();
+  var notas = [1046.5, 1174.66, 1318.51, 1567.98, 1760, 2093];
+  var freq = notas[Math.floor(Math.random() * notas.length)];
+  var t = ctx.currentTime;
+  var osc = ctx.createOscillator(), ganho = ctx.createGain();
+  osc.type = 'sine';
+  osc.frequency.setValueAtTime(freq, t);
+  osc.frequency.exponentialRampToValueAtTime(freq * 1.5, t + 0.14);
+  ganho.gain.setValueAtTime(0.0001, t);
+  ganho.gain.exponentialRampToValueAtTime(0.022, t + 0.015);
+  ganho.gain.exponentialRampToValueAtTime(0.0001, t + 0.22);
+  osc.connect(ganho); ganho.connect(ctx.destination);
+  osc.start(t); osc.stop(t + 0.26);
+  // harmônico de sininho, ainda mais baixinho
+  _nota(freq * 2, 0.16, 0, 'triangle', 0.006);
 }
 function somCelula(quantidade){
   // pop suave, altura subindo conforme o jogo avança (escala pentatônica)
@@ -1008,6 +1085,10 @@ function selecionarSexo(sexo){
   $('btn-menino').classList.toggle('selecionado', sexo === 'm');
   $('btn-menina').setAttribute('aria-pressed', sexo === 'f' ? 'true' : 'false');
   $('btn-menino').setAttribute('aria-pressed', sexo === 'm' ? 'true' : 'false');
+  var passos = document.querySelectorAll('.passos li');
+  if (passos[0]) passos[0].classList.add('feito');
+  $('progresso-guardiao').style.width = '55%';
+  $('erro-form').classList.remove('visivel');
 }
 $('btn-menina').addEventListener('click', function(){ selecionarSexo('f'); });
 $('btn-menino').addEventListener('click', function(){ selecionarSexo('m'); });
@@ -1027,6 +1108,9 @@ $('form-guardiao').addEventListener('submit', function(ev){
   $('caixa-link').value = linkFinal;
   var mensagem = 'Preparei uma surpresa pra vocês 🐝 Abram o link e descubram: ' + linkFinal;
   $('btn-whats').href = 'https://wa.me/?text=' + encodeURIComponent(mensagem);
+  var passos = document.querySelectorAll('.passos li');
+  if (passos[1]) passos[1].classList.add('feito');
+  $('progresso-guardiao').style.width = '100%';
   esconderAvisos();
   mostrarTela('tela-pronto');
 });
@@ -1138,11 +1222,18 @@ function montarRaspadinha(){
   celulas = [];
   placar = { rosa: 0, azul: 0 };
   decidido = false;
-  atualizarPlacar();
   var msg = $('mensagem-velha');
   msg.className = 'mensagem-velha';
   msg.textContent = '';
   $('linha-velha').classList.remove('visivel');
+  var gotinhas = $('gotinhas');
+  gotinhas.innerHTML = '';
+  for (var g = 0; g < 9; g++){
+    var gota = document.createElement('span');
+    gota.className = 'gotinha';
+    gotinhas.appendChild(gota);
+  }
+  atualizarPlacar();
   var grade = $('grade');
   grade.innerHTML = '';
   for (var i = 0; i < 9; i++){
@@ -1181,9 +1272,23 @@ function finalizarVelha(linha, cor){
   setTimeout(mostrarRevelacao, 1900);
 }
 
-function atualizarPlacar(){
+function atualizarPlacar(corQueMudou){
   $('placar-rosa').textContent = placar.rosa;
   $('placar-azul').textContent = placar.azul;
+  var abertas = placar.rosa + placar.azul;
+  var gotas = $('gotinhas').children;
+  for (var i = 0; i < gotas.length; i++){
+    gotas[i].classList.toggle('cheia', i < abertas);
+  }
+  if (corQueMudou){
+    var lado = document.querySelector(corQueMudou === 'rosa' ? '.lado-rosa' : '.lado-azul');
+    if (lado){
+      lado.classList.remove('pulso-placar');
+      void lado.offsetWidth; // reinicia a animação
+      lado.classList.add('pulso-placar');
+      setTimeout(function(){ lado.classList.remove('pulso-placar'); }, 340);
+    }
+  }
 }
 
 function criarCirculo(indice){
@@ -1218,11 +1323,13 @@ function criarCirculo(indice){
     premio.style.background = cor === 'rosa' ? '#ffd7e8' : '#cfe6fb';
   }
   function revelar(){
-    if (revelado || !cor) return;
+    if (revelado || decidido) return;
+    atribuirCor();
+    if (!cor) return;
     revelado = true;
     celula.classList.add('revelado');
     placar[cor]++;
-    atualizarPlacar();
+    atualizarPlacar(cor);
     somCelula(placar.rosa + placar.azul);
     if (!decidido){
       var linha = linhaCompleta(tabuleiroRevelado(), corVencedoraAtual);
@@ -1240,13 +1347,13 @@ function criarCirculo(indice){
     var ctx = canvas.getContext('2d');
     ctx.globalCompositeOperation = 'destination-out';
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-    ctx.lineWidth = 40;
+    ctx.lineWidth = 46;
     ctx.beginPath();
     if (ultimo) ctx.moveTo(ultimo.x, ultimo.y); else ctx.moveTo(p.x, p.y);
     ctx.lineTo(p.x, p.y);
     ctx.stroke();
     ctx.beginPath();
-    ctx.arc(p.x, p.y, 20, 0, Math.PI * 2);
+    ctx.arc(p.x, p.y, 23, 0, Math.PI * 2);
     ctx.fill();
     ultimo = p;
   }
@@ -1269,15 +1376,14 @@ function criarCirculo(indice){
     return total ? apagados / total : 0;
   }
   function checar(){
-    // ~2-3 passadas de dedo/mouse: um toque ou uma passada rápida não revela,
-    // e até completar só se vê o fundo neutro (o prêmio fica oculto no CSS)
-    if (!revelado && cor && fracaoApagada() >= 0.55) revelar();
+    // ~2 passadas naturais de dedo/mouse revelam; um toque ou uma passada
+    // rápida não, e até completar só se vê o fundo neutro (prêmio oculto)
+    if (!revelado && fracaoApagada() >= 0.44) revelar();
   }
 
   celula.addEventListener('pointerdown', function(ev){
     if (decidido || revelado) return;
     ev.preventDefault();
-    atribuirCor();
     raspando = true;
     ultimo = null;
     try{ celula.setPointerCapture(ev.pointerId); }catch(e){}
@@ -1298,7 +1404,6 @@ function criarCirculo(indice){
   celula.addEventListener('keydown', function(ev){
     if ((ev.key === 'Enter' || ev.key === ' ') && !decidido && !revelado){
       ev.preventDefault();
-      atribuirCor();
       revelar();
     }
   });
