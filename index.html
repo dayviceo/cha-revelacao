@@ -4,53 +4,57 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chá Revelação Interativo 🐝</title>
-<meta name="description" content="Uma surpresa especial espera por você. Abra o envelope, raspe as células de favo e descubra quem está chegando!">
+<meta name="description" content="Uma surpresa especial espera por você. Abra o envelope, raspe as células de favo, forme a velha e descubra o segredo!">
 <meta property="og:title" content="Chá Revelação Interativo 🐝">
-<meta property="og:description" content="Uma surpresa especial espera por você. Abra o envelope, raspe as células de favo e descubra quem está chegando!">
+<meta property="og:description" content="Uma surpresa especial espera por você. Abra o envelope, raspe as células de favo, forme a velha e descubra o segredo!">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#f7dfae">
 <style>
   :root{
-    --creme:#fdf3dc; --creme2:#f9e7c3; --papel:rgba(255,250,238,.96);
-    --mel:#f5a623; --mel-claro:#ffcf3f; --ambar:#e8890c; --laranja:#f07f13;
-    --marrom:#7a4d16; --marrom-esc:#5a380e; --texto:#4a2f10;
-    --rosa:#f28bb4; --rosa-forte:#e35d92; --rosa-claro:#fde3ee;
-    --azul:#7db8e8; --azul-forte:#4a90d9; --azul-claro:#e0eefb;
+    --creme:#fdf3dc; --creme2:#f9e7c3; --papel:rgba(255,252,244,.98);
+    --mel:#f5a623; --mel-claro:#ffcf3f; --ambar:#b85e04; --laranja:#c75b06;
+    --marrom:#5f3a0d; --marrom-esc:#3d2208; --texto:#3d2208;
+    --rosa:#d94f8a; --rosa-forte:#b3125f; --rosa-claro:#ffe0ec;
+    --azul:#3570b3; --azul-forte:#075ead; --azul-claro:#dcecff;
     --dourado:#d99413; --dourado-claro:#f6cf7d;
     --sombra:0 22px 55px rgba(122,77,22,.28);
     --raio:28px;
-    --favos:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280' viewBox='0 0 280 280'%3E%3Cg stroke='%23dd8a1d' stroke-width='2'%3E%3Cpolygon points='58,18 92,38 92,78 58,98 24,78 24,38' fill='%23f6a83c' fill-opacity='.55'/%3E%3Cpolygon points='128,52 158,70 158,104 128,122 98,104 98,70' fill='%23fbc02d' fill-opacity='.5'/%3E%3Cpolygon points='62,112 92,130 92,164 62,182 32,164 32,130' fill='%23f28c13' fill-opacity='.42'/%3E%3Cpolygon points='212,22 244,41 244,79 212,98 180,79 180,41' fill='%23f9b233' fill-opacity='.5'/%3E%3Cpolygon points='226,128 258,147 258,185 226,204 194,185 194,147' fill='%23f6a83c' fill-opacity='.45'/%3E%3Cpolygon points='140,196 172,215 172,253 140,272 108,253 108,215' fill='%23fbc02d' fill-opacity='.48'/%3E%3Cpolygon points='36,216 62,231 62,261 36,276 10,261 10,231' fill='%23f28c13' fill-opacity='.38'/%3E%3C/g%3E%3Cg fill='%23e09a2b' fill-opacity='.55'%3E%3Ccircle cx='170' cy='34' r='4'/%3E%3Ccircle cx='186' cy='118' r='3.4'/%3E%3Ccircle cx='104' cy='150' r='3'/%3E%3Ccircle cx='24' cy='196' r='3.6'/%3E%3Ccircle cx='262' cy='232' r='4'/%3E%3Ccircle cx='206' cy='262' r='3'/%3E%3Ccircle cx='96' cy='252' r='3.4'/%3E%3Ccircle cx='252' cy='104' r='3'/%3E%3C/g%3E%3C/svg%3E");
+    --favos:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280' viewBox='0 0 280 280'%3E%3Cg stroke='%23e3ac55' stroke-width='2'%3E%3Cpolygon points='58,18 92,38 92,78 58,98 24,78 24,38' fill='%23f6a83c' fill-opacity='.26'/%3E%3Cpolygon points='128,52 158,70 158,104 128,122 98,104 98,70' fill='%23fbc02d' fill-opacity='.22'/%3E%3Cpolygon points='62,112 92,130 92,164 62,182 32,164 32,130' fill='%23f28c13' fill-opacity='.18'/%3E%3Cpolygon points='212,22 244,41 244,79 212,98 180,79 180,41' fill='%23f9b233' fill-opacity='.22'/%3E%3Cpolygon points='226,128 258,147 258,185 226,204 194,185 194,147' fill='%23f6a83c' fill-opacity='.2'/%3E%3Cpolygon points='140,196 172,215 172,253 140,272 108,253 108,215' fill='%23fbc02d' fill-opacity='.21'/%3E%3Cpolygon points='36,216 62,231 62,261 36,276 10,261 10,231' fill='%23f28c13' fill-opacity='.16'/%3E%3C/g%3E%3Cg fill='%23e09a2b' fill-opacity='.26'%3E%3Ccircle cx='170' cy='34' r='4'/%3E%3Ccircle cx='186' cy='118' r='3.4'/%3E%3Ccircle cx='104' cy='150' r='3'/%3E%3Ccircle cx='24' cy='196' r='3.6'/%3E%3Ccircle cx='262' cy='232' r='4'/%3E%3Ccircle cx='206' cy='262' r='3'/%3E%3Ccircle cx='96' cy='252' r='3.4'/%3E%3Ccircle cx='252' cy='104' r='3'/%3E%3C/g%3E%3C/svg%3E");
   }
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
   body{
     font-family:Georgia,'Times New Roman',serif; color:var(--texto);
     background:
-      radial-gradient(700px 460px at 12% -4%, rgba(255,207,63,.5) 0%, transparent 62%),
-      radial-gradient(700px 460px at 88% -4%, rgba(240,127,19,.32) 0%, transparent 62%),
+      radial-gradient(700px 460px at 12% -4%, rgba(255,207,63,.28) 0%, transparent 62%),
+      radial-gradient(700px 460px at 88% -4%, rgba(240,127,19,.18) 0%, transparent 62%),
       var(--favos),
-      linear-gradient(180deg,#fdf0d2,#f7dfae);
+      linear-gradient(180deg,#fef6df,#f9e9c4);
     background-size:auto,auto,280px 280px,auto;
     min-height:100dvh; display:flex; align-items:flex-start; justify-content:center;
     padding:14px 12px 28px;
   }
   .cartao{
     position:relative; width:100%; max-width:460px; background:var(--papel);
-    border:1px solid #eccd8f; border-radius:var(--raio); box-shadow:var(--sombra);
+    border:1.5px solid #d9a94f; border-radius:var(--raio); box-shadow:var(--sombra);
     padding:24px 22px 28px; overflow:hidden;
     display:flex; flex-direction:column;
   }
   .cartao::before{
-    content:""; position:absolute; inset:8px; border:1.5px dashed #e3b45e;
+    content:""; position:absolute; inset:8px; border:1.5px dashed #c98f2e;
     border-radius:22px; pointer-events:none; z-index:1;
   }
   .tela{display:none; position:relative; z-index:2; animation:entrar .55s ease both}
   .tela.ativa{display:block}
   @keyframes entrar{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
   h1,h2{font-weight:normal; text-align:center; margin:0}
-  .script{font-family:'Segoe Script','Brush Script MT',cursive; color:var(--marrom)}
+  .script{font-family:'Segoe Script','Brush Script MT',cursive; color:#5f3a0d; font-weight:bold}
   .centro{text-align:center}
   .layout{display:block}
+  .conteudo{
+    background:rgba(255,253,247,.96); border:1px solid rgba(168,111,20,.45);
+    border-radius:24px; padding:20px 18px; box-shadow:0 10px 28px rgba(122,77,22,.14);
+  }
   .cena{display:flex; align-items:center; justify-content:center}
   .cena svg{max-width:100%; height:auto}
   .cena-principal{width:min(248px,72vw)}
@@ -71,20 +75,20 @@
   }
   .btn:active{transform:scale(.98)}
   .btn:focus-visible{outline:3px solid var(--ambar); outline-offset:2px}
-  .btn-principal{background:linear-gradient(135deg,#f9b233,#e8890c 60%,#d97406); color:#fff; box-shadow:0 10px 24px rgba(232,137,12,.42); text-shadow:0 1px 2px rgba(90,56,14,.35)}
-  .btn-whats{background:linear-gradient(135deg,#2fce6b,#1da851); color:#fff; box-shadow:0 10px 22px rgba(29,168,81,.35); font-size:1.12rem}
-  .btn-compartilhar{background:linear-gradient(135deg,var(--rosa-forte),#f5a623 55%,var(--azul-forte)); color:#fff; box-shadow:0 10px 22px rgba(217,148,19,.38)}
-  .btn-copiar{background:#fffdf4; color:var(--marrom-esc); border:2px solid #e8bd6d}
+  .btn-principal{background:linear-gradient(135deg,#c2610a,#9a4303); color:#fff; font-weight:bold; box-shadow:0 10px 24px rgba(154,67,3,.4)}
+  .btn-whats{background:linear-gradient(135deg,#128c4a,#0b6e39); font-weight:bold; color:#fff; box-shadow:0 10px 22px rgba(29,168,81,.35); font-size:1.12rem}
+  .btn-compartilhar{background:linear-gradient(135deg,#b3125f,#9a4303 55%,#075ead); color:#fff; font-weight:bold; box-shadow:0 10px 22px rgba(217,148,19,.38)}
+  .btn-copiar{background:#ffffff; color:#3d2208; font-weight:bold; border:2px solid #a86f14}
   .btn + .btn{margin-top:12px}
   @media (hover:hover){
     .btn:hover{transform:translateY(-2px); filter:brightness(1.05)}
     .btn-sexo:hover{transform:translateY(-2px)}
     .circulo:not(.revelado):not(.travado):hover{filter:brightness(1.07)}
-    .link-discreto:hover{color:var(--ambar)}
+    .link-discreto:hover{color:#9a4303}
   }
   .link-discreto{
     display:block; margin:16px auto 0; background:none; border:none; cursor:pointer;
-    font-family:inherit; font-size:.95rem; color:var(--marrom); text-decoration:underline;
+    font-family:inherit; font-size:.98rem; font-weight:bold; color:#6b3d07; text-decoration:underline;
     text-underline-offset:3px; padding:8px;
   }
   .secundarios{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:8px}
@@ -92,43 +96,35 @@
 
   /* ---------- guardião ---------- */
   .titulo-guardiao{font-size:clamp(1.8rem,6vw,2.5rem); color:var(--marrom-esc); margin-top:2px}
-  .sub-guardiao{text-align:center; font-size:1rem; line-height:1.45; margin:8px 4px 0}
+  .sub-guardiao{text-align:center; font-size:1.02rem; line-height:1.45; margin:8px 4px 0; color:#3d2208}
   .passos{display:flex; gap:8px; margin:18px 0 6px; padding:0; list-style:none}
   .passos li{
-    flex:1; background:linear-gradient(180deg,#fff6df,#fdeec9); border:1px solid #eccd8f; border-radius:16px;
+    flex:1; background:#fff8e6; border:1.5px solid #d9a94f; color:#3d2208; border-radius:16px;
     padding:10px 8px; text-align:center; font-size:.82rem; line-height:1.35;
   }
   .passos .num{
     display:flex; align-items:center; justify-content:center; width:28px; height:30px;
     margin:0 auto 6px; color:#fff; font-weight:bold; font-size:.95rem;
-    background:linear-gradient(160deg,#f9b233,#e8890c);
+    background:linear-gradient(160deg,#c2610a,#9a4303);
     clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
   }
   form{margin-top:12px}
-  label.campo{display:block; margin-top:14px; font-size:.98rem; color:var(--marrom-esc)}
-  label.campo input{
-    display:block; width:100%; margin-top:6px; padding:14px 16px; font-size:1.05rem;
-    font-family:inherit; color:var(--texto); background:#fffdf7;
-    border:2px solid #e8c987; border-radius:16px; outline:none; transition:border-color .15s ease, box-shadow .15s ease;
-  }
-  label.campo input:focus{border-color:var(--ambar); box-shadow:0 0 0 4px rgba(245,166,35,.22)}
-  label.campo input::placeholder{color:#c49a52}
-  .rotulo-sexo{margin-top:20px; font-size:.98rem; color:var(--marrom-esc); text-align:center}
+  .rotulo-sexo{margin-top:8px; font-size:1.15rem; font-weight:bold; color:#3d2208; text-align:center}
   .escolha-sexo{display:flex; gap:12px; margin-top:10px}
   .btn-sexo{
-    flex:1; min-height:64px; border-radius:20px; cursor:pointer; font-family:inherit;
-    font-size:1.15rem; border:3px solid transparent; transition:transform .15s ease, box-shadow .15s ease;
+    flex:1; min-height:84px; border-radius:20px; cursor:pointer; font-family:inherit;
+    font-size:1.3rem; font-weight:bold; border:3px solid transparent; transition:transform .15s ease, box-shadow .15s ease;
     display:flex; align-items:center; justify-content:center; gap:8px;
   }
   .btn-sexo:active{transform:scale(.97)}
   .btn-sexo:focus-visible{outline:3px solid var(--ambar); outline-offset:2px}
-  .btn-sexo.menina{background:var(--rosa-claro); color:#b03060}
-  .btn-sexo.menino{background:var(--azul-claro); color:#2563a8}
-  .btn-sexo.selecionado.menina{border-color:var(--rosa-forte); box-shadow:0 8px 20px rgba(227,93,146,.35); background:#ffd3e4}
-  .btn-sexo.selecionado.menino{border-color:var(--azul-forte); box-shadow:0 8px 20px rgba(74,144,217,.35); background:#c9e2f8}
+  .btn-sexo.menina{background:#ffe0ec; color:#9d0f52; border-color:#e58bb2}
+  .btn-sexo.menino{background:#dcecff; color:#064e8a; border-color:#7db0dd}
+  .btn-sexo.selecionado.menina{border-color:#b3125f; box-shadow:0 8px 20px rgba(179,18,95,.4); background:#ffd0e2; color:#7d0a42}
+  .btn-sexo.selecionado.menino{border-color:#075ead; box-shadow:0 8px 20px rgba(7,94,173,.4); background:#c4def8; color:#043d70}
   .erro{
     display:none; margin-top:16px; padding:12px 14px; border-radius:14px;
-    background:#fdecec; border:1px solid #f3b8b8; color:#8c2f2f;
+    background:#fff1f1; border:1.5px solid #d66; color:#7f1d1d;
     font-size:.95rem; line-height:1.4; text-align:center;
   }
   .erro.visivel{display:block}
@@ -136,13 +132,13 @@
 
   /* ---------- link pronto ---------- */
   .titulo-pronto{font-size:clamp(1.9rem,6vw,2.6rem); color:var(--marrom-esc)}
-  .texto-pronto{text-align:center; line-height:1.5; margin:10px 2px 18px; font-size:1.02rem}
+  .texto-pronto{text-align:center; line-height:1.5; margin:10px 2px 18px; font-size:1.02rem; color:#3d2208}
   .caixa-link{
     width:100%; padding:13px 14px; font-size:.86rem; font-family:ui-monospace,Menlo,Consolas,monospace;
-    color:var(--marrom-esc); background:#fff6df; border:2px dashed #e3b45e;
+    color:#33200a; background:#ffffff; border:2px dashed #a86f14;
     border-radius:16px; word-break:break-all; resize:none; margin-bottom:16px;
   }
-  .aviso-copiado{display:none; margin-top:14px; text-align:center; font-size:.98rem; color:#1da851}
+  .aviso-copiado{display:none; margin-top:14px; text-align:center; font-size:1rem; font-weight:bold; color:#0b6e39}
   .aviso-copiado.visivel{display:block}
 
   /* ---------- envelope ---------- */
@@ -158,6 +154,7 @@
   .abelha-envelope{transition:transform .7s ease}
   .envelope-btn.abrindo .abelha-envelope{transform:translateY(-30px)}
   .texto-envelope{
+    background:rgba(255,253,247,.96); border:1px solid rgba(168,111,20,.45); border-radius:24px; padding:20px 16px; box-shadow:0 10px 28px rgba(122,77,22,.14);
     text-align:center; font-size:clamp(1.25rem,5vw,1.9rem); letter-spacing:.06em; line-height:1.5;
     color:var(--marrom-esc); margin-top:18px; text-transform:uppercase;
   }
@@ -166,13 +163,13 @@
   @keyframes pulso{0%,100%{transform:scale(1)} 50%{transform:scale(1.03)}}
 
   /* ---------- convite ---------- */
-  .convite-texto{text-align:center; line-height:1.65; font-size:1.04rem; margin:14px 2px 0}
+  .convite-texto{text-align:center; line-height:1.65; font-size:1.04rem; margin:14px 2px 0; color:#3d2208}
   .convite-texto .destaque{
     display:block; font-size:clamp(1.5rem,6vw,2.2rem); letter-spacing:.05em; color:var(--marrom-esc);
     margin:14px 0 4px; text-transform:uppercase;
   }
   .convite-texto .rosa{color:var(--rosa-forte)} .convite-texto .azul{color:var(--azul-forte)}
-  .assinatura{text-align:center; margin-top:16px; font-size:1.05rem; line-height:1.5}
+  .assinatura{text-align:center; margin-top:16px; font-size:1.05rem; line-height:1.5; color:#3d2208}
   .assinatura .script{font-size:1.45rem}
   #btn-continuar{margin-top:22px}
 
@@ -182,15 +179,33 @@
     text-align:center; font-size:clamp(1.6rem,7vw,2.4rem); margin:12px 0 2px; letter-spacing:.04em; text-transform:uppercase;
   }
   .raspa-nomes .rosa{color:var(--rosa-forte)} .raspa-nomes .azul{color:var(--azul-forte)}
-  .raspa-instrucao{text-align:center; font-size:.98rem; margin:8px 0 0; line-height:1.45}
+  .raspa-instrucao{text-align:center; font-size:1.02rem; font-weight:bold; color:#3d2208; margin:8px 0 0; line-height:1.45}
   .placar{display:flex; justify-content:center; align-items:center; gap:14px; margin:16px 0 4px; font-size:1.12rem}
   .placar .lado{display:flex; align-items:center; gap:7px; padding:7px 16px; border-radius:999px; font-weight:bold}
-  .placar .lado-rosa{background:var(--rosa-claro); color:#b03060}
-  .placar .lado-azul{background:var(--azul-claro); color:#2563a8}
+  .placar .lado-rosa{background:#ffe0ec; color:#9d0f52; border:2px solid #d94f8a}
+  .placar .lado-azul{background:#dcecff; color:#064e8a; border:2px solid #3570b3}
+  .grade-wrap{position:relative; width:min(340px,100%); margin:16px auto 4px}
   .grade{
-    display:grid; grid-template-columns:repeat(3,1fr); gap:12px;
-    width:min(340px,100%); margin:16px auto 4px;
+    display:grid; grid-template-columns:repeat(3,1fr); gap:12px; width:100%;
   }
+  .linha-velha{
+    position:absolute; inset:0; width:100%; height:100%;
+    pointer-events:none; z-index:5; opacity:0; transition:opacity .4s ease;
+  }
+  .linha-velha.visivel{opacity:1}
+  .status-velha{
+    margin:14px 0 0; padding:11px 14px; border-radius:14px; text-align:center;
+    background:#fff8e6; border:1.5px solid #d9a94f; color:#3d2208;
+    font-size:1rem; font-weight:bold; line-height:1.4;
+  }
+  .mensagem-velha{
+    display:none; margin-top:16px; padding:13px 16px; border-radius:16px;
+    background:#fff8e6; border:2px solid #a86f14; color:#3d2208;
+    font-size:1.18rem; font-weight:bold; text-align:center; line-height:1.4;
+  }
+  .mensagem-velha.visivel{display:block}
+  .mensagem-velha.rosa{color:#9d0f52; border-color:#b3125f; background:#fff0f6}
+  .mensagem-velha.azul{color:#064e8a; border-color:#075ead; background:#eef6ff}
   .circulo{
     position:relative; aspect-ratio:1; overflow:hidden;
     background:#fff8e8;
@@ -202,33 +217,29 @@
   .circulo .premio svg{width:76%; height:76%}
   .circulo canvas{position:absolute; inset:0; width:100%; height:100%; transition:opacity .45s ease}
   .circulo.revelado canvas{opacity:0; pointer-events:none}
-  .circulo.travado{opacity:.42; filter:grayscale(.45)}
-  .circulo.venceu{filter:drop-shadow(0 0 10px rgba(245,166,35,.95)) saturate(1.25)}
+  .circulo.travado{opacity:.55; filter:grayscale(.3)}
+  .circulo.venceu{transform:scale(1.07); z-index:4; filter:drop-shadow(0 0 12px rgba(184,94,4,.95)) saturate(1.3)}
   .circulo:focus-visible{outline:3px solid var(--ambar); outline-offset:2px}
 
   /* ---------- revelação ---------- */
   .revelacao-fundo{
-    border-radius:22px; padding:20px 14px 10px; margin-top:2px; transition:background .6s ease;
-    background-image:var(--favos); background-size:200px 200px;
+    border-radius:22px; padding:20px 14px 14px; margin-top:2px; transition:background .6s ease;
   }
-  .revelacao-fundo.menina{background-color:#fde9f2; box-shadow:inset 0 0 0 2px #f6c3da}
-  .revelacao-fundo.menino{background-color:#e4f0fc; box-shadow:inset 0 0 0 2px #bcd8f4}
+  .revelacao-fundo.menina{background:linear-gradient(180deg,#fbd7e6,#f6bcd4); box-shadow:inset 0 0 0 2.5px #c94a7d}
+  .revelacao-fundo.menino{background:linear-gradient(180deg,#cfe4f8,#a9cdec); box-shadow:inset 0 0 0 2.5px #3570b3}
+  .revelacao-fundo .conteudo{background:#fffdf7; border:2px solid rgba(168,111,20,.55)}
   .cena-final{display:flex; align-items:flex-end; justify-content:center; gap:2px}
   .cena-final .balao{width:64px; animation:flutuar 3.4s ease-in-out infinite}
   .cena-final .balao.azul-balao{animation-delay:1.2s}
   .cena-final .abelha-final{width:min(190px,52vw)}
-  .vem-ai{text-align:center; font-size:1.1rem; letter-spacing:.14em; text-transform:uppercase; color:var(--marrom)}
-  .e-sexo{text-align:center; font-size:clamp(2rem,8vw,3rem); margin-top:6px; color:var(--marrom-esc)}
-  .nome-bebe{
-    text-align:center; font-size:clamp(2.6rem,11vw,4.4rem); line-height:1.1; margin-top:4px;
-    text-transform:uppercase; letter-spacing:.03em; word-break:break-word;
-  }
-  .nome-bebe.menina{color:var(--rosa-forte)} .nome-bebe.menino{color:var(--azul-forte)}
+  .vem-ai{text-align:center; font-size:1.15rem; font-weight:bold; letter-spacing:.14em; text-transform:uppercase; color:#5f3a0d}
+  .e-sexo{text-align:center; font-size:clamp(2.7rem,10vw,4.6rem); line-height:1.12; margin-top:8px; font-weight:bold}
+  .e-sexo.menina{color:#b3125f} .e-sexo.menino{color:#075ead}
   .acoes-final{margin-top:20px}
 
   .barra-teste{
     display:none; margin-bottom:14px; padding:10px 12px; border-radius:14px;
-    background:#fff0c2; border:1px solid #e8bd6d; text-align:center; font-size:.92rem; position:relative; z-index:2;
+    background:#fff3cf; border:1.5px solid #a86f14; color:#3d2208; text-align:center; font-size:.92rem; position:relative; z-index:2;
   }
   .barra-teste.visivel{display:block}
   .barra-teste button{
@@ -237,14 +248,15 @@
     border-radius:999px; padding:6px 14px;
   }
   #confetes{position:fixed; inset:0; pointer-events:none; z-index:50}
-  .rodape{text-align:center; margin-top:22px; font-size:.85rem; color:#c49a52; position:relative; z-index:2}
+  .rodape{text-align:center; margin-top:22px; font-size:.88rem; font-weight:bold; color:#6b4a1f; position:relative; z-index:2}
 
   /* ---------- tablet ---------- */
   @media (min-width:641px) and (max-width:899px){
     body{padding:22px 18px 34px}
     .cartao{max-width:640px; padding:32px 36px 36px}
     .cena-principal{width:min(360px,70vw)}
-    .grade{width:min(430px,100%); gap:16px}
+    .grade-wrap{width:min(430px,100%)}
+    .grade{gap:16px}
     .envelope-svg{max-width:480px}
     .convite-texto{font-size:1.12rem}
   }
@@ -263,16 +275,17 @@
     }
     .layout.invertida{grid-template-columns:6fr minmax(340px,5fr)}
     .cena-principal{width:min(470px,100%)}
-    .conteudo{min-width:0}
+    .conteudo{
+    min-width:0; background:rgba(255,253,247,.96);
+    border:1px solid rgba(168,111,20,.45); border-radius:24px;
+    padding:22px 20px; box-shadow:0 10px 28px rgba(122,77,22,.14);
+  }
     .titulo-guardiao,.titulo-pronto{text-align:left}
     .sub-guardiao,.texto-pronto{text-align:left; margin-left:0; margin-right:0}
     .passos{margin-top:20px}
     .passos li{font-size:.9rem; padding:12px 10px}
-    .campos{display:grid; grid-template-columns:1fr 1fr; gap:0 18px}
-    label.campo{margin-top:16px}
-    label.campo input{padding:13px 16px}
     .rotulo-sexo{text-align:left}
-    .btn-sexo{min-height:60px}
+    .btn-sexo{min-height:84px}
     #btn-gerar{margin-top:24px}
     .caixa-link{font-size:.92rem}
     .envelope-svg{max-width:580px}
@@ -282,8 +295,10 @@
     .assinatura{text-align:left}
     .revelacao-fundo .assinatura{text-align:center}
     .raspa-titulo,.raspa-nomes,.raspa-instrucao{text-align:left}
+    .status-velha{text-align:left}
     .placar{justify-content:flex-start; margin-top:20px}
-    .grade{width:min(540px,100%); gap:18px; margin:0 auto}
+    .grade-wrap{width:min(540px,100%); margin:0 auto}
+    .grade{gap:18px}
     #tela-raspa .cena{justify-content:flex-start; margin-top:18px}
     #tela-raspa .cena svg{width:210px}
     .revelacao-fundo{padding:30px 30px 18px}
@@ -306,8 +321,7 @@
     .cartao{padding:28px 46px 24px; min-height:calc(100dvh - 36px)}
     .cena-principal{width:min(400px,100%)}
     .passos{margin-top:14px}
-    label.campo{margin-top:12px}
-    .grade{width:min(460px,100%)}
+    .grade-wrap{width:min(460px,100%)}
     .envelope-svg{max-width:500px}
   }
 
@@ -471,25 +485,11 @@
         <h1 class="titulo-guardiao" id="titulo-guardiao">Você guarda o segredo?</h1>
         <p class="sub-guardiao">Os pais só descobrem ao abrir o link que você enviar. 🐝💌</p>
         <ol class="passos">
-          <li><span class="num">1</span>Preencha os nomes e marque menina ou menino</li>
+          <li><span class="num">1</span>Marque se é menina ou menino</li>
           <li><span class="num">2</span>Toque em “Gerar link”</li>
           <li><span class="num">3</span>Envie o link pronto para os pais</li>
         </ol>
         <form id="form-guardiao" novalidate>
-          <div class="campos">
-            <label class="campo">Nome da mamãe
-              <input type="text" id="campo-mae" placeholder="Nome da mamãe" autocomplete="off" maxlength="40">
-            </label>
-            <label class="campo">Nome do papai
-              <input type="text" id="campo-pai" placeholder="Nome do papai" autocomplete="off" maxlength="40">
-            </label>
-            <label class="campo">Nome se for menina
-              <input type="text" id="campo-menina" placeholder="Nome se for menina" autocomplete="off" maxlength="40">
-            </label>
-            <label class="campo">Nome se for menino
-              <input type="text" id="campo-menino" placeholder="Nome se for menino" autocomplete="off" maxlength="40">
-            </label>
-          </div>
           <p class="rotulo-sexo" id="rotulo-sexo">E o segredo é…</p>
           <div class="escolha-sexo" role="group" aria-labelledby="rotulo-sexo">
             <button type="button" class="btn-sexo menina" id="btn-menina" aria-pressed="false">🎀 Menina</button>
@@ -521,7 +521,7 @@
       </div>
       <div class="conteudo">
         <h2 class="titulo-pronto" id="titulo-pronto">Link pronto! 🎉</h2>
-        <p class="texto-pronto">Agora é só enviar para os pais. Eles vão abrir o envelope, raspar as células de favo e descobrir a surpresa. 🐝</p>
+        <p class="texto-pronto">Agora é só enviar para os pais. Eles vão abrir o envelope, raspar as células de favo, formar a velha e descobrir a surpresa. 🐝</p>
         <textarea class="caixa-link" id="caixa-link" readonly rows="3" aria-label="Link gerado, pronto para enviar"></textarea>
         <a class="btn btn-whats" id="btn-whats" href="#" target="_blank" rel="noopener">💬 Enviar no WhatsApp</a>
         <button type="button" class="btn btn-compartilhar" id="btn-compartilhar">📲 Compartilhar link</button>
@@ -612,7 +612,7 @@
           CONTINUE E DESCUBRA QUEM ESTÁ CHEGANDO<br>
           <span class="script" style="font-size:1.25rem">para completar nossa família.</span>
         </p>
-        <p class="assinatura">Com carinho,<br><span class="script" id="assinatura-convite"></span></p>
+        <p class="assinatura">Com carinho,<br><span class="script">Mamãe e Papai</span></p>
         <button type="button" class="btn btn-principal" id="btn-continuar">Clique para continuar 💌</button>
       </div>
     </div>
@@ -624,12 +624,14 @@
       <div class="conteudo">
         <p class="raspa-titulo" id="raspa-titulo"></p>
         <p class="raspa-nomes" id="raspa-nomes"></p>
-        <p class="raspa-instrucao">Raspe as células de favo douradas com o dedo, encontre a sequência e descubra! 🍯✨</p>
+        <p class="raspa-instrucao">Raspe as células de favo e forme a velha: quem fechar uma linha de 3, vence! 🍯✨</p>
         <div class="placar" aria-live="polite">
           <span class="lado lado-rosa">💗 Rosa <span id="placar-rosa">0</span></span>
           <span aria-hidden="true">×</span>
           <span class="lado lado-azul"><span id="placar-azul">0</span> Azul 💙</span>
         </div>
+        <p class="status-velha" id="status-velha" aria-live="polite">Quem fechar uma linha de 3 vence a velha!</p>
+        <p class="mensagem-velha" id="mensagem-velha" role="status" aria-live="polite"></p>
         <div class="cena" aria-hidden="true">
           <svg width="190" height="132" viewBox="0 0 300 210" style="max-width:60vw">
             <g class="flutua-lento"><svg x="6" y="18" width="196" height="160" viewBox="0 0 220 180"><use href="#abelha-voando"/></svg></g>
@@ -637,7 +639,13 @@
           </svg>
         </div>
       </div>
-      <div class="grade" id="grade" role="group" aria-label="Nove células de favo douradas para raspar"></div>
+      <div class="grade-wrap">
+        <div class="grade" id="grade" role="group" aria-label="Nove células de favo douradas para raspar e formar a velha"></div>
+        <svg class="linha-velha" id="linha-velha" viewBox="0 0 300 300" preserveAspectRatio="none" aria-hidden="true">
+          <line id="linha-velha-fundo" x1="0" y1="0" x2="0" y2="0" stroke="#fffdf7" stroke-width="17" stroke-linecap="round"/>
+          <line id="linha-velha-frente" x1="0" y1="0" x2="0" y2="0" stroke="#b3125f" stroke-width="9" stroke-linecap="round"/>
+        </svg>
+      </div>
     </div>
   </section>
 
@@ -653,8 +661,7 @@
         <div class="conteudo">
           <p class="vem-ai">Vem aí</p>
           <h2 class="e-sexo" id="e-sexo"></h2>
-          <p class="nome-bebe" id="nome-bebe"></p>
-          <p class="assinatura">Com carinho,<br><span class="script" id="assinatura-final"></span></p>
+          <p class="assinatura">Com carinho,<br><span class="script">Mamãe e Papai</span></p>
         </div>
       </div>
     </div>
@@ -697,22 +704,157 @@ function decodificar(codigo){
     var bytes = new Uint8Array(bin.length);
     for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i) ^ chave[i % chave.length];
     var dados = JSON.parse(new TextDecoder().decode(bytes));
-    if (!dados || !dados.m || !dados.p || !dados.g || !dados.b) return null;
-    if (dados.s !== 'f' && dados.s !== 'm') return null;
-    return dados;
+    if (!dados || (dados.s !== 'f' && dados.s !== 'm')) return null;
+    // Links antigos guardavam nomes junto; agora só o sexo importa.
+    return { s: dados.s };
   }catch(e){ return null; }
 }
-// Sequência da raspadinha: 4 primeiras = 2 rosa + 2 azul embaralhadas; 5ª = cor vencedora.
-function montarSequencia(corVencedora, aleatorio){
-  var outra = corVencedora === 'rosa' ? 'azul' : 'rosa';
-  var primeiras = [corVencedora, corVencedora, outra, outra];
-  var rnd = aleatorio || Math.random;
-  for (var i = primeiras.length - 1; i > 0; i--){
-    var j = Math.floor(rnd() * (i + 1));
-    var tmp = primeiras[i]; primeiras[i] = primeiras[j]; primeiras[j] = tmp;
+// ---- Jogo da velha adaptativo ----
+// Invariante: sempre existe um tabuleiro final consistente com o já revelado,
+// onde a cor vencedora tem 5 células com linha completa e a outra tem 4 sem linha.
+var LINHAS_VELHA = [
+  [0,1,2],[3,4,5],[6,7,8],
+  [0,3,6],[1,4,7],[2,5,8],
+  [0,4,8],[2,4,6]
+];
+var _tabuleirosCache = null;
+function tabuleirosValidos(){
+  if (_tabuleirosCache) return _tabuleirosCache;
+  var lista = [];
+  for (var mascara = 0; mascara < 512; mascara++){
+    var bits = 0;
+    for (var i = 0; i < 9; i++) if (mascara & (1 << i)) bits++;
+    if (bits !== 5) continue;
+    var linhaVencedora = false, linhaPerdedora = false;
+    for (var l = 0; l < LINHAS_VELHA.length; l++){
+      var a = LINHAS_VELHA[l][0], b = LINHAS_VELHA[l][1], c = LINHAS_VELHA[l][2];
+      var soma = ((mascara >> a) & 1) + ((mascara >> b) & 1) + ((mascara >> c) & 1);
+      if (soma === 3) linhaVencedora = true;
+      if (soma === 0) linhaPerdedora = true;
+    }
+    if (linhaVencedora && !linhaPerdedora) lista.push(mascara);
   }
-  primeiras.push(corVencedora);
-  return primeiras;
+  _tabuleirosCache = lista;
+  return lista;
+}
+function linhaCompleta(tabuleiro, cor){
+  for (var l = 0; l < LINHAS_VELHA.length; l++){
+    var linha = LINHAS_VELHA[l];
+    if (tabuleiro[linha[0]] === cor && tabuleiro[linha[1]] === cor && tabuleiro[linha[2]] === cor){
+      return linha;
+    }
+  }
+  return null;
+}
+// Política com lookahead: entre as cores viáveis (invariante), escolhe a que
+// minimiza o pior caso, a chance de passar da 7ª revelação e o término médio,
+// assumindo que a próxima célula raspada pode ser qualquer uma das livres.
+// Assim o jogo nunca caminha para empate: sempre termina na linha da vencedora,
+// o mais cedo que as escolhas de quem raspa permitirem.
+var _valorCache = {};
+function _popcount(m){ var n = 0; while (m){ n += m & 1; m >>= 1; } return n; }
+function _temLinhaMascara(mascara){
+  for (var l = 0; l < LINHAS_VELHA.length; l++){
+    var linha = LINHAS_VELHA[l];
+    if ((mascara & (1 << linha[0])) && (mascara & (1 << linha[1])) && (mascara & (1 << linha[2]))) return true;
+  }
+  return false;
+}
+function _opcoesVelha(mascaraVencedora, mascaraPerdedora, indice){
+  var bit = 1 << indice;
+  var candidatos = tabuleirosValidos();
+  var opcoes = [];
+  [true, false].forEach(function(ehVencedora){
+    var viavel = candidatos.some(function(m){
+      return (m & mascaraPerdedora) === 0 && (m & mascaraVencedora) === mascaraVencedora &&
+        (ehVencedora ? (m & bit) !== 0 : (m & bit) === 0);
+    });
+    if (viavel) opcoes.push(ehVencedora);
+  });
+  // suspense inicial: nas 4 primeiras revelações, no máximo 2 de cada cor
+  if (_popcount(mascaraVencedora) + _popcount(mascaraPerdedora) < 4){
+    var equilibradas = opcoes.filter(function(eh){
+      return eh ? _popcount(mascaraVencedora) < 2 : _popcount(mascaraPerdedora) < 2;
+    });
+    if (equilibradas.length) opcoes = equilibradas;
+  }
+  return opcoes;
+}
+function _valorApos(mascaraVencedora, mascaraPerdedora, indice, ehVencedora){
+  var reveladas = _popcount(mascaraVencedora) + _popcount(mascaraPerdedora);
+  var nw = ehVencedora ? mascaraVencedora | (1 << indice) : mascaraVencedora;
+  var nl = ehVencedora ? mascaraPerdedora : mascaraPerdedora | (1 << indice);
+  if (ehVencedora && _temLinhaMascara(nw)){
+    return { pior: 1, esperado: 1, tarde: reveladas + 1 > 7 ? 1 : 0 };
+  }
+  var sub = valorVelha(nw, nl);
+  return { pior: 1 + sub.pior, esperado: 1 + sub.esperado, tarde: sub.tarde };
+}
+function valorVelha(mascaraVencedora, mascaraPerdedora){
+  var chave = mascaraVencedora * 512 + mascaraPerdedora;
+  if (_valorCache[chave]) return _valorCache[chave];
+  var pior = 0, esperado = 0, tarde = 0, livres = 0;
+  for (var indice = 0; indice < 9; indice++){
+    if ((mascaraVencedora | mascaraPerdedora) & (1 << indice)) continue;
+    livres++;
+    var opcoes = _opcoesVelha(mascaraVencedora, mascaraPerdedora, indice);
+    var melhor = null;
+    for (var o = 0; o < opcoes.length; o++){
+      var v = _valorApos(mascaraVencedora, mascaraPerdedora, indice, opcoes[o]);
+      if (!melhor || v.pior < melhor.pior ||
+          (v.pior === melhor.pior && (v.tarde < melhor.tarde - 1e-9 ||
+           (Math.abs(v.tarde - melhor.tarde) <= 1e-9 && v.esperado < melhor.esperado)))){
+        melhor = v;
+      }
+    }
+    if (melhor.pior > pior) pior = melhor.pior;
+    esperado += melhor.esperado;
+    tarde += melhor.tarde;
+  }
+  var resultado = { pior: pior, esperado: esperado / livres, tarde: tarde / livres };
+  _valorCache[chave] = resultado;
+  return resultado;
+}
+// tabuleiro: array de 9 com null | 'rosa' | 'azul'. Retorna a cor da célula raspada.
+function escolherCorVelha(tabuleiro, indice, corVencedora, aleatorio){
+  var outra = corVencedora === 'rosa' ? 'azul' : 'rosa';
+  var rnd = aleatorio || Math.random;
+  var mascaraVencedora = 0, mascaraPerdedora = 0;
+  for (var i = 0; i < 9; i++){
+    if (tabuleiro[i] === corVencedora) mascaraVencedora |= (1 << i);
+    else if (tabuleiro[i] === outra) mascaraPerdedora |= (1 << i);
+  }
+  var opcoes = _opcoesVelha(mascaraVencedora, mascaraPerdedora, indice);
+  if (!opcoes.length) return corVencedora; // nunca deve acontecer pelo invariante
+  if (opcoes.length === 1) return opcoes[0] ? corVencedora : outra;
+  var avaliadas = opcoes.map(function(ehVencedora){
+    var depois = tabuleiro.slice();
+    depois[indice] = ehVencedora ? corVencedora : outra;
+    // desempate por suspense: ameaças dos dois lados + um toque de acaso
+    var ameacas = 0;
+    for (var l = 0; l < LINHAS_VELHA.length; l++){
+      var linha = LINHAS_VELHA[l], v = 0, o = 0, livre = 0;
+      for (var k = 0; k < 3; k++){
+        if (depois[linha[k]] === corVencedora) v++;
+        else if (depois[linha[k]] === outra) o++;
+        else livre++;
+      }
+      if (v === 2 && livre === 1) ameacas += 20;
+      if (o === 2 && livre === 1) ameacas += 15;
+    }
+    return {
+      ehVencedora: ehVencedora,
+      valor: _valorApos(mascaraVencedora, mascaraPerdedora, indice, ehVencedora),
+      ameacas: ameacas + rnd() * 6
+    };
+  });
+  avaliadas.sort(function(a, b){
+    if (a.valor.pior !== b.valor.pior) return a.valor.pior - b.valor.pior;
+    if (Math.abs(a.valor.tarde - b.valor.tarde) > 1e-9) return a.valor.tarde - b.valor.tarde;
+    if (Math.abs(a.valor.esperado - b.valor.esperado) > 0.05) return a.valor.esperado - b.valor.esperado;
+    return b.ameacas - a.ameacas;
+  });
+  return avaliadas[0].ehVencedora ? corVencedora : outra;
 }
 // __PURE_END__
 
@@ -747,24 +889,14 @@ $('btn-menino').addEventListener('click', function(){ selecionarSexo('m'); });
 
 $('form-guardiao').addEventListener('submit', function(ev){
   ev.preventDefault();
-  var mae = $('campo-mae').value.trim();
-  var pai = $('campo-pai').value.trim();
-  var menina = $('campo-menina').value.trim();
-  var menino = $('campo-menino').value.trim();
   var erro = $('erro-form');
-  var faltando = [];
-  if (!mae) faltando.push('o nome da mamãe');
-  if (!pai) faltando.push('o nome do papai');
-  if (!menina) faltando.push('o nome se for menina');
-  if (!menino) faltando.push('o nome se for menino');
-  if (!sexoEscolhido) faltando.push('marcar se é menina ou menino');
-  if (faltando.length){
-    erro.textContent = 'Falta só ' + faltando.join(', ').replace(/, ([^,]*)$/, ' e $1') + '. 💌';
+  if (!sexoEscolhido){
+    erro.textContent = 'Falta só marcar se é menina ou menino. 💌';
     erro.classList.add('visivel');
     return;
   }
   erro.classList.remove('visivel');
-  var dados = { m: mae, p: pai, g: menina, b: menino, s: sexoEscolhido };
+  var dados = { s: sexoEscolhido };
   linkFinal = CANONICAL + '?r=' + codificar(dados);
   dadosAtuais = dados;
   $('caixa-link').value = linkFinal;
@@ -845,13 +977,11 @@ $('btn-criar-meu').addEventListener('click', function(){ location.href = CANONIC
 /* ================= CONVIDADO ================= */
 function iniciarConvidado(dados){
   dadosAtuais = dados;
-  $('assinatura-convite').textContent = 'Mamãe ' + dados.m + ' e Papai ' + dados.p;
-  $('assinatura-final').textContent = 'Mamãe ' + dados.m + ' e Papai ' + dados.p;
-  $('raspa-titulo').innerHTML =
-    'Mamãe ' + escaparHtml(dados.m) + ' e Papai ' + escaparHtml(dados.p) +
-    ' estão ansiosos para descobrir junto com você…';
+  $('raspa-titulo').textContent =
+    'Mamãe e Papai estão ansiosos para descobrir junto com você…';
   $('raspa-nomes').innerHTML =
-    '<span class="rosa">' + escaparHtml(dados.g) + '</span> ou <span class="azul">' + escaparHtml(dados.b) + '</span>?';
+    '<span class="rosa">Menina</span> ou <span class="azul">Menino</span>?';
+  setTimeout(function(){ valorVelha(0, 0); }, 60); // aquece a política do jogo
   var btn = $('btn-envelope');
   btn.classList.remove('abrindo');
   btn.classList.add('pulso');
@@ -871,21 +1001,59 @@ $('btn-continuar').addEventListener('click', function(){
 });
 
 /* ---------- raspadinha: células de favo ---------- */
-var sequencia = [];
-var proximaCor = 0;
+var tabuleiro = [];
+var celulas = [];
+var corVencedoraAtual = 'rosa';
 var placar = { rosa: 0, azul: 0 };
 var decidido = false;
 
 function montarRaspadinha(){
-  var corVencedora = dadosAtuais.s === 'f' ? 'rosa' : 'azul';
-  sequencia = montarSequencia(corVencedora);
-  proximaCor = 0;
+  corVencedoraAtual = dadosAtuais.s === 'f' ? 'rosa' : 'azul';
+  tabuleiro = [null,null,null,null,null,null,null,null,null];
+  celulas = [];
   placar = { rosa: 0, azul: 0 };
   decidido = false;
   atualizarPlacar();
+  var msg = $('mensagem-velha');
+  msg.className = 'mensagem-velha';
+  msg.textContent = '';
+  $('status-velha').textContent = 'Quem fechar uma linha de 3 vence a velha!';
+  $('linha-velha').classList.remove('visivel');
   var grade = $('grade');
   grade.innerHTML = '';
-  for (var i = 0; i < 9; i++) grade.appendChild(criarCirculo(i));
+  for (var i = 0; i < 9; i++){
+    var celula = criarCirculo(i);
+    celulas.push(celula);
+    grade.appendChild(celula);
+  }
+}
+
+function finalizarVelha(linha, cor){
+  decidido = true;
+  for (var i = 0; i < linha.length; i++) celulas[linha[i]].classList.add('venceu');
+  travarRestantes();
+  // linha de ligação sobre a grade (centros das células extremas)
+  var centros = [50, 150, 250];
+  var a = linha[0], b = linha[2];
+  var x1 = centros[a % 3], y1 = centros[Math.floor(a / 3)];
+  var x2 = centros[b % 3], y2 = centros[Math.floor(b / 3)];
+  // estende um pouco além das extremidades
+  var dx = x2 - x1, dy = y2 - y1;
+  var comp = Math.sqrt(dx * dx + dy * dy) || 1;
+  var ex = dx / comp * 26, ey = dy / comp * 26;
+  ['linha-velha-fundo', 'linha-velha-frente'].forEach(function(id){
+    var el = $(id);
+    el.setAttribute('x1', x1 - ex); el.setAttribute('y1', y1 - ey);
+    el.setAttribute('x2', x2 + ex); el.setAttribute('y2', y2 + ey);
+  });
+  $('linha-velha-frente').setAttribute('stroke', cor === 'rosa' ? '#b3125f' : '#075ead');
+  $('linha-velha').classList.add('visivel');
+  var msg = $('mensagem-velha');
+  msg.textContent = cor === 'rosa' ? 'Rosa fez a velha! 💗' : 'Azul fez a velha! 💙';
+  msg.className = 'mensagem-velha visivel ' + cor;
+  celebrar(cor);
+  if (navigator.vibrate) navigator.vibrate([80, 60, 160]);
+  setTimeout(mostrarRevelacao, 1600);
 }
 
 function atualizarPlacar(){
@@ -919,9 +1087,10 @@ function criarCirculo(indice){
 
   function atribuirCor(){
     if (cor || decidido) return;
-    cor = sequencia[proximaCor++];
-    premio.style.color = cor === 'rosa' ? '#e35d92' : '#4a90d9';
-    premio.style.background = cor === 'rosa' ? '#fde3ee' : '#e0eefb';
+    cor = escolherCorVelha(tabuleiro, indice, corVencedoraAtual);
+    tabuleiro[indice] = cor;
+    premio.style.color = cor === 'rosa' ? '#b3125f' : '#075ead';
+    premio.style.background = cor === 'rosa' ? '#ffd7e8' : '#cfe6fb';
   }
   function revelar(){
     if (revelado || !cor) return;
@@ -929,13 +1098,10 @@ function criarCirculo(indice){
     celula.classList.add('revelado');
     placar[cor]++;
     atualizarPlacar();
-    if (placar[cor] >= 3 && !decidido){
-      decidido = true;
-      celula.classList.add('venceu');
-      travarRestantes();
-      celebrar(cor);
-      if (navigator.vibrate) navigator.vibrate([80, 60, 160]);
-      setTimeout(mostrarRevelacao, 1250);
+    atualizarStatusVelha();
+    if (!decidido){
+      var linha = linhaCompleta(tabuleiroRevelado(), corVencedoraAtual);
+      if (linha) finalizarVelha(linha, corVencedoraAtual);
     }
   }
   function posicao(ev){
@@ -1040,6 +1206,37 @@ function pintarDourado(canvas){
   ctx.fillText('?', 110, 114);
 }
 
+function ameacaDe(cor){
+  var t = tabuleiroRevelado();
+  for (var l = 0; l < LINHAS_VELHA.length; l++){
+    var linha = LINHAS_VELHA[l], dela = 0, livre = 0;
+    for (var k = 0; k < 3; k++){
+      if (t[linha[k]] === cor) dela++;
+      else if (!t[linha[k]]) livre++;
+    }
+    if (dela === 2 && livre === 1) return true;
+  }
+  return false;
+}
+function atualizarStatusVelha(){
+  if (decidido) return;
+  var rosaAmeaca = ameacaDe('rosa'), azulAmeaca = ameacaDe('azul');
+  var texto;
+  if (rosaAmeaca && azulAmeaca) texto = 'As duas cores ameaçam fechar a linha! A próxima raspadinha pode decidir! 🔥';
+  else if (rosaAmeaca) texto = 'Rosa está a uma célula de fechar a velha! 💗';
+  else if (azulAmeaca) texto = 'Azul está a uma célula de fechar a velha! 💙';
+  else texto = 'Quem fechar uma linha de 3 vence a velha!';
+  $('status-velha').textContent = texto;
+}
+
+function tabuleiroRevelado(){
+  var t = [];
+  for (var i = 0; i < 9; i++){
+    t.push(celulas[i] && celulas[i].classList.contains('revelado') ? tabuleiro[i] : null);
+  }
+  return t;
+}
+
 function travarRestantes(){
   var circulos = document.querySelectorAll('.circulo');
   for (var i = 0; i < circulos.length; i++){
@@ -1054,8 +1251,8 @@ function celebrar(cor){
   canvas.width = window.innerWidth;
   canvas.height = window.innerHeight;
   var cores = cor === 'rosa'
-    ? ['#e35d92', '#f28bb4', '#f6b8d0', '#f5a623', '#ffcf3f', '#ffffff']
-    : ['#4a90d9', '#7db8e8', '#a9cdec', '#f5a623', '#ffcf3f', '#ffffff'];
+    ? ['#b3125f', '#d94f8a', '#f28bb4', '#f5a623', '#ffcf3f', '#ffffff']
+    : ['#075ead', '#3570b3', '#7db8e8', '#f5a623', '#ffcf3f', '#ffffff'];
   var pecas = [];
   var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var quantidade = reduzido ? 40 : 150;
@@ -1098,12 +1295,11 @@ function celebrar(cor){
 function mostrarRevelacao(){
   var menina = dadosAtuais.s === 'f';
   $('revelacao-fundo').className = 'revelacao-fundo ' + (menina ? 'menina' : 'menino');
-  $('e-sexo').textContent = menina ? 'É menina! 🎀' : 'É menino! 🧢';
-  var nome = $('nome-bebe');
-  nome.textContent = menina ? dadosAtuais.g : dadosAtuais.b;
-  nome.className = 'nome-bebe ' + (menina ? 'menina' : 'menino');
-  var corBalao = menina ? '#f28bb4' : '#7db8e8';
-  var corBalao2 = menina ? '#e35d92' : '#4a90d9';
+  var eSexo = $('e-sexo');
+  eSexo.textContent = menina ? 'É menina! 🎀' : 'É menino! 💙';
+  eSexo.className = 'e-sexo ' + (menina ? 'menina' : 'menino');
+  var corBalao = menina ? '#d94f8a' : '#3570b3';
+  var corBalao2 = menina ? '#b3125f' : '#075ead';
   $('balao-final-1').style.color = corBalao;
   $('balao-final-2').style.color = corBalao2;
   esconderAvisos();
